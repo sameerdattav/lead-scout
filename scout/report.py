@@ -158,14 +158,22 @@ def _tool_lines(i: int, t: dict[str, Any]) -> list[str]:
         if pages:
             out.append(f"   - pages read from the firm's site: {len(pages)}")
         for x in inner:
-            if x["type"] == "note":
+            if x["type"] == "note" and x.get("step") == "given_domain_empty":
+                found = x.get("found_domain")
+                out.append(f"   - {x.get('given_domain')} gave no site; looked up by name: "
+                           + (found if found and found != x.get("given_domain") else "nothing better found"))
+            elif x["type"] == "note":
                 out.append(f"   - note: {x.get('step')}: {short_error(x.get('error'))}")
         if verdict and verdict.get("evidence"):
-            rows = [[ev.get("field"), "yes" if ev.get("verified") else "**no**", (ev.get("quote") or "")[:160],
-                     ev.get("source_url")] for ev in verdict["evidence"]]
+            def counts(ev: dict) -> str:
+                if ev.get("verified"):
+                    return "yes"
+                return f"**no: {ev['guard']}**" if ev.get("guard") else "**no: not on the pages**"
+            rows = [[ev.get("field"), counts(ev), (ev.get("quote") or "")[:160], ev.get("source_url")]
+                    for ev in verdict["evidence"]]
             facts = ", ".join(f"{k}: {verdict.get(k)}" for k in ("firm_type", "hq_city", "hq_state", "headcount")
                               if verdict.get(k))
-            out += ["", f"Classified as {facts}.", ""] + _table(["Field", "On page", "Quote", "Page"], rows)
+            out += ["", f"Classified as {facts}.", ""] + _table(["Field", "Counts as proof", "Quote", "Page"], rows)
     elif tool == "finish":
         out.append(f"{i}. `finish` → \"{inp.get('reason')}\"")
     else:

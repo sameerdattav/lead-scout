@@ -46,6 +46,25 @@ def test_reaches_target_and_writes_a_complete_log(tmp_path):
     assert json.loads((run_dir / "results.json").read_text(encoding="utf-8"))["returned"] == 2
 
 
+def test_report_shows_name_lookup_and_blocked_quotes(tmp_path):
+    from conftest import judge
+    from scout.schemas import Evidence, FirmProfile
+
+    def handler(schema, messages):
+        out = judge(schema, messages)
+        if isinstance(out, FirmProfile) and out.firm_name == "Acme Advisors":
+            out.evidence.append(Evidence(field="headcount", quote="independent M&A advisory firm serving"))
+        return out
+
+    script = [PLAN, ai("Check Acme.", [("qualify_firm", {"name": "Acme Advisors", "domain": "acme-advisors.com"})])]
+    chat = FakeChat(script, handler=handler)
+    run_dir = tmp_path / "run"
+    asyncio.run(run_scout(Criteria(n=1), run_dir, chat_factory=lambda role: chat, tavily=FakeTavily(), cfg=make_cfg()))
+    report = (run_dir / "report.md").read_text(encoding="utf-8")
+    assert "acme-advisors.com gave no site; looked up by name: acmeadvisors.com" in report
+    assert "no: gives no number" in report
+
+
 def test_model_that_calls_no_tool_ends_cleanly(tmp_path):
     res, events, _ = go(tmp_path, [PLAN, ai("I think we are done.")])
     assert res["status"] == "partial" and res["stop_reason"] == "model_stopped" and "shortfall" in res
