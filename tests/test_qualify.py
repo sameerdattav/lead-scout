@@ -88,6 +88,31 @@ def test_extra_qualified_firms_are_surplus(tmp_path):
     assert [f["domain"] for f in ctx.surplus] == ["betapartners.com"]
 
 
+def test_wrong_guessed_domain_falls_back_to_a_name_lookup(tmp_path):
+    # Bug 2 (eval-20261202-205432): the model passed made-up domains; 30 of 145 checks ended "no_site_content".
+    ctx = make_ctx(tmp_path)
+    out = run(qualify_firm(ctx, "Acme Advisors", "acme-advisors.com"))
+    assert out["status"] == "qualified" and out["domain"] == "acmeadvisors.com"
+    rec = ctx.qualified[0]
+    assert rec["given_domain"] == "acme-advisors.com" and rec["domain_source"] == "name_lookup"
+
+
+def test_no_site_after_lookup_still_ends_in_review_and_says_so(tmp_path):
+    ctx = make_ctx(tmp_path)
+    out = run(qualify_firm(ctx, "Nobody Capital", "nobodycap.com"))
+    assert out["status"] == "review" and out["reason"] == "no_site_content"
+    rec = ctx.not_returned[0]
+    assert rec["given_domain"] == "nobodycap.com" and rec["domain_source"] == "given_no_content_lookup_failed"
+
+
+def test_same_firm_under_a_second_guessed_domain_is_not_checked_again(tmp_path):
+    tav = FakeTavily()
+    ctx = make_ctx(tmp_path, tavily=tav)
+    run(qualify_firm(ctx, "Acme Advisors", "acmeadvisors.com"))
+    out = run(qualify_firm(ctx, "Acme Advisors", "acme-advisors.com"))
+    assert out["status"] == "already_checked" and tav.site_fetches == 1
+
+
 def test_failure_releases_the_claim(tmp_path):
     tav = FakeTavily(fail=True)
     ctx = make_ctx(tmp_path, tavily=tav)

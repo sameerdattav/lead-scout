@@ -132,34 +132,48 @@ async def qualify_firm(ctx: RunContext, name: str, domain: str | None = None) ->
     if bad := denylisted(name, dom, cfg):
         return _summary(_record(ctx, {"name": name, "domain": dom or None, "status": "rejected", "reason": bad}))
 
-    # Claim before any await, so two parallel calls for one firm cannot both run.
-    key = dom or f"name:{norm_name(name)}"
-    if key in ("", "name:"):
+    # Claim the domain and the firm name before any await, so two calls for one firm cannot both run,
+    # including the same firm passed again under a second guessed domain.
+    name_key = f"name:{norm_name(name)}" if norm_name(name) else ""
+    keys = [k for k in (dom, name_key) if k]
+    if not keys:
         return {"name": name, "status": "refused", "reason": "no firm name or domain given"}
-    if key in ctx.claims:
-        return {"name": name, "domain": dom or None, "status": "already_checked", "previous": ctx.claims[key]}
-    ctx.claims[key] = "pending"
-    keys = [key]
+    for k in keys:
+        if k in ctx.claims:
+            return {"name": name, "domain": dom or None, "status": "already_checked", "previous": ctx.claims[k]}
+    for k in keys:
+        ctx.claims[k] = "pending"
+    given = dom
+    source = "given" if dom else "name_lookup"
     try:
         if not dom:
             dom = await _resolve(ctx, name) or ""
             if not dom:
-                ctx.claims[key] = "unresolved"
-                return _summary(_record(ctx, {"name": name, "domain": None, "status": "unresolved",
-                                              "reason": "could not find the firm's own website"}))
-            if dom in ctx.claims:
-                ctx.claims[key] = "duplicate"
-                return {"name": name, "domain": dom, "status": "already_checked", "previous": ctx.claims[dom]}
-            ctx.claims[dom] = "pending"
-            keys.append(dom)
+                return _done(ctx, keys, _record(ctx, {"name": name, "domain": None, "status": "unresolved",
+                                                      "reason": "could not find the firm's own website"}))
+            if (dup := _claim_found(ctx, keys, name, dom)) is not None:
+                return dup
             if bad := denylisted(name, dom, cfg):
                 return _done(ctx, keys, _record(ctx, {"name": name, "domain": dom, "status": "rejected", "reason": bad}))
 
         pages = await _fetch(ctx, dom)
+        if _chars(pages) < MIN_SITE_CHARS and given and name:
+            # The model often types a firm's address from memory. If it gives nothing, look the firm up by
+            # name instead of reporting an empty site.
+            found = await _resolve(ctx, name)
+            ctx.log.event("note", step="given_domain_empty", given_domain=given, found_domain=found)
+            if found and found != given:
+                if (dup := _claim_found(ctx, keys, name, found)) is not None:
+                    return dup
+                dom, source = found, "name_lookup"
+                pages = await _fetch(ctx, dom)
+            else:
+                source = "given_no_content_lookup_failed"
         for url, text in pages.items():
             ctx.log.event("page_stored", url=url, chars=len(text), path=ctx.log.save_page(url, text))
         joined = "\n\n".join(f"[PAGE {u}]\n{t}" for u, t in pages.items())
-        base = {"name": name or dom, "domain": dom, "website": f"https://{dom}", "pages": list(pages)}
+        base = {"name": name or dom, "domain": dom, "website": f"https://{dom}", "pages": list(pages),
+                "given_domain": given or None, "domain_source": source}
         if len(joined) < MIN_SITE_CHARS:
             return _done(ctx, keys, _record(ctx, {**base, "status": "review", "reason": "no_site_content"}))
 
@@ -189,6 +203,21 @@ async def qualify_firm(ctx: RunContext, name: str, domain: str | None = None) ->
         for k in keys:  # release the claim so a later retry is possible
             ctx.claims.pop(k, None)
         raise
+
+
+def _chars(pages: dict[str, str]) -> int:
+    return sum(len(t) for t in pages.values())
+
+
+def _claim_found(ctx: RunContext, keys: list[str], name: str, dom: str) -> dict[str, Any] | None:
+    """Claim a domain found by name lookup. If another check already has it, end this one as a duplicate."""
+    if dom in ctx.claims:
+        for k in keys:
+            ctx.claims[k] = "duplicate"
+        return {"name": name, "domain": dom, "status": "already_checked", "previous": ctx.claims[dom]}
+    ctx.claims[dom] = "pending"
+    keys.append(dom)
+    return None
 
 
 def _done(ctx: RunContext, keys: list[str], rec: dict[str, Any]) -> dict[str, Any]:
