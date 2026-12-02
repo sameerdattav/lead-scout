@@ -12,7 +12,7 @@ from typing import Any
 from scout.runlog import read_events
 from scout.textutil import norm_name, normalize_domain
 
-NESTED = {"verdict", "page_stored", "note"}
+NESTED = {"verdict", "page_stored", "note", "tavily"}
 _PYDANTIC = re.compile(r"^(\w+)\n\s+(.+?) \[type=[^,\]]+(?:, input_value=(.*?), input_type=\w+)?\]", re.M)
 
 
@@ -171,6 +171,10 @@ def _tool_lines(i: int, t: dict[str, Any]) -> list[str]:
     else:
         out.append(f"{i}. `{tool}` {json.dumps(inp, ensure_ascii=False)} → "
                    + (f"error: {short_error(err)}" if err else body.strip()[:160]))
+    raw = [x for x in inner if x["type"] == "tavily"]
+    if raw:
+        out.append(f"   - raw Tavily responses: " + ", ".join(f"`{x.get('path')}`" + (" (failed)" if x.get("error") else "")
+                                                         for x in raw))
     if body.startswith("Not run:"):
         out[-1] = f"{i}. `{tool}` → {body.strip()}"
     return out + [""]

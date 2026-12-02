@@ -40,6 +40,13 @@ class RunLog:
             self._f.flush()
         return rec
 
+    def save_json(self, rel: str, obj: Any) -> str:
+        """Store a JSON document (every string redacted) under the run folder; return its relative path."""
+        path = self.dir / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(redact_obj(obj), indent=2, ensure_ascii=False, default=str), encoding="utf-8")
+        return rel
+
     def save_page(self, url: str, text: str) -> str:
         """Store a page's text (redacted) and return its path relative to the run folder."""
         name = hashlib.sha1(url.encode("utf-8")).hexdigest()[:12] + ".txt"

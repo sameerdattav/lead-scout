@@ -68,3 +68,26 @@ def test_budget_blocks_a_tool_without_running_it(tmp_path):
     call(ctx, "web_search", {"query": "a"})
     text, err = call(ctx, "web_search", {"query": "b"})
     assert not err and "max_searches budget is used up" in text and tav.searches == ["a"]
+
+
+def test_raw_tavily_responses_are_recorded_and_redacted(tmp_path):
+    import json
+    ctx = make_ctx(tmp_path)
+    call(ctx, "web_search", {"query": "boutique banks Chicago"})
+    ctx.log.close()
+    ev = [e for e in read_events(ctx.log.dir) if e["type"] == "tavily"]
+    assert len(ev) == 1 and ev[0]["method"] == "search" and ev[0]["results"] == 1 and "call" not in ev[0]
+    assert ev[0]["request"]["exclude_domains"].endswith("domains")
+    rec = json.loads((ctx.log.dir / ev[0]["path"]).read_text(encoding="utf-8"))
+    assert rec["args"] == ["boutique banks Chicago"] and isinstance(rec["kwargs"]["exclude_domains"], list)
+    assert "[email]" in rec["response"]["results"][0]["content"]
+
+
+def test_failed_tavily_call_is_recorded(tmp_path):
+    import json
+    ctx = make_ctx(tmp_path, tavily=FakeTavily(fail=True))
+    call(ctx, "web_search", {"query": "x"})
+    ctx.log.close()
+    ev = [e for e in read_events(ctx.log.dir) if e["type"] == "tavily"][0]
+    assert ev["error"].startswith("ConnectionError") and ev["credits"] == 0
+    assert json.loads((ctx.log.dir / ev["path"]).read_text(encoding="utf-8"))["response"] is None

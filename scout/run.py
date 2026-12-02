@@ -27,6 +27,7 @@ class RunContext:
         self._chat_factory = chat_factory or settings.chat_model
         self._chats: dict[str, Any] = {}
         self._tavily = tavily
+        self._tavily_n = 0
         conc = self.cfg["concurrency"]
         self.llm_slots = asyncio.Semaphore(conc["llm"])
         self.tavily_slots = asyncio.Semaphore(conc["tavily"])
@@ -56,10 +57,30 @@ class RunContext:
         return self._tavily
 
     async def tavily_call(self, method: str, *args: Any, credits: int = 1, **kwargs: Any) -> dict[str, Any]:
-        async with self.tavily_slots:
-            res = await getattr(self.tavily(), method)(*args, **kwargs)
-        self.budget.tavily_credits += credits
-        return res
+        """Call Tavily, then record the full request and raw response in tavily/NNNN-<method>.json (redacted)
+        and log one `tavily` event pointing to it. The recordings make later replays possible."""
+        self._tavily_n += 1
+        rel = f"tavily/{self._tavily_n:04d}-{method}.json"
+        t0 = time.monotonic()
+        res: Any = None
+        error: str | None = None
+        try:
+            async with self.tavily_slots:
+                res = await getattr(self.tavily(), method)(*args, **kwargs)
+            self.budget.tavily_credits += credits
+            return res
+        except Exception as e:
+            error = f"{type(e).__name__}: {e}"[:500]
+            raise
+        finally:
+            seconds = round(time.monotonic() - t0, 2)
+            self.log.save_json(rel, {"method": method, "args": list(args), "kwargs": kwargs, "seconds": seconds,
+                                     "error": error, "response": res})
+            shown = {k: (f"{len(v)} domains" if k == "exclude_domains" else v) for k, v in kwargs.items()}
+            results = res.get("results") if isinstance(res, dict) else None
+            self.log.event("tavily", method=method, request={"args": list(args), **shown}, seconds=seconds,
+                           results=len(results) if isinstance(results, list) else None,
+                           credits=credits if error is None else 0, error=error, path=rel)
 
     # --- model calls, each logged as one model_call event ---------------------------------------
     def _check_model_budget(self) -> None:

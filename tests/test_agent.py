@@ -39,7 +39,10 @@ def test_reaches_target_and_writes_a_complete_log(tmp_path):
     report = (run_dir / "report.md").read_text(encoding="utf-8")
     assert "> **Complete**: 2 of 2 firms found." in report and "### Turn 3" in report
     assert report.count("→ **qualified**") == 2 and "**Firms returned**" in report
-    assert all(e.get("call") for e in events if e["type"] in ("verdict", "page_stored"))
+    assert all(e.get("call") for e in events if e["type"] in ("verdict", "page_stored", "tavily"))
+    raw = [e for e in events if e["type"] == "tavily"]
+    assert raw and all((run_dir / e["path"]).exists() for e in raw)
+    assert "raw Tavily responses" in report
     assert json.loads((run_dir / "results.json").read_text(encoding="utf-8"))["returned"] == 2
 
 
