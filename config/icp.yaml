@@ -195,10 +195,10 @@ budget:                        # per run; hitting any cap ends the run as partia
   max_page_reads: 12
   max_qualify: 15
   max_tokens: 400000
-  max_seconds: 600
+  max_seconds: 1500
   max_consecutive_errors: 3
 
 concurrency:
   llm: 2                       # model calls in flight within one run
   tavily: 4                    # Tavily calls in flight within one run
-  runs: 1                      # runs in parallel during `scout eval`
+  runs: 3                      # runs in parallel during `scout eval`
