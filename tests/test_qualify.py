@@ -89,7 +89,7 @@ def test_extra_qualified_firms_are_surplus(tmp_path):
 
 
 def test_wrong_guessed_domain_falls_back_to_a_name_lookup(tmp_path):
-    # Bug 2 (eval-20261202-205432): the model passed made-up domains; 30 of 145 checks ended "no_site_content".
+    # Bug 1 (eval-20261202-205432): the model passed made-up domains; 30 of 145 checks ended "no_site_content".
     ctx = make_ctx(tmp_path)
     out = run(qualify_firm(ctx, "Acme Advisors", "acme-advisors.com"))
     assert out["status"] == "qualified" and out["domain"] == "acmeadvisors.com"

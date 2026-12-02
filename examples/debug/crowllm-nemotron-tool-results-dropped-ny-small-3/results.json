@@ -1,0 +1,50 @@
+{
+  "run_id": "ny-small-3",
+  "input_id": "ny-small-3",
+  "status": "partial",
+  "stop_reason": "model_stopped",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 25,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 0,
+  "firms": [],
+  "not_returned": [],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 51.1,
+    "model_calls": 8,
+    "tokens_input": 10205,
+    "tokens_output": 1540,
+    "tokens_total": 11745,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 10205,
+        "output": 1540,
+        "calls": 8
+      }
+    },
+    "tool_calls": 15,
+    "searches": 15,
+    "page_reads": 0,
+    "qualify_calls": 0,
+    "tavily_credits_estimated": 15
+  },
+  "shortfall": "0 of 3 firms verified; stopped because model_stopped; 0 checked firms did not pass, 0 checks failed with errors"
+}

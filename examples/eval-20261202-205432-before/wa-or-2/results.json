@@ -1,0 +1,384 @@
+{
+  "run_id": "wa-or-2",
+  "input_id": "wa-or-2",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "OR",
+      "WA"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 2,
+  "firms": [
+    {
+      "name": "Cascadia Capital",
+      "domain": "cascadiacapital.com",
+      "website": "https://cascadiacapital.com",
+      "pages": [
+        "https://www.cascadiacapital.com/team/michael-del-pero",
+        "https://www.cascadiacapital.com/team",
+        "https://www.cascadiacapital.com/team/michael-butler",
+        "https://www.cascadiacapital.com/news/new-hires-and-promotions-building-with-intention-at-cascadia",
+        "https://www.cascadiacapital.com",
+        "https://www.cascadiacapital.com/wp-content/uploads/2022/02/Cascadia-Energy-Transition-Climate-Tech-Overview-Summer-2022.pdf"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Seattle",
+      "hq_state": "WA",
+      "hq_country": "US",
+      "headcount": "70-100",
+      "sectors": [
+        "Industrials (Engineered Products, Materials Technology, Specialty Electronics)",
+        "Technology / Enterprise SaaS / IT Services",
+        "Energy Transition & Climate Tech",
+        "Healthcare",
+        "Consumer, Retail & E-Commerce",
+        "Food & Beverage / Agribusiness",
+        "Business Services (BPO)",
+        "Restructuring & Special Situations"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (private placements, debt & equity)",
+        "corporate divestitures",
+        "recapitalizations / partial liquidity",
+        "debt financing & restructuring",
+        "strategic advisory / fairness opinions"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We are a trusted financial advisor and leading independent investment bank for founder, family owned, and private equity-backed companies. We provide capital markets advisory, to fuel and finance growth, and manage full and partial liquidity transactions.",
+          "verified": true,
+          "source_url": "https://www.cascadiacapital.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We are different from most investment banks because we are not conflicted by trading, lending, research, or cross-selling business.",
+          "verified": true,
+          "source_url": "https://www.cascadiacapital.com/team"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Leading diversified investment bank • M&A, private placements, advisory services",
+          "verified": true,
+          "source_url": "https://www.cascadiacapital.com/wp-content/uploads/2022/02/Cascadia-Energy-Transition-Climate-Tech-Overview-Summer-2022.pdf"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquartered in Seattle, with bankers in Los Angeles, Minneapolis, and Nashville",
+          "verified": true,
+          "source_url": "https://www.cascadiacapital.com/wp-content/uploads/2022/02/Cascadia-Energy-Transition-Climate-Tech-Overview-Summer-2022.pdf"
+        },
+        {
+          "field": "headcount",
+          "quote": "investment banking professionals transactions completed, with more than $17.8 billion in aggregate value 70 18 440+",
+          "verified": true,
+          "source_url": "https://www.cascadiacapital.com/wp-content/uploads/2022/02/Cascadia-Energy-Transition-Climate-Tech-Overview-Summer-2022.pdf"
+        },
+        {
+          "field": "sectors",
+          "quote": "Michael Del Pero Managing Director Engineered Products & Solutions Material Technology Specialty Electronics",
+          "verified": true,
+          "source_url": "https://www.cascadiacapital.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "John Dean Managing Director Aesthetic Medicine Healthcare Products & Distribution Healthcare Services",
+          "verified": true,
+          "source_url": "https://www.cascadiacapital.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Everett W. Currier III Managing Director Renewable Power: Solar/BESS Energy Transition Services Energy Transition Supply Chain/Grid Products",
+          "verified": true,
+          "source_url": "https://www.cascadiacapital.com/team"
+        }
+      ],
+      "reasoning": "The site describes Cascadia as an independent investment bank focused on M&A, private placements and capital markets advisory, with a Restructuring & Special Situations group — a classic boutique investment bank, not a bulge bracket or advisory-only shop. The firm's overview deck states it is headquartered in Seattle with roughly 70 investment banking professionals and 18 Managing Directors (2022 figures; headcount has since grown with 12 senior hires noted in a 2025 announcement)."
+    },
+    {
+      "name": "Liberty Ridge Advisors",
+      "domain": "libertyra.com",
+      "website": "https://libertyra.com",
+      "pages": [
+        "https://www.libertyra.com/contact",
+        "https://www.libertyra.com/about-index",
+        "https://libertyra.com/about",
+        "https://libertyra.com/industries/family-owned-founder-led",
+        "https://www.libertyra.com/latest-news/2022/1/4/liberty-ridge-advisors-announces-the-sale-of-axi-education-solutions",
+        "https://www.libertyra.com/transactions-index"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Seattle",
+      "hq_state": "WA",
+      "hq_country": "US",
+      "headcount": "2-2",
+      "sectors": [
+        "aerospace",
+        "manufacturing",
+        "food & beverage production and distribution",
+        "building products and materials",
+        "education technology",
+        "specialty contractors"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "divestitures",
+        "management buyouts",
+        "recapitalizations",
+        "capital transactions"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Liberty Ridge Advisors provides merger and acquisition advisory services for Pacific Northwest privately held businesses including capital transactions, mergers, acquisitions, and recapitalizations.",
+          "verified": true,
+          "source_url": "https://www.libertyra.com/latest-news/2022/1/4/liberty-ridge-advisors-announces-the-sale-of-axi-education-solutions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "I don't believe I could have selected a better investment bank to work with through this transaction.",
+          "verified": true,
+          "source_url": "https://www.libertyra.com/latest-news/2022/1/4/liberty-ridge-advisors-announces-the-sale-of-axi-education-solutions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Michael holds FINRA Series 7, 63, 65 and 79 licenses, and is responsible for M&A execution as well as leading valuation, research, and financial analysis functions.",
+          "verified": true,
+          "source_url": "https://www.libertyra.com/about-index"
+        },
+        {
+          "field": "hq",
+          "quote": "500 Union Street, Suite 1005Seattle, WA 98101",
+          "verified": true,
+          "source_url": "https://www.libertyra.com/contact"
+        },
+        {
+          "field": "hq",
+          "quote": "Liberty Ridge Advisors works with business owners across the country from one office in downtown Seattle.",
+          "verified": true,
+          "source_url": "https://www.libertyra.com/contact"
+        },
+        {
+          "field": "headcount",
+          "quote": "Leif Johnson and Michael Bennett, Managing Partners",
+          "verified": true,
+          "source_url": "https://www.libertyra.com/contact"
+        },
+        {
+          "field": "headcount",
+          "quote": "Meet the leadership team",
+          "verified": true,
+          "source_url": "https://www.libertyra.com/about-index"
+        },
+        {
+          "field": "sectors",
+          "quote": "Liberty Ridge Advisors offers concentrated experience and expertise in key industries including food products, aerospace, building materials and cons",
+          "verified": true,
+          "source_url": "https://www.libertyra.com/latest-news/2022/1/4/liberty-ridge-advisors-announces-the-sale-of-axi-education-solutions"
+        },
+        {
+          "field": "sectors",
+          "quote": "including Aerospace, Food/Beverage Production & Distribution, Manufacturing, and Building Products and Services",
+          "verified": true,
+          "source_url": "https://www.libertyra.com/about-index"
+        }
+      ],
+      "reasoning": "Small independent M&A advisory/investment bank founded in 2017, run by its two co-founding partners, advising privately held (largely family-owned/founder-led) businesses on sales, recapitalizations, mergers and divestitures; single office in downtown Seattle. Clients and licensing (FINRA Series 79) point to investment-bank positioning; qualifies for the target boutique/M&A-advisory profile."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Baldwin M&A Partners",
+      "domain": "baldwinmapartners.com",
+      "website": "https://baldwinmapartners.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    }
+  ],
+  "surplus": [
+    {
+      "name": "Tullius Partners",
+      "domain": "tullius.com",
+      "website": "https://tullius.com",
+      "pages": [
+        "https://tullius.com/transactions",
+        "https://tullius.com/transaction/tullius-partners-raises-capital-for-values-identifier",
+        "https://tullius.com/seattle-ma-advisory",
+        "https://tullius.com/home",
+        "https://tullius.com/transaction/nonprofit-resources-acquires-arden-solutions-association-management",
+        "https://tullius.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Seattle",
+      "hq_state": "WA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "capital raising",
+        "exit/succession planning",
+        "strategic planning"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Tullius Partners is a strategic Financial and M&A Advisory firm headquartered in Seattle, WA. With decades of experience in mergers and acquisitions (M&A), our boutique firm has established itself as a trusted partner across North America.",
+          "verified": true,
+          "source_url": "https://tullius.com/seattle-ma-advisory"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Tullius Partners Raises Capital for Values Identifier",
+          "verified": true,
+          "source_url": "https://tullius.com/home"
+        },
+        {
+          "field": "hq",
+          "quote": "headquartered in Seattle, WA",
+          "verified": true,
+          "source_url": "https://tullius.com/seattle-ma-advisory"
+        },
+        {
+          "field": "hq",
+          "quote": "Mailing Address: 4742 42nd Ave SW #102 Seattle, WA 98116",
+          "verified": true,
+          "source_url": "https://tullius.com/transactions"
+        }
+      ],
+      "reasoning": "Self-described boutique M&A advisory firm headquartered in Seattle, WA, whose main lines are sell-side/buy-side M&A advisory plus capital raising (e.g., \"Tullius Partners Raises Capital for Values Identifier\"), fitting an independent boutique investment bank. Headcount is not stated on the pages, so it is left null."
+    },
+    {
+      "name": "Alexander Hutton",
+      "domain": "alexanderhutton.com",
+      "website": "https://alexanderhutton.com",
+      "pages": [
+        "https://alexanderhutton.com/contact",
+        "https://alexanderhutton.com/team/244852",
+        "https://alexanderhutton.com/about",
+        "https://alexanderhutton.com/team",
+        "https://alexanderhutton.com",
+        "https://alexanderhutton.com/transactions"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Seattle",
+      "hq_state": "WA",
+      "hq_country": "US",
+      "headcount": "12-?",
+      "sectors": [
+        "Business Services",
+        "Industrials",
+        "Manufacturing",
+        "Technology"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "debt advisory / capital raising",
+        "value acceleration program"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We are an independent middle market investment banking firm with 230+ completed transactions totaling $4.5 billion in value. Founded in 1986",
+          "verified": true,
+          "source_url": "https://alexanderhutton.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "SEATTLE, WA – Alexander Hutton is pleased to announce the acquisition of its client Collinear Group by Capgemini",
+          "verified": true,
+          "source_url": "https://alexanderhutton.com/transactions"
+        },
+        {
+          "field": "headcount",
+          "quote": "#### James Thompson Managing Director & CEO ... #### Tony Richardson Managing Director ... #### Stephen Humphreys Managing Director ... #### Scott Hardman Chairman ... #### Ben Thacker Associate ... #### Zach Goo Analyst",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Business Services",
+          "verified": true,
+          "source_url": "https://alexanderhutton.com/transactions"
+        },
+        {
+          "field": "sectors",
+          "quote": "Industrials",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Manufacturing",
+          "verified": true,
+          "source_url": "https://alexanderhutton.com/transactions"
+        },
+        {
+          "field": "sectors",
+          "quote": "Strategic Advisor | Technology",
+          "verified": true,
+          "source_url": "https://alexanderhutton.com/team"
+        }
+      ],
+      "reasoning": "Self-described independent middle market investment bank doing M&A and debt advisory since 1986; transactions are datelined from Seattle, WA and the contact phone is a 206 (Seattle) number, supporting Seattle HQ. Team page shows 12 members (page truncated, so the count may be slightly higher), fitting the 2-200 boutique profile."
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "seconds": 126.2,
+    "model_calls": 7,
+    "tokens_input": 25006,
+    "tokens_output": 11625,
+    "tokens_total": 36631,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 3966,
+        "output": 553,
+        "calls": 3
+      },
+      "judge": {
+        "input": 21040,
+        "output": 11072,
+        "calls": 4
+      }
+    },
+    "tool_calls": 7,
+    "searches": 2,
+    "page_reads": 0,
+    "qualify_calls": 5,
+    "tavily_credits_estimated": 8
+  }
+}

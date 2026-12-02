@@ -1,0 +1,724 @@
+{
+  "run_id": "ny-restructuring-2",
+  "input_id": "ny-restructuring-2",
+  "status": "partial",
+  "stop_reason": "max_seconds",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "firm_types": [
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 1,
+  "firms": [
+    {
+      "name": "Getzler Henrich",
+      "domain": "getzlerhenrich.com",
+      "website": "https://getzlerhenrich.com",
+      "pages": [
+        "https://getzlerhenrich.com/team/charvi-gupta",
+        "https://getzlerhenrich.com/team/joel-i-getzler",
+        "https://getzlerhenrich.com/team/robert-gorin",
+        "https://getzlerhenrich.com/getzler-henrich-names-ann-huynh-managing-director-and-co-head-of-houston-office",
+        "https://getzlerhenrich.com/wp-content/uploads/2024/02/Getzler-Henrich-Real-Estate-and-Hospitality-One-Page-Overview-2024.pdf",
+        "https://getzlerhenrich.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "restructuring_advisory",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "commercial real estate",
+        "hospitality"
+      ],
+      "services": [
+        "turnaround & restructuring advisory",
+        "bankruptcy advisory",
+        "workouts and business plan analysis",
+        "liquidity management",
+        "chief restructuring officer / fiduciary services",
+        "interim management",
+        "lease restructuring",
+        "litigation support and expert testimony",
+        "note sales and property dispositions",
+        "M&A advisory (per Houston office announcement)"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Getzler Henrich leverages the Hilco Global platform to provide a comprehensive range of advisory services to stressed and distressed businesses and their stakeholders across the U.S.",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/wp-content/uploads/2024/02/Getzler-Henrich-Real-Estate-and-Hospitality-One-Page-Overview-2024.pdf"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Joel I. Getzler is Chairman and Senior Advisor – Turnaround & Restructuring in the Professional Services division at Hilco Global.",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/team/joel-i-getzler"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our Range of Services Bankruptcy advisory Fiduciary Services Financial Advisory: Workouts, Restructuring, Business Plan Analysis, Liquidity Management",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/wp-content/uploads/2024/02/Getzler-Henrich-Real-Estate-and-Hospitality-One-Page-Overview-2024.pdf"
+        },
+        {
+          "field": "hq",
+          "quote": "NEW YORK BOSTON CHICAGO DETROIT MIAMI PHILADELPHIA",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/wp-content/uploads/2024/02/Getzler-Henrich-Real-Estate-and-Hospitality-One-Page-Overview-2024.pdf"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our team has extensive experience in commercial real estate and hospitality, both as advisors and operators",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/wp-content/uploads/2024/02/Getzler-Henrich-Real-Estate-and-Hospitality-One-Page-Overview-2024.pdf"
+        }
+      ],
+      "reasoning": "The site shows a turnaround/restructuring and distressed-advisory practice (bankruptcy advisory, workouts, CRO work) operating as part of the larger Hilco Global platform, so it is a restructuring advisory rather than an independent boutique. HQ is inferred from the first-listed office (New York) since no office is explicitly marked as headquarters."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "M3 Partners",
+      "domain": "m3partners.com",
+      "website": "https://m3partners.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Theatine Partners",
+      "domain": "theatinepartners.com",
+      "website": "https://theatinepartners.com",
+      "pages": [
+        "https://www.theatinepartners.com/about-the-firm",
+        "https://www.theatinepartners.com/about-richard-j-shinder",
+        "https://www.theatinepartners.com/experience-overview",
+        "https://www.theatinepartners.com/case-studies",
+        "https://www.theatinepartners.com"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:state:CT",
+      "firm_type": "restructuring_advisory",
+      "hq_city": "Greenwich",
+      "hq_state": "CT",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "restructuring and special situations advisory",
+        "fiduciary / independent director services",
+        "consulting",
+        "capital raising advisory (per client testimonial: 'two successful capital raising exercises')"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We have deep and relevant experience working with companies in transition facing complex financial and operational challenges, with a focus on distressed, bankruptcy, insolvency, and other special situations.",
+          "verified": true,
+          "source_url": "https://www.theatinepartners.com/case-studies"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Theatine Partners is an investment banking advisory and fiduciary services boutique offering independent, comprehensive guidance and strategic advice to companies, financial sponsors, creditors, Boards of Directors and other stakeholders",
+          "verified": true,
+          "source_url": "https://www.theatinepartners.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our founder, Richard Shinder, is (as of February 2026) now the co-CEO of Ensis Partners, a boutique investment banking firm, through which he conducts and continues to offer sophisticated, comprehensive, and solutions-oriented services to a range of investment banking clients. Theatine Partners continues to offer select consulting and fiduciary capabilities as further described herein.",
+          "verified": true,
+          "source_url": "https://www.theatinepartners.com/about-the-firm"
+        },
+        {
+          "field": "hq",
+          "quote": "Shinder is the founder and Managing Partner of Theatine Partners, an advisory and fiduciary services boutique based in Greenwich, Connecticut.",
+          "verified": true,
+          "source_url": "https://www.theatinepartners.com/about-richard-j-shinder"
+        }
+      ],
+      "reasoning": "Pages present Theatine as an independent advisory/fiduciary boutique whose dominant focus is distressed, bankruptcy, insolvency and special-situations work, fitting restructuring advisory; note the founder now serves as co-CEO of Ensis Partners and Theatine continues select consulting/fiduciary work, so the boutique_investment_bank label is a plausible alternative, hence medium confidence. Location is explicitly Greenwich, Connecticut; no headcount stated or countable on the pages."
+    },
+    {
+      "name": "Ducera Partners LLC",
+      "domain": "ducerapartners.com",
+      "website": "https://ducerapartners.com",
+      "pages": [
+        "https://ducerapartners.com/news-and-insights/andre-kursancew-joins-ducera-partners-as-a-managing-director-in-the-firms-mergers-and-acquisitions-group",
+        "https://ducerapartners.com/uncategorized/andrew-vogt-joins-ducera-partners-as-a-managing-director-in-the-firms-mergers-and-acquisitions-group",
+        "https://ducerapartners.com/leadership",
+        "https://ducerapartners.com/news/eli-silverman-joins-ducera-partners-as-a-managing-director",
+        "https://ducerapartners.com/news/ducera-partners-announces-west-coast-expansion",
+        "https://ducerapartners.com/news/colin-adams-joins-ducera-partners-as-a-partner"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "35-?",
+      "sectors": [],
+      "services": [
+        "M&A advisory",
+        "strategic advisory",
+        "restructuring",
+        "liability management",
+        "capital markets",
+        "growth capital"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Ducera Partners LLC (“Ducera”) a leading investment bank",
+          "verified": true,
+          "source_url": "https://ducerapartners.com/news-and-insights/andre-kursancew-joins-ducera-partners-as-a-managing-director-in-the-firms-mergers-and-acquisitions-group"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Ducera Partners, a leading independent investment bank headquartered in New York City, announced a strategic expansion with the opening of an office in Los Angeles",
+          "verified": true,
+          "source_url": "https://ducerapartners.com/news/ducera-partners-announces-west-coast-expansion"
+        },
+        {
+          "field": "hq",
+          "quote": "a leading independent investment bank headquartered in New York City",
+          "verified": true,
+          "source_url": "https://ducerapartners.com/news/ducera-partners-announces-west-coast-expansion"
+        },
+        {
+          "field": "sectors",
+          "quote": "Ducera Partners has advised on over $850 billion in transactions across various industries",
+          "verified": true,
+          "source_url": "https://ducerapartners.com/news-and-insights/andre-kursancew-joins-ducera-partners-as-a-managing-director-in-the-firms-mergers-and-acquisitions-group"
+        },
+        {
+          "field": "headcount",
+          "quote": "Michael Kramer\n\n  Partner and Chief Executive Officer",
+          "verified": true,
+          "source_url": "https://ducerapartners.com/leadership"
+        }
+      ],
+      "reasoning": "The firm's own pages repeatedly describe Ducera as \"a leading independent investment bank headquartered in New York City\" with expertise in M&A, restructuring, liability management, capital markets and growth capital — an independent advisory shop, not a broker, investor or consulting firm. The leadership page lists 35 named members (11 partners, 9 managing directors, 12 director-level, a CHRO and 2 senior advisors), which is senior staff only, so total headcount is at least 35; no upper bound is stated."
+    },
+    {
+      "name": "Gordian Group",
+      "domain": "gordiangroup.com",
+      "website": "https://gordiangroup.com",
+      "pages": [
+        "https://gordiangroup.com/our-firm/contact-us",
+        "https://gordiangroup.com/gordian-group-xip-renewable-power-advisory-partnership",
+        "https://gordiangroup.com/leadership/peter-s-kaufman",
+        "https://gordiangroup.com",
+        "https://gordiangroup.com/leadership/henry-f-owsley",
+        "https://gordiangroup.com/category/media-coverage/video"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "distressed and complex situations",
+        "financial restructuring",
+        "renewable power",
+        "infrastructure"
+      ],
+      "services": [
+        "financial restructuring advisory",
+        "distressed M&A advisory",
+        "capital raising / financing",
+        "expert witness services"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Gordian Group is one of the nation's leading independent investment bank providing financial advisory services in distressed and complex situations.",
+          "verified": true,
+          "source_url": "https://gordiangroup.com"
+        },
+        {
+          "field": "hq",
+          "quote": "We look forward to seeing you at our new office at Tower 56, 126 East 56th Street, 14th Floor, New York, NY 10022.",
+          "verified": true,
+          "source_url": "https://gordiangroup.com/our-firm/contact-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "financial advisory services in distressed and complex situations",
+          "verified": true,
+          "source_url": "https://gordiangroup.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Gordian Group and Expedition Infrastructure Partners announce a strategic partnership to deliver restructuring and capital solutions",
+          "verified": true,
+          "source_url": "https://gordiangroup.com/gordian-group-xip-renewable-power-advisory-partnership"
+        }
+      ],
+      "reasoning": "Self-described independent investment bank focused on distressed situations, headquartered in New York; qualifies as a boutique investment bank. Headcount is not stated on the pages."
+    },
+    {
+      "name": "Oak Point Advisors",
+      "domain": "oakpointadvisors.com",
+      "website": "https://oakpointadvisors.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "M3 Partners",
+      "domain": "m3-partners.com",
+      "website": "https://m3-partners.com",
+      "pages": [
+        "https://m3-partners.com/our-people",
+        "https://m3-partners.com/senior-team/seth-herman",
+        "https://m3-partners.com/senior-team/brian-griffith",
+        "https://m3-partners.com/about-us",
+        "https://m3-partners.com/transaction-advisory",
+        "https://m3-partners.com"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "restructuring_advisory",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "25-35",
+      "sectors": [
+        "Business Services",
+        "Construction",
+        "Consumer and Retail",
+        "Cryptocurrency",
+        "Energy",
+        "Industrials",
+        "Manufacturing",
+        "Media",
+        "Mining",
+        "Restaurants",
+        "Technology",
+        "Healthcare",
+        "Real Estate",
+        "Automotive",
+        "Financial Services"
+      ],
+      "services": [
+        "Turnaround and Restructuring",
+        "Transaction Advisory",
+        "Interim Management",
+        "Performance Improvement",
+        "Testimony and Litigation Support"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Turnaround and Restructuring",
+          "verified": true,
+          "source_url": "https://m3-partners.com/senior-team/brian-griffith"
+        },
+        {
+          "field": "firm_type",
+          "quote": "advising the Special Committee of MultiColor on its Chapter 11 restructuring, advising Anchor Glass on its comprehensive out-of-court recapitalization transaction",
+          "verified": true,
+          "source_url": "https://m3-partners.com/senior-team/seth-herman"
+        },
+        {
+          "field": "headcount",
+          "quote": "Mohsin Y. Meghji Managing Partner Robert D. Drain Senior Advisor and Co-Head of Fiduciary Services ... Benjamin Wertz",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Business Services - Construction - Consumer and Retail - Cryptocurrency - Energy - Industrials - Manufacturing - Media - Mining - Restaurants - Technology",
+          "verified": true,
+          "source_url": "https://m3-partners.com/senior-team/seth-herman"
+        },
+        {
+          "field": "sectors",
+          "quote": "which include financial services, retail, real estate development, healthcare, energy, consumer products, manufacturing, automotive and food services",
+          "verified": true,
+          "source_url": "https://m3-partners.com/senior-team/brian-griffith"
+        }
+      ],
+      "reasoning": "Core business is turnaround/restructuring advisory (Chapter 11, out-of-court recapitalizations, lender-group advice), supplemented by transaction advisory, interim management and performance improvement; the provided pages show no headquarters address, so location fields are null. Team page lists roughly 30 named professionals."
+    },
+    {
+      "name": "Aurora Management Partners",
+      "domain": "auroramp.com",
+      "website": "https://auroramp.com",
+      "pages": [
+        "https://www.auroramp.com/contact-us",
+        "https://www.auroramp.com/fm-coal-successfully-emerges-from-chapter-11-bankruptcy-under-auroras-leadership",
+        "https://www.auroramp.com/aurora-adds-phil-slaght-director-to-cleveland-office",
+        "https://www.auroramp.com/aurora-management-partners-appointed-federal-receiver-for-pyote-water-systems",
+        "https://www.auroramp.com/aurora-welcomes-new-consultants",
+        "https://www.auroramp.com"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:state:NC",
+      "firm_type": "restructuring_advisory",
+      "hq_city": "Charlotte",
+      "hq_state": "NC",
+      "hq_country": "US",
+      "headcount": "8-?",
+      "sectors": [
+        "Diversified"
+      ],
+      "services": [
+        "Turnaround and restructuring advisory",
+        "Business consulting and interim management",
+        "Financial advisory services",
+        "Creditor services",
+        "Investor services",
+        "Corporate governance advisory services"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Aurora has grown to become one of the country's most respected turnaround and restructuring consulting firms.",
+          "verified": true,
+          "source_url": "https://www.auroramp.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "FM Coal LLC filed for Chapter 11 bankruptcy protection on September 1st, 2020 with Aurora Management Partners named Financial Advisor to the debtors.",
+          "verified": true,
+          "source_url": "https://www.auroramp.com/fm-coal-successfully-emerges-from-chapter-11-bankruptcy-under-auroras-leadership"
+        },
+        {
+          "field": "firm_type",
+          "quote": "The organization specializes in business consulting services, creditor services, investor services and corporate governance advisory services.",
+          "verified": true,
+          "source_url": "https://www.auroramp.com/aurora-adds-phil-slaght-director-to-cleveland-office"
+        },
+        {
+          "field": "hq",
+          "quote": "With offices in Atlanta, Charlotte, Chicago, and Cleveland, Aurora Management Partners provides business consulting and interim management, financial advisory services, creditor services, investor services, and corporate governance advisory services.",
+          "verified": true,
+          "source_url": "https://www.auroramp.com/aurora-welcomes-new-consultants"
+        },
+        {
+          "field": "hq",
+          "quote": "CHARLOTTE, NC (March 14, 2019): Aurora Management Partners is excited to welcome two new members to the firm",
+          "verified": true,
+          "source_url": "https://www.auroramp.com/aurora-welcomes-new-consultants"
+        },
+        {
+          "field": "sectors",
+          "quote": "Slaght brings to Aurora over 20 years of experience in management consulting in a wide-range of industries.",
+          "verified": true,
+          "source_url": "https://www.auroramp.com/aurora-adds-phil-slaght-director-to-cleveland-office"
+        },
+        {
+          "field": "headcount",
+          "quote": "### Executive Team",
+          "verified": true,
+          "source_url": "https://www.auroramp.com/contact-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "### Directors",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "The pages consistently describe Aurora as a turnaround and restructuring consulting firm (Ch. 11 debtor financial advisor, CRO and federal receiver appointments, creditor/investor services), fitting restructuring_advisory. Four offices are listed with none marked headquarters, but Charlotte, NC is the dateline of press releases and the contact office phone (704), so HQ is inferred there with medium confidence; headcount of 8 is only the executives and directors listed on the contact page."
+    },
+    {
+      "name": "Quest Turnaround Advisors LLC",
+      "domain": "questturnaround.com",
+      "website": "https://questturnaround.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Carl Marks Advisors (CMA)",
+      "domain": "thecmagroup.com",
+      "website": "https://thecmagroup.com",
+      "pages": [
+        "https://www.thecmagroup.com/team-members/michael-gordon",
+        "https://www.thecmagroup.com/2024/09/05/carl-marks-advisors-continues-to-expand-team-strengthen-ma-efforts",
+        "https://www.thecmagroup.com/team-members/brian-williams",
+        "https://www.thecmagroup.com/team-members/warren-h-feder",
+        "https://www.thecmagroup.com/team-members/keith-daniels",
+        "https://www.thecmagroup.com/turnaround-restructuring/team"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "consumer products",
+        "retail",
+        "healthcare",
+        "grocery",
+        "distribution and supply chain",
+        "manufacturing",
+        "industrial services",
+        "logistics",
+        "transportation",
+        "energy",
+        "food",
+        "home furnishings",
+        "business services"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising",
+        "financial restructuring",
+        "operational restructuring",
+        "interim management / CRO services",
+        "leveraged buyout advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Carl Marks Advisors, a leading investment bank offering financial and operational advisory services to middle-market companies",
+          "verified": true,
+          "source_url": "https://www.thecmagroup.com/2024/09/05/carl-marks-advisors-continues-to-expand-team-strengthen-ma-efforts"
+        },
+        {
+          "field": "firm_type",
+          "quote": "works closely with company owners, management teams, boards of directors, private equity groups, lenders and investors on corporate mergers, acquisitions, restructurings, leveraged buyouts and capital raises across a broad range of industries",
+          "verified": true,
+          "source_url": "https://www.thecmagroup.com/team-members/michael-gordon"
+        },
+        {
+          "field": "hq",
+          "quote": "NEW YORK, New York – September 5, 2024 –",
+          "verified": true,
+          "source_url": "https://www.thecmagroup.com/2024/09/05/carl-marks-advisors-continues-to-expand-team-strengthen-ma-efforts"
+        },
+        {
+          "field": "hq",
+          "quote": "**Home Base**  \nNew York City",
+          "verified": true,
+          "source_url": "https://www.thecmagroup.com/team-members/michael-gordon"
+        },
+        {
+          "field": "sectors",
+          "quote": "consumer products, physical and digital retail, healthcare, grocery, distribution and supply chain, and manufacturing",
+          "verified": true,
+          "source_url": "https://www.thecmagroup.com/team-members/keith-daniels"
+        },
+        {
+          "field": "sectors",
+          "quote": "industrial services, distribution, logistics, transportation, infrastructure-related businesses, and energy",
+          "verified": true,
+          "source_url": "https://www.thecmagroup.com/team-members/brian-williams"
+        }
+      ],
+      "reasoning": "The firm's own press release describes Carl Marks Advisors as \"a leading investment bank offering financial and operational advisory services to middle-market companies,\" engaged in M&A, capital raises, and restructurings — an independent boutique investment bank. The press release dateline and every team member's \"Home Base\" point to New York City as the principal office. No headcount is stated and the team page is truncated, so headcount is left null."
+    },
+    {
+      "name": "Gibbins Advisors, LLC",
+      "domain": "gibbinsadvisors.com",
+      "website": "https://gibbinsadvisors.com",
+      "pages": [
+        "https://gibbinsadvisors.com/contact",
+        "https://gibbinsadvisors.com/our-team/clare-moylan",
+        "https://gibbinsadvisors.com/experience-in-action/central-iowa",
+        "https://gibbinsadvisors.com/services",
+        "https://gibbinsadvisors.com",
+        "https://gibbinsadvisors.com/s/Gibbins-Advisors-Healthcare-Bankruptcy-Interim-2026-Report-v4-IP-mynj.pdf"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:state:TN",
+      "firm_type": "restructuring_advisory",
+      "hq_city": "Nashville",
+      "hq_state": "TN",
+      "hq_country": "US",
+      "headcount": "20-?",
+      "sectors": [
+        "Healthcare",
+        "Hospitals",
+        "Senior care / senior living",
+        "Skilled nursing",
+        "Physician practices / primary care"
+      ],
+      "services": [
+        "Financial restructuring (in-court and out-of-court)",
+        "Chief Restructuring Officer (CRO) services",
+        "Creditor-side financial advisory (lenders, bondholders, committees)",
+        "Operational turnaround",
+        "Asset monetization",
+        "Receiver / Chief Wind-Down Officer / Plan Administrator / Liquidating Trustee / Monitor",
+        "Expert testimony and litigation support"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Gibbins Advisors is a leading restructuring and transformation firm specializing in middle-market healthcare.",
+          "verified": true,
+          "source_url": "https://gibbinsadvisors.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our restructuring professionals design and execute practical frameworks that resolve complex financial challenges—leveraging tools such as bankruptcy, out-of-court negotiations, and creative settlement structures",
+          "verified": true,
+          "source_url": "https://gibbinsadvisors.com/services"
+        },
+        {
+          "field": "hq",
+          "quote": "Corporate Headquarters Gibbins Advisors, LLC 1900 Church Street, Suite 300. Nashville, Tennessee 37203",
+          "verified": true,
+          "source_url": "https://gibbinsadvisors.com/contact"
+        },
+        {
+          "field": "headcount",
+          "quote": "managed stakeholders and a 20-member Gibbins Advisors team to quantify, plan, and communicate opportunities",
+          "verified": true,
+          "source_url": "https://gibbinsadvisors.com/our-team/clare-moylan"
+        },
+        {
+          "field": "sectors",
+          "quote": "a leading restructuring and transformation firm specializing in middle-market healthcare",
+          "verified": true,
+          "source_url": "https://gibbinsadvisors.com"
+        }
+      ],
+      "reasoning": "The site unambiguously describes an independent restructuring firm (CRO, wind-down, creditor advisory, receivership roles) headquartered in Nashville, TN, focused on healthcare. Headcount is inferred only from an explicit reference to a 20-member Gibbins Advisors engagement team, so the true current staff count may differ, but it clearly sits within the 2-200 target range."
+    },
+    {
+      "name": "Force 10 Partners",
+      "domain": "force10partners.com",
+      "website": "https://force10partners.com",
+      "pages": [
+        "https://www.force10partners.com/team_member/nicholas-rubin",
+        "https://www.force10partners.com/team_member/mike-vanderley",
+        "https://www.force10partners.com/team",
+        "https://www.force10partners.com/services/investment-banking",
+        "https://www.force10partners.com",
+        "https://www.force10partners.com/engagements"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "restructuring_advisory",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "9-?",
+      "sectors": [
+        "real estate",
+        "restaurants",
+        "retail"
+      ],
+      "services": [
+        "corporate restructuring (in-court and out-of-court)",
+        "CRO / interim management",
+        "sell-side M&A (lower-middle-market distressed M&A and Section 363 sales)",
+        "capital raising in distressed situations",
+        "valuation and fairness/solvency opinion services",
+        "fiduciary services",
+        "litigation support",
+        "fund advisory",
+        "digital forensics"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "An advisory firm specializing in corporate restructuring, challenged businesses, litigation, and other special situations.",
+          "verified": true,
+          "source_url": "https://www.force10partners.com/team"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We are a leader in lower-middle-market distressed M&A and Section 363 sales and have also completed numerous out-of-court transactions.",
+          "verified": true,
+          "source_url": "https://www.force10partners.com/services/investment-banking"
+        },
+        {
+          "field": "headcount",
+          "quote": "## Team Members",
+          "verified": true,
+          "source_url": "https://www.force10partners.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Mike leads the firm’s real estate and real estate capital markets practice",
+          "verified": true,
+          "source_url": "https://www.force10partners.com/team_member/mike-vanderley"
+        },
+        {
+          "field": "sectors",
+          "quote": "Force 10 led the successful restructuring of BurgerFi and Anthony’s Coal Fired Pizza, two popular dining chains",
+          "verified": true,
+          "source_url": "https://www.force10partners.com/engagements"
+        },
+        {
+          "field": "sectors",
+          "quote": "this national retailer specializing in workplace refreshment solutions via vending machines",
+          "verified": true,
+          "source_url": "https://www.force10partners.com/engagements"
+        }
+      ],
+      "reasoning": "The site positions Force 10 primarily as a special-situations/corporate restructuring advisory (restructurings, CRO roles, creditor-committee work), with a related investment banking arm covering distressed sell-side M&A and capital. Firm type is unambiguous, but the pages never state a headquarters location, and the team page is truncated after 9 members, so location and headcount rest on partial signals."
+    },
+    {
+      "name": "RK Consultants LLC",
+      "domain": "rkconsultantsllc.com",
+      "website": "https://rkconsultantsllc.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 1552.0,
+    "model_calls": 24,
+    "tokens_input": 187650,
+    "tokens_output": 32893,
+    "tokens_total": 220543,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 152069,
+        "output": 12700,
+        "calls": 15
+      },
+      "judge": {
+        "input": 35581,
+        "output": 20193,
+        "calls": 9
+      }
+    },
+    "tool_calls": 31,
+    "searches": 14,
+    "page_reads": 3,
+    "qualify_calls": 14,
+    "tavily_credits_estimated": 35
+  },
+  "shortfall": "1 of 2 firms verified; stopped because max_seconds; 12 checked firms did not pass, 0 checks failed with errors"
+}

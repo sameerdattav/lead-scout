@@ -1,0 +1,284 @@
+{
+  "run_id": "us-healthcare-3",
+  "input_id": "us-healthcare-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [
+      "healthcare"
+    ],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "Brentwood Capital Advisors",
+      "domain": "brentwoodcap.com",
+      "website": "https://brentwoodcap.com",
+      "pages": [
+        "https://www.brentwoodcap.com/team/bryan-cloncs",
+        "https://www.brentwoodcap.com/team",
+        "https://www.brentwoodcap.com/brentwood-capital-taps-dan-beuerlein-as-managing-director",
+        "https://www.brentwoodcap.com/family-owned",
+        "https://www.brentwoodcap.com",
+        "https://www.brentwoodcap.com/healthcare-technology"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Franklin",
+      "hq_state": "TN",
+      "hq_country": "US",
+      "headcount": "29-29",
+      "sectors": [
+        "Healthcare Services",
+        "Healthcare Technology",
+        "Business Services",
+        "Family-Owned Businesses"
+      ],
+      "services": [
+        "sell-side M&A",
+        "M&A advisory",
+        "capital raising (growth capital)",
+        "recapitalizations",
+        "corporate divestitures"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Brentwood Capital Advisors LLC (BCA), one of the nation’s premier independent investment banks serving growth-oriented, middle-market Healthcare Services, Healthcare Technology, and Business Services companies",
+          "verified": true,
+          "source_url": "https://www.brentwoodcap.com/brentwood-capital-taps-dan-beuerlein-as-managing-director"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquartered in Franklin, Tennessee, Brentwood Capital Advisors is one of the nation’s premier independent investment banks",
+          "verified": true,
+          "source_url": "https://www.brentwoodcap.com/brentwood-capital-taps-dan-beuerlein-as-managing-director"
+        },
+        {
+          "field": "headcount",
+          "quote": "Our Nashville TN Based Healthcare M&A Team",
+          "verified": true,
+          "source_url": "https://www.brentwoodcap.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "specializing in providing innovative, actionable, and no-conflict strategic and financial advice on mergers and acquisitions, recapitalizations, corporate divestitures, and growth capital to growth-oriented, middle market Healthcare Services, Healthcare Technology, and Business Services companies since 1999",
+          "verified": true,
+          "source_url": "https://www.brentwoodcap.com/brentwood-capital-taps-dan-beuerlein-as-managing-director"
+        },
+        {
+          "field": "sectors",
+          "quote": "Top middle market investment bank for Family-Owned Businesses",
+          "verified": true,
+          "source_url": "https://www.brentwoodcap.com/family-owned"
+        }
+      ],
+      "reasoning": "Pages explicitly describe an independent investment bank advising on M&A, recapitalizations, divestitures and growth capital, headquartered in Franklin, Tennessee; the team page lists 29 current members (excluding a memorial), qualifying it as an independent boutique investment bank within the 2-200 employee range."
+    },
+    {
+      "name": "Bailey & Company",
+      "domain": "bnco.com",
+      "website": "https://bnco.com",
+      "pages": [
+        "https://bnco.com/bailey-company-expands-healthcare-banking-team",
+        "https://bnco.com/bailey-company-expands-healthcare-banking-team-2",
+        "https://bnco.com/bailey-company-has-a-new-look-announces-new-name-new-website-and-new-office",
+        "https://bnco.com",
+        "https://bnco.com/insights/bailey-company-2024-wrap-and-2025-outlook",
+        "https://bnco.com/testimonials"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Brentwood",
+      "hq_state": "TN",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "healthcare services",
+        "healthcare IT & tech-enabled services",
+        "payer services / payer tech",
+        "pharma services, medtech & life sciences",
+        "medical technology & supply chain"
+      ],
+      "services": [
+        "sell-side and buy-side M&A advisory",
+        "equity and debt capital raising",
+        "private placements",
+        "financial restructurings"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "one of the country’s largest independent healthcare-focused investment banks serving lower-middle and middle market companies",
+          "verified": true,
+          "source_url": "https://bnco.com/bailey-company-expands-healthcare-banking-team-2"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We guide clients through mergers and acquisitions, equity and debt capital raises, private placements, and financial restructurings.",
+          "verified": true,
+          "source_url": "https://bnco.com"
+        },
+        {
+          "field": "hq",
+          "quote": "relocated and expanded its Nashville presence with a new headquarters in the recently developed Virginia Springs II in Brentwood",
+          "verified": true,
+          "source_url": "https://bnco.com/bailey-company-has-a-new-look-announces-new-name-new-website-and-new-office"
+        },
+        {
+          "field": "hq",
+          "quote": "The company’s new office is located at 5511 Virginia Way, Suite 200, Brentwood, TN 37027.",
+          "verified": true,
+          "source_url": "https://bnco.com/bailey-company-has-a-new-look-announces-new-name-new-website-and-new-office"
+        },
+        {
+          "field": "sectors",
+          "quote": "active across four key verticals: healthcare services, healthcare IT, payer tech and services, and pharma tech and services",
+          "verified": true,
+          "source_url": "https://bnco.com/insights/bailey-company-2024-wrap-and-2025-outlook"
+        }
+      ],
+      "reasoning": "Independent, sector-focused (healthcare) investment bank advising on M&A, capital raises, private placements and restructurings for lower-middle and middle-market clients — clearly an advisory-led boutique despite a mention of a \"strategic fund\" arm. HQ address is in Brentwood, TN (Nashville metro); the firm self-describes as Nashville-based. Total headcount is not stated (only \"twelve managing directors\" and a \"60%\" growth figure), so headcount is left null."
+    },
+    {
+      "name": "M&A Healthcare Advisors (MAHA)",
+      "domain": "mahealthcareadvisors.com",
+      "website": "https://mahealthcareadvisors.com",
+      "pages": [
+        "https://mahealthcareadvisors.com/ma-healthcare-advisors-maha-represents-serving-spirit-home-care-in-their-sale-to-pillar-health-group",
+        "https://mahealthcareadvisors.com/who-we-are",
+        "https://mahealthcareadvisors.com",
+        "https://mahealthcareadvisors.com/agent-of-broker-dealer-announcement",
+        "https://mahealthcareadvisors.com/ma-consulting",
+        "https://mahealthcareadvisors.com/category/press"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Los Angeles",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": "4-5",
+      "sectors": [
+        "Healthcare (lower-middle market)",
+        "Behavioral Health",
+        "Autism Services",
+        "I/DD",
+        "Hospice",
+        "Home Health",
+        "Home Care",
+        "Private Duty",
+        "Physician Practices",
+        "Physical Therapy",
+        "Staffing/Medical Recruiting",
+        "Facility-Based Care",
+        "Labs",
+        "Pharmacy"
+      ],
+      "services": [
+        "Sell-side M&A representation",
+        "M&A consulting (hourly and retainer)",
+        "Expert valuation",
+        "Private placements / capital raising",
+        "Restructuring assistance"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "M&A Healthcare Advisors (MAHA) is a FINRA-licensed boutique investment bank providing merger & acquisition advisory services to owners and operators in the lower-middle market healthcare industry",
+          "verified": true,
+          "source_url": "https://mahealthcareadvisors.com/who-we-are"
+        },
+        {
+          "field": "firm_type",
+          "quote": "M&A Healthcare Advisors (MAHA), is a boutique merger and acquisition (M&A) advisory group, focused on the lower-middle market healthcare industry",
+          "verified": true,
+          "source_url": "https://mahealthcareadvisors.com/ma-healthcare-advisors-maha-represents-serving-spirit-home-care-in-their-sale-to-pillar-health-group"
+        },
+        {
+          "field": "hq",
+          "quote": "Los Angeles, CA – July 11, 2023 – M&A Healthcare Advisors (MAHA) is pleased to announce",
+          "verified": true,
+          "source_url": "https://mahealthcareadvisors.com/ma-healthcare-advisors-maha-represents-serving-spirit-home-care-in-their-sale-to-pillar-health-group"
+        },
+        {
+          "field": "headcount",
+          "quote": "MIKE ABUD Senior Advisor",
+          "verified": true,
+          "source_url": "https://mahealthcareadvisors.com/who-we-are"
+        },
+        {
+          "field": "headcount",
+          "quote": "LEAH SIOBHAN Transaction Coordinator & Executive Assistant",
+          "verified": true,
+          "source_url": "https://mahealthcareadvisors.com/who-we-are"
+        },
+        {
+          "field": "headcount",
+          "quote": "Mark Thomas, Founder and Director of Operations",
+          "verified": true,
+          "source_url": "https://mahealthcareadvisors.com/agent-of-broker-dealer-announcement"
+        },
+        {
+          "field": "sectors",
+          "quote": "Behavioral Health, Autism Services, I/DD, Hospice, Home Health, Home Care, Private Duty, Physician Practices, Physical Therapy, Staffing/Medical Recruiting, Facility-Based Care, Labs, Not-for-Profits, and all types of Pharmacy",
+          "verified": true,
+          "source_url": "https://mahealthcareadvisors.com/ma-healthcare-advisors-maha-represents-serving-spirit-home-care-in-their-sale-to-pillar-health-group"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our full suite of services includes sell-side representation, M&A consulting, valuation services, private placements, and restructuring assistance.",
+          "verified": true,
+          "source_url": "https://mahealthcareadvisors.com/who-we-are"
+        }
+      ],
+      "reasoning": "The site explicitly self-describes the firm as a FINRA-licensed boutique investment bank whose core business is sell-side M&A advisory for lower-middle market healthcare companies. No office is explicitly labeled headquarters, so the Los Angeles, CA location rests on the press-release dateline and the 818 area-code phone, hence medium confidence; headcount is counted from the team page (4 members) plus one founder mentioned elsewhere (5)."
+    }
+  ],
+  "not_returned": [],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 135.5,
+    "model_calls": 8,
+    "tokens_input": 31813,
+    "tokens_output": 8260,
+    "tokens_total": 40073,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 15318,
+        "output": 1149,
+        "calls": 5
+      },
+      "judge": {
+        "input": 16495,
+        "output": 7111,
+        "calls": 3
+      }
+    },
+    "tool_calls": 9,
+    "searches": 4,
+    "page_reads": 2,
+    "qualify_calls": 3,
+    "tavily_credits_estimated": 9
+  }
+}

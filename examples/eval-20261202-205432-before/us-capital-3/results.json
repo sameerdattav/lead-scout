@@ -1,0 +1,822 @@
+{
+  "run_id": "us-capital-3",
+  "input_id": "us-capital-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [],
+    "firm_types": [
+      "capital_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "5Capital",
+      "domain": "5-capital.com",
+      "website": "https://5-capital.com",
+      "pages": [
+        "https://www.5-capital.com/leadership-team",
+        "https://www.5-capital.com/senior-advisors",
+        "https://www.5-capital.com/junior-professionals",
+        "https://www.5-capital.com/single-post/bootstrap-announces-first-close-of-bootstrap-europe-iii-s-c-sp",
+        "https://www.5-capital.com",
+        "https://www.5-capital.com/partners"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "capital_advisory",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": "3-?",
+      "sectors": [
+        "private equity",
+        "venture capital",
+        "private debt/credit",
+        "real estate",
+        "infrastructure",
+        "natural resources"
+      ],
+      "services": [
+        "fund placement / primary fundraising",
+        "secondary transactions",
+        "co-investments",
+        "capital markets transactions"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "A global placement agent and capital advisory firm specializing in raising capital for best-in-class private equity funds, other alternative investments, and capital markets transactions.",
+          "verified": true,
+          "source_url": "https://www.5-capital.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "5Capital's mission is to be the world's leading independent placement agent and advisory firm.",
+          "verified": true,
+          "source_url": "https://www.5-capital.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Chicago | Miami | New York | Los Angeles | Milwaukee | Tampa Bay | Atlanta | Munich | Tel Aviv | Taipei | Sydney",
+          "verified": true,
+          "source_url": "https://www.5-capital.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "primary fundraisings, secondary transactions, co-investments and relevant capital markets transactions in infrastructure, real estate, private equity/credit and venture capital",
+          "verified": true,
+          "source_url": "https://www.5-capital.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "We have a growing senior-level team consisting of current/former GPs, LPs, and fundraisers located in different parts of the word.",
+          "verified": true,
+          "source_url": "https://www.5-capital.com/senior-advisors"
+        }
+      ],
+      "reasoning": "The site repeatedly and explicitly describes the firm as an independent placement agent / capital advisory firm raising capital for private equity, venture, private debt and real assets funds, which maps directly to capital_advisory. Eleven offices are listed with none marked as headquarters, so the principal office is inferred as the first-listed city (Chicago); the team page names at least three professionals but appears truncated, so headcount is only a lower bound."
+    },
+    {
+      "name": "Praxess",
+      "domain": "praxess.com",
+      "website": "https://praxess.com",
+      "pages": [
+        "https://praxess.com/team/tom-kerestes",
+        "https://praxess.com/company/team",
+        "https://praxess.com/company/about",
+        "https://praxess.com/team/jamie-wildman",
+        "https://praxess.com/team/brian-mankwitz",
+        "https://praxess.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "capital_advisory",
+      "hq_city": "Nashville",
+      "hq_state": "TN",
+      "hq_country": "US",
+      "headcount": "6-6",
+      "sectors": [
+        "lower middle market",
+        "private equity",
+        "independent sponsors"
+      ],
+      "services": [
+        "fundraising for lower middle market private equity funds",
+        "private capital advisory for independent sponsors",
+        "co-investment equity program ($5-$25m alongside independent sponsors)"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We deliver tailored fundraising and capital solutions to private equity funds and independent sponsors",
+          "verified": true,
+          "source_url": "https://praxess.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We raise funds for lower middle market private investment firms",
+          "verified": true,
+          "source_url": "https://praxess.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Praxess Independent Sponsor Investment Program invests $5-$25m of equity alongside independent sponsors in their lower middle market transactions",
+          "verified": true,
+          "source_url": "https://praxess.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Values-based leaders in Nashville and Denver, focused on outcomes",
+          "verified": true,
+          "source_url": "https://praxess.com/company/team"
+        },
+        {
+          "field": "hq",
+          "quote": "#### Jamie Wildman\n\nManaging Partner - Nashville, TN",
+          "verified": true,
+          "source_url": "https://praxess.com/company/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "#### Jamie Wildman\n\nManaging Partner - Nashville, TN",
+          "verified": true,
+          "source_url": "https://praxess.com/company/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "#### Jennifer Forsyth, CFA, CPA\n\nManaging Director - Nashville, TN",
+          "verified": true,
+          "source_url": "https://praxess.com/company/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "#### Evan Goldberg\n\nAnalyst - Nashville, TN",
+          "verified": true,
+          "source_url": "https://praxess.com/company/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Capital solutions for lower middle market private equity",
+          "verified": true,
+          "source_url": "https://praxess.com/company/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Boutique private capital firm serving the lower middle market",
+          "verified": true,
+          "source_url": "https://praxess.com"
+        }
+      ],
+      "reasoning": "Praxess is a self-described \"boutique private capital firm\" whose primary line is fundraising/capital advisory for lower middle market PE funds and independent sponsors (placement-style activity), though it also co-invests $5-$25m of equity alongside sponsors. No office is explicitly marked HQ; Nashville was chosen because the founder and 5 of the 6 listed team members are based there, and the team page leads with Nashville."
+    },
+    {
+      "name": "Stonington Capital Advisors",
+      "domain": "stoningtoncapital.com",
+      "website": "https://stoningtoncapital.com",
+      "pages": [
+        "https://stoningtoncapital.com/pawlicki-leaves-evercore-for-stonington-capital",
+        "https://stoningtoncapital.com/services",
+        "https://stoningtoncapital.com",
+        "https://stoningtoncapital.com/news-articles",
+        "https://stoningtoncapital.com/stonington-capital-advisors-private-equity-placement-advisory-2018-newsletter",
+        "https://stoningtoncapital.com/stonington-recognized-by-advisory-rankings-in-2026"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "capital_advisory",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "private equity",
+        "venture capital",
+        "credit",
+        "real estate"
+      ],
+      "services": [
+        "private equity fund placement / capital raising",
+        "secondary advisory",
+        "direct private placement services"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Stonington Capital Advisors is a boutique placement agent, founded with the goal of delivering clients “Partner-lead” capital raising and advisory services, focusing on private equity funds of $1 billion or less.",
+          "verified": true,
+          "source_url": "https://stoningtoncapital.com/pawlicki-leaves-evercore-for-stonington-capital"
+        },
+        {
+          "field": "hq",
+          "quote": "Our independent placement advisory firm has offices in New York City and Short Hills, New Jersey.",
+          "verified": true,
+          "source_url": "https://stoningtoncapital.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Whether those funds are focused on buyout, credit, distressed, venture capital, real-estate or non-correlated assets, Stonington can introduce the right types of institutional investors for your situation.",
+          "verified": true,
+          "source_url": "https://stoningtoncapital.com"
+        }
+      ],
+      "reasoning": "The firm self-describes as an independent/boutique placement agent whose main business is capital raising (fund placement, secondary advisory, direct private placement), which fits capital_advisory rather than boutique_investment_bank. Offices are listed with New York City first, so NYC is taken as the principal office; headcount is not stated and no team page is provided."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "555 Capital Advisors",
+      "domain": "555capital.com",
+      "website": "https://555capital.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "The Peakstone Group",
+      "domain": "peakstonegroup.com",
+      "website": "https://peakstonegroup.com",
+      "pages": [
+        "https://peakstonegroup.com/about-us/the-team/michael-dockendorf-managing-director",
+        "https://peakstonegroup.com/about-us/the-team/kimia-s-shadrokh-managing-director",
+        "https://peakstonegroup.com/about-us/overview",
+        "https://peakstonegroup.com/contact",
+        "https://peakstonegroup.com/about-us/the-team/christopher-s-saponari-managing-director-2",
+        "https://peakstonegroup.com/news-insights/page/53"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Aerospace and Defense",
+        "Business Services",
+        "Consumer & Retail",
+        "Distribution",
+        "Financial Services",
+        "Mortgage Banking",
+        "Food & Beverage",
+        "Health & Wellness",
+        "Healthcare",
+        "Industrials & Manufacturing",
+        "Metals & Metalforming",
+        "Paper, Plastics & Packaging",
+        "Real Estate",
+        "Software & Data Services",
+        "Transportation & Logistics"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "capital raising (debt and equity)",
+        "exit/sale process advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The Peakstone Group is an investment bank that specializes in mergers and acquisitions advisory and capital raising.",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/overview"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our team is comprised of senior investment banking professionals who have decades of experience and have executed hundreds of transactions totaling billions of dollars.",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/overview"
+        },
+        {
+          "field": "sectors",
+          "quote": "Aerospace and Defense",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Industrials & Manufacturing",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Software & Data Services",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/contact"
+        }
+      ],
+      "reasoning": "The overview page explicitly describes Peakstone as an investment bank specializing in M&A advisory and capital raising for middle-market companies, which fits the boutique investment bank profile. However, no page states the headquarters location or an explicit headcount, so those fields remain null."
+    },
+    {
+      "name": "FOCUS Investment Banking",
+      "domain": "focusbankers.com",
+      "website": "https://focusbankers.com",
+      "pages": [
+        "https://focusbankers.com/wp-content/uploads/2021/08/FOCUS-Healthcare-and-Life-Sciences-Overview-full.pdf",
+        "https://focusbankers.com/wp-content/uploads/2024/10/Cloud-Solutions-Overview.pdf",
+        "https://focusbankers.com/wp-content/uploads/2024/10/Auto-Overview.pdf",
+        "https://focusbankers.com/wp-content/uploads/2025/06/Agribusiness-Food-Overview-1.pdf",
+        "https://focusbankers.com/wp-content/uploads/2024/10/Precision-Metalworking-Overview-1.pdf",
+        "https://focusbankers.com/wp-content/uploads/2025/04/Business-Services-Quarterly-Report-Q1-2025.pdf"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Atlanta",
+      "hq_state": "GA",
+      "hq_country": "US",
+      "headcount": "45-100",
+      "sectors": [
+        "Advanced Manufacturing",
+        "Automotive Aftermarket",
+        "Business Services",
+        "Ecommerce",
+        "Agribusiness & Food",
+        "Government, Aerospace & Defense",
+        "Industrials & Energy",
+        "Healthcare & Life Sciences",
+        "Human Capital Management",
+        "Software & IT / Technology Services (Cloud Solutions)",
+        "Supply Chain",
+        "Telecom",
+        "Consumer",
+        "Precision Metalworking"
+      ],
+      "services": [
+        "Sell-side M&A",
+        "Buy-side M&A",
+        "Capital raising (debt and/or equity)",
+        "Recapitalizations and distressed situations / restructuring"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "A LEADING MIDDLE-MARKET INVESTMENT BANK WITH DEEP INDUSTRY EXPERTISE NATIONWIDE FOOTPRINT AND GLOBAL REACH WHO WE ARE Middle market investment bank since 1982; serving clients from $5-$300M in transaction size",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2021/08/FOCUS-Healthcare-and-Life-Sciences-Overview-full.pdf"
+        },
+        {
+          "field": "hq",
+          "quote": "www.focusbankers.com | Atlanta | Los Angeles Metro | Washington, DC Metro",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2021/08/FOCUS-Healthcare-and-Life-Sciences-Overview-full.pdf"
+        },
+        {
+          "field": "headcount",
+          "quote": "Nationwide presence with 38+ bankers and 31+ staff and advisors",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2021/08/FOCUS-Healthcare-and-Life-Sciences-Overview-full.pdf"
+        },
+        {
+          "field": "headcount",
+          "quote": "With a team of over 100 banking professionals supported by senior advisors and specialists in operations, research, compliance, and marketing",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2024/10/Auto-Overview.pdf"
+        },
+        {
+          "field": "sectors",
+          "quote": "Industry Practice Areas Advanced Manufacturing Automotive Business Services Ecommerce Food & Beverage Government, Aerospace & Defense Industrials & Energy Healthcare Human Capital Management Software & IT Supply Chain Telecom",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2021/08/FOCUS-Healthcare-and-Life-Sciences-Overview-full.pdf"
+        }
+      ],
+      "reasoning": "The site repeatedly describes FOCUS as an independent middle-market investment bank (since 1982) performing sell-side, buy-side, capital raise, and some restructuring work — squarely a boutique investment bank. HQ is taken as Atlanta (first-listed office in the site footer, no office explicitly marked as headquarters), and headcount statements range from ~45 to 100+, so figures are approximate."
+    },
+    {
+      "name": "Cross Keys Capital",
+      "domain": "crosskeyscapital.com",
+      "website": "https://crosskeyscapital.com",
+      "pages": [
+        "https://www.crosskeyscapital.com",
+        "https://crosskeyscapital.com",
+        "http://www.crosskeyscapital.com"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "healthcare",
+        "middle market companies across industries"
+      ],
+      "services": [
+        "sell-side M&A",
+        "corporate advisory",
+        "healthcare advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We are a leading middle market investment bank focused on getting the best deal for our clients.",
+          "verified": true,
+          "source_url": "https://www.crosskeyscapital.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "For almost two decades, Cross Keys has been a trusted investment bank and strategic advisor to more than 300 companies.",
+          "verified": true,
+          "source_url": "http://www.crosskeyscapital.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We focus exclusively on the middle market, an area traditionally under served by Wall Street",
+          "verified": true,
+          "source_url": "https://www.crosskeyscapital.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Healthcare Advisory",
+          "verified": true,
+          "source_url": "http://www.crosskeyscapital.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "SEPA Pain and Spine is a leading community-based pain management practice serving Southeast Pennsylvania for over 25 years",
+          "verified": true,
+          "source_url": "https://www.crosskeyscapital.com"
+        }
+      ],
+      "reasoning": "The pages clearly describe an independent middle-market investment bank acting as exclusive financial advisor on M&A transactions, qualifying it as a boutique investment bank. However, the pages do not state a headquarters location or any headcount, so those fields remain unverified."
+    },
+    {
+      "name": "Garwood Boats / Gar Wood Society",
+      "domain": "garwood.com",
+      "website": "https://garwood.com",
+      "pages": [
+        "https://garwood.com/index.php/contact-us",
+        "https://garwood.com",
+        "https://garwood.com/index.php/gar-woods-at-abm",
+        "https://garwood.com/index.php/gar-wood-certificates",
+        "https://www.garwood.com/index.php/gar-wood-history",
+        "https://garwood.com/index.php/gar-wood-history"
+      ],
+      "status": "review",
+      "reason": "type:other_or_unclear",
+      "firm_type": "other_or_unclear",
+      "hq_city": "Clayton",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "recreational boats (classic boats)"
+      ],
+      "services": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Garwood Boats. Antique Boat Museum 750 Mary Street, Clayton, NY 13624",
+          "verified": true,
+          "source_url": "https://garwood.com"
+        },
+        {
+          "field": "hq",
+          "quote": "750 Mary Street, Clayton, NY 13624",
+          "verified": true,
+          "source_url": "https://garwood.com/index.php/contact-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "built one of the world's finest line of production recreational sport boats",
+          "verified": true,
+          "source_url": "https://garwood.com/index.php/gar-wood-history"
+        }
+      ],
+      "reasoning": "The website belongs to Garwood Boats / the Gar Wood Society, a classic boat-related entity associated with the Antique Boat Museum in Clayton, NY — no investment banking, M&A, capital raising, or restructuring advisory activity appears on any page, so it does not qualify for the lead list."
+    },
+    {
+      "name": "Piedmont M&A Advisors",
+      "domain": "piedmontmna.com",
+      "website": "https://piedmontmna.com",
+      "pages": [
+        "https://piedmontmna.com/contact-us",
+        "https://piedmontmna.com/case-studies",
+        "https://piedmontmna.com/the-cost-of-selling-a-business",
+        "https://piedmontmna.com/professionals/michael-bloom",
+        "https://piedmontmna.com",
+        "https://piedmontmna.com/your-business-compared-competitors"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Atlanta",
+      "hq_state": "GA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "retail",
+        "distribution",
+        "technology",
+        "manufacturing",
+        "staffing",
+        "food services",
+        "real estate",
+        "healthcare",
+        "logistics",
+        "construction",
+        "petroleum distribution"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (debt or equity)",
+        "recapitalization and exit planning advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We provide sell-side advisory, buy-side advisory, and capital raising services tailored to privately held companies.",
+          "verified": true,
+          "source_url": "https://piedmontmna.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Mike Bloom, Founder and Managing Director of Piedmont M&A Advisors, is an experienced investment banker, commercial lender, and widely recognized leader in the southeastern financial community.",
+          "verified": true,
+          "source_url": "https://piedmontmna.com/professionals/michael-bloom"
+        },
+        {
+          "field": "hq",
+          "quote": "3495 Piedmont Road N.E. Building 10, Suite 115 Atlanta, GA 30305",
+          "verified": true,
+          "source_url": "https://piedmontmna.com/contact-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "Over the past 40 years, Mike has advised or financed clients in retail, distribution, technology, manufacturing, staffing firms, food services, real estate, and healthcare industries.",
+          "verified": true,
+          "source_url": "https://piedmontmna.com/professionals/michael-bloom"
+        },
+        {
+          "field": "sectors",
+          "quote": "Sell-side advisory for a multi-location luxury eyewear retailer with strong brand positioning and above-market profitability.",
+          "verified": true,
+          "source_url": "https://piedmontmna.com/case-studies"
+        }
+      ],
+      "reasoning": "Independent, senior-led firm advising middle-market owners on sell-side/buy-side M&A, recapitalizations, and debt/equity capital raises, self-describing in investment banking terms; headquartered in Atlanta, GA. Only one professional page was provided, so headcount cannot be counted."
+    },
+    {
+      "name": "Forbes Partners",
+      "domain": "forbes-partners.com",
+      "website": "https://forbes-partners.com",
+      "pages": [
+        "https://forbes-partners.com/about",
+        "https://forbes-partners.com/about/team/james-morgan",
+        "https://forbes-partners.com/about/team/jon-wiley",
+        "https://forbes-partners.com/about/team/bob-forbes",
+        "https://forbes-partners.com/about/careers",
+        "https://forbes-partners.com/transactions"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Denver",
+      "hq_state": "CO",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Business Services",
+        "Consumer",
+        "Healthcare",
+        "Industrials",
+        "Technology"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital formation / capital raising",
+        "strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Forbes Partners is an investment banking and capital advisory firm with offices in Denver, CO, Salt Lake City, UT, and Charlotte, NC. The firm advises middle-market companies on mergers and acquisitions, capital formation, and complex strategic transactions.",
+          "verified": true,
+          "source_url": "https://forbes-partners.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "a leading national boutique investment banking platform",
+          "verified": true,
+          "source_url": "https://forbes-partners.com/about/careers"
+        },
+        {
+          "field": "firm_type",
+          "quote": "In 2017 Bob launched Forbes Partners, a boutique advisory firm specializing in bringing multiple senior advisors with diverse real-world expertise to every transaction.",
+          "verified": true,
+          "source_url": "https://forbes-partners.com/about/team/bob-forbes"
+        },
+        {
+          "field": "hq",
+          "quote": "Forbes Partners is an investment banking and capital advisory firm with offices in Denver, CO, Salt Lake City, UT, and Charlotte, NC.",
+          "verified": true,
+          "source_url": "https://forbes-partners.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "Bob Forbes is the president and founder of Forbes Partners. He is based in the firm’s Denver, Colorado office.",
+          "verified": true,
+          "source_url": "https://forbes-partners.com/about/team/bob-forbes"
+        },
+        {
+          "field": "sectors",
+          "quote": "All Transactions\n* Business Services\n* Consumer\n* Healthcare\n* Industrials\n* Technology",
+          "verified": true,
+          "source_url": "https://forbes-partners.com/transactions"
+        }
+      ],
+      "reasoning": "Self-described investment banking and capital advisory firm (FINRA-registered broker-dealer) advising middle-market companies on M&A, capital formation, and strategic transactions; offices in Denver, Salt Lake City, and Charlotte, with the president based in Denver, CO. No headcount figure is stated and no full team page is provided."
+    },
+    {
+      "name": "PMCF (P&M Corporate Finance, LLC)",
+      "domain": "pmcf.com",
+      "website": "https://pmcf.com",
+      "pages": [
+        "https://pmcf.com/team/ellen-clark",
+        "https://pmcf.com/team/mike-deprospero",
+        "https://pmcf.com/team/matt-rupprecht",
+        "https://pmcf.com/team/matt-jamison",
+        "https://pmcf.com/transactions/pmcf-advises-marcus-thomas-in-a-recapitalization-transaction-with-svoboda-capital-partners",
+        "https://pmcf.com"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Business Services",
+        "Software & Technology",
+        "Consumer, Food & Beverage",
+        "Industrial Manufacturing",
+        "Plastics & Packaging",
+        "Construction & Building Products",
+        "Automotive",
+        "Aerospace & Defense",
+        "Transportation & Logistics",
+        "Industrial Services & Distribution",
+        "Healthcare"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising",
+        "transaction planning / strategic advisory",
+        "ESOP advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "PMCF is a middle market investment bank providing merger and acquisition advisory services to private, public, and private equity owned companies. PMCF provides a broad range of services including sale advisory, acquisition advisory, capital raising, transaction planning and strategic advisory.",
+          "verified": true,
+          "source_url": "https://pmcf.com/transactions/pmcf-advises-marcus-thomas-in-a-recapitalization-transaction-with-svoboda-capital-partners"
+        },
+        {
+          "field": "firm_type",
+          "quote": "PMCF Investment Banking delivers senior‑level advisory across sell‑side and buy‑side M&A, capital raising, transaction planning, and ESOP advisory",
+          "verified": true,
+          "source_url": "https://pmcf.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "The firm has dedicated professionals focused on plastics & packaging, business & technology services, automotive, distribution, transportation & logistics, aerospace & de",
+          "verified": true,
+          "source_url": "https://pmcf.com/transactions/pmcf-advises-marcus-thomas-in-a-recapitalization-transaction-with-svoboda-capital-partners"
+        },
+        {
+          "field": "sectors",
+          "quote": "PMCF Investment Banking has been a long-time trusted advisor for plastics and packaging clients.",
+          "verified": true,
+          "source_url": "https://pmcf.com"
+        }
+      ],
+      "reasoning": "Pages unambiguously show an independent middle-market investment bank focused on M&A and capital raising across multiple industry groups. No page states a headquarters (only a Chicago office mentioned), and no headcount or full team count is given, so location confidence rests on nothing and headcount is null."
+    },
+    {
+      "name": "Auxo Capital Advisors",
+      "domain": "auxocapitaladvisors.com",
+      "website": "https://auxocapitaladvisors.com",
+      "pages": [
+        "https://auxocapitaladvisors.com/team",
+        "https://auxocapitaladvisors.com/directory/tm-capital",
+        "https://auxocapitaladvisors.com/directory/digital-capital-advisors-llc",
+        "https://auxocapitaladvisors.com/directory/bravaldo-capital-advisors",
+        "https://auxocapitaladvisors.com/directory/tully-and-holland",
+        "https://auxocapitaladvisors.com/directory/corporate-finance-associates"
+      ],
+      "status": "review",
+      "reason": "hq_conflict:llm_non_us_but_us_address_on_site",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "3-?",
+      "sectors": [],
+      "services": [
+        "sell-side M&A (company sales)",
+        "buy-side M&A (acquisitions)",
+        "recapitalizations",
+        "debt capital raising",
+        "equity capital raising"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Auxo Capital Advisors is a middle-market investment banking firm serving business owners, strategic acquirers, and financial sponsors.",
+          "verified": true,
+          "source_url": "https://auxocapitaladvisors.com/team"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We advise clients on company sales, acquisitions, and recapitalizations, and help them raise debt and equity capital.",
+          "verified": true,
+          "source_url": "https://auxocapitaladvisors.com/team"
+        },
+        {
+          "field": "firm_type",
+          "quote": "# Founder-Led Investment Banking",
+          "verified": true,
+          "source_url": "https://auxocapitaladvisors.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "George Barsom — Founder and Managing Director",
+          "verified": true,
+          "source_url": "https://auxocapitaladvisors.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Phil Smith — Managing Director",
+          "verified": true,
+          "source_url": "https://auxocapitaladvisors.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Dr. Philip T. Lavin — Senior Advisor",
+          "verified": true,
+          "source_url": "https://auxocapitaladvisors.com/team"
+        }
+      ],
+      "reasoning": "Auxo self-describes as a founder-led middle-market investment banking firm doing company sales, acquisitions, recapitalizations, and debt/equity raises, which fits boutique_investment_bank; the team page shows only 3 members (page appears truncated, so max is left open), and no office address appears on the provided pages, so headquarters is null."
+    }
+  ],
+  "surplus": [],
+  "errors": [
+    {
+      "name": "Nassau Street Partners",
+      "domain": "nassaustreetpartners.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    }
+  ],
+  "stats": {
+    "seconds": 517.3,
+    "model_calls": 20,
+    "tokens_input": 99481,
+    "tokens_output": 25703,
+    "tokens_total": 125184,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 44387,
+        "output": 2899,
+        "calls": 8
+      },
+      "judge": {
+        "input": 55094,
+        "output": 22804,
+        "calls": 12
+      }
+    },
+    "tool_calls": 21,
+    "searches": 6,
+    "page_reads": 2,
+    "qualify_calls": 13,
+    "tavily_credits_estimated": 22
+  }
+}

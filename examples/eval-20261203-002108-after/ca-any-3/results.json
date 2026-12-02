@@ -1,0 +1,391 @@
+{
+  "run_id": "ca-any-3",
+  "input_id": "ca-any-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "CA"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "Takenaka Partners",
+      "domain": "takenakapartners.com",
+      "website": "https://takenakapartners.com",
+      "pages": [
+        "https://takenakapartners.com/contact",
+        "https://takenakapartners.com/services/transaction-advisory",
+        "https://takenakapartners.com/why-takenaka",
+        "https://takenakapartners.com",
+        "https://takenakapartners.com/careers",
+        "https://takenakapartners.com/leadership"
+      ],
+      "given_domain": "takenakapartners.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "El Segundo",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "technology",
+        "manufacturing",
+        "food & beverage",
+        "automotive",
+        "logistics"
+      ],
+      "services": [
+        "cross-border M&A advisory (Japanese corporates acquiring US middle-market companies)",
+        "transaction advisory (preparation through closing: outreach, diligence coordination, valuation, negotiation)",
+        "strategic corporate finance advisory",
+        "post-close board governance / transition planning"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Takenaka Partners LLC is a distinguished LA-based boutique investment banking and consulting advisory firm, specializing in global cross-border M&A transactions and strategic partnerships.",
+          "verified": true,
+          "source_url": "https://takenakapartners.com/careers"
+        },
+        {
+          "field": "hq",
+          "quote": "This is a full-time position based in our **El Segundo, CA** office",
+          "verified": true,
+          "source_url": "https://takenakapartners.com/careers"
+        },
+        {
+          "field": "sectors",
+          "quote": "our team members are exposed to a wide array of sectors, from technology and manufacturing to food & beverage and automotive",
+          "verified": true,
+          "source_url": "https://takenakapartners.com/careers"
+        }
+      ],
+      "reasoning": "Explicitly self-described as an \"LA-based boutique investment banking and consulting advisory firm\" focused on cross-border, middle-market M&A; US base in El Segundo, CA (the Tokyo listing is a secondary office). Caveat: it became a U.S. subsidiary of Japan's Yamada Consulting Group in 2024, so not fully independent. No team page or explicit headcount statement, so headcount is null."
+    },
+    {
+      "name": "Bardi Co.",
+      "domain": "bardico.com",
+      "website": "https://bardico.com",
+      "pages": [
+        "https://www.bardico.com/contact",
+        "https://www.bardico.com/about",
+        "https://www.bardico.com/our-team",
+        "https://www.bardico.com/history",
+        "https://www.bardico.com/legal",
+        "https://www.bardico.com/client-relationship-summary"
+      ],
+      "given_domain": "bardico.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Los Angeles",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Media, Tech & Entertainment",
+        "Manufacturing, Engineering & Aerospace",
+        "Healthcare & Wellness",
+        "Food & Beverage",
+        "Apparel & Accessories",
+        "Real Estate, Hospitality"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "capital raising / private placement (placement agent)",
+        "corporate finance advisory",
+        "restructuring advisory",
+        "valuation advisory",
+        "asset management"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Bardi Co. is an investment bank and asset manager implementing the highest standards of quality, analytical rigor, ethics and insight.",
+          "verified": true,
+          "source_url": "https://www.bardico.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "On the investment baking side, Bardi Co. specializes in M&A advisory services both sell-side and buy-side as well as capital raises for middle market companies in various industries.",
+          "verified": true,
+          "source_url": "https://www.bardico.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquarters -\n\nLos Angeles (CA).",
+          "verified": true,
+          "source_url": "https://www.bardico.com/contact"
+        },
+        {
+          "field": "hq",
+          "quote": "Bardi Co. LLC is a California limited liability company, and a Financial Industry Regulatory Authority (FINRA) and a Securities Investor Protection Corporation (SIPC) member firm.",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "While being industry agnostic, Bardi Co. offers expertise in the following sectors:",
+          "verified": true,
+          "source_url": "https://www.bardico.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Media, Tech & Entertainment",
+          "verified": true,
+          "source_url": "https://www.bardico.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Manufacturing, Engineering\n\n& Aerospace",
+          "verified": true,
+          "source_url": "https://www.bardico.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Healthcare & Wellness\n\nFood & Beverage",
+          "verified": true,
+          "source_url": "https://www.bardico.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Apparel & Accessories",
+          "verified": true,
+          "source_url": "https://www.bardico.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Real Estate, Hospitality",
+          "verified": true,
+          "source_url": "https://www.bardico.com/about"
+        }
+      ],
+      "reasoning": "The firm describes itself as an independent investment bank specializing in sell-side and buy-side M&A advisory and capital raises for middle market companies, with an ancillary asset management arm. The contact page lists Los Angeles (CA) first under \"Headquarters,\" consistent with its California LLC registration."
+    },
+    {
+      "name": "Meritage Partners",
+      "domain": "meritage-partners.com",
+      "website": "https://meritage-partners.com",
+      "pages": [
+        "https://meritage-partners.com/team/michael-pring",
+        "https://meritage-partners.com/team/carter-looney",
+        "https://meritage-partners.com/team/jacob-franco",
+        "https://meritage-partners.com/our-team",
+        "https://meritage-partners.com/projects/rce-consultants",
+        "https://meritage-partners.com/industry/services"
+      ],
+      "given_domain": "meritagepartners.com",
+      "domain_source": "name_lookup",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Newport Beach",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": "6-6",
+      "sectors": [
+        "Architecture, Engineering, Construction (AEC)",
+        "Healthcare",
+        "Manufacturing",
+        "Software & Technology",
+        "Industrial Services",
+        "Services"
+      ],
+      "services": [
+        "sell-side M&A",
+        "M&A advisory for SMBs",
+        "business financing"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Meritage Partners, Inc. (“Meritage Partners”), a leading, boutique, middle-market mergers and acquisitions advisory, is pleased to announce the successful sale of",
+          "verified": true,
+          "source_url": "https://meritage-partners.com/projects/rce-consultants"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Meritage Partners was retained as RCE’s exclusive M&A advisor and investment banker.",
+          "verified": true,
+          "source_url": "https://meritage-partners.com/projects/rce-consultants"
+        },
+        {
+          "field": "hq",
+          "quote": "Based in Newport Beach, California, Meritage Partners is a mergers and acquisitions advisory firm serving SMBs in a variety of industries throughout North America.",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "hq",
+          "quote": "**NEWPORT BEACH, CA –** Meritage Partners, Inc.",
+          "verified": true,
+          "source_url": "https://meritage-partners.com/projects/rce-consultants"
+        },
+        {
+          "field": "headcount",
+          "quote": "Founder & CEO Brian T. Franco provides Meritage Partners with over a decade of experience in Mergers & Acquisitions and Business Financing",
+          "verified": false,
+          "source_url": "https://meritage-partners.com/team/michael-pring",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Chief Operations Officer Daniel Robosky is an operations-focused executive",
+          "verified": false,
+          "source_url": "https://meritage-partners.com/team/michael-pring",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Vice President, Deal Execution and Diligence",
+          "verified": false,
+          "source_url": "https://meritage-partners.com/team/jacob-franco",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "Architecture, Engineering, Construction (“AEC”)",
+          "verified": true,
+          "source_url": "https://meritage-partners.com/team/jacob-franco"
+        },
+        {
+          "field": "sectors",
+          "quote": "Software & Technology",
+          "verified": true,
+          "source_url": "https://meritage-partners.com/team/jacob-franco"
+        },
+        {
+          "field": "sectors",
+          "quote": "Industrial Services",
+          "verified": true,
+          "source_url": "https://meritage-partners.com/team/jacob-franco"
+        }
+      ],
+      "reasoning": "Firm self-describes as a \"boutique, middle-market mergers and acquisitions advisory\" based in Newport Beach, California; six named team members appear across the team pages. Middle-market sell-side M&A advisory qualifies it for the target list; headcount may be slightly undercounted since the team page text was truncated."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Backbone Partners",
+      "domain": "backbonepartners.com.au",
+      "website": "https://backbonepartners.com.au",
+      "pages": [
+        "https://www.backbonepartners.com.au/contact-us",
+        "https://www.backbonepartners.com.au/about-us",
+        "https://www.backbonepartners.com.au/investment",
+        "https://www.backbonepartners.com.au/advisory?comp-m6ugu761_page=2",
+        "https://www.backbonepartners.com.au/advisory",
+        "https://www.backbonepartners.com.au"
+      ],
+      "given_domain": "backbonecapital.com",
+      "domain_source": "name_lookup",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "technology / tech companies",
+        "startups and venture-backed companies",
+        "immigrant-founder pre-seed startups"
+      ],
+      "services": [
+        "sell-side M&A",
+        "capital raising (equity)",
+        "strategic review / growth strategy",
+        "pre-seed investing (own capital)"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We work with founders, management teams and venture capital investors to ​ maximise shareholder value by optimising outcomes, whether that's exits, capital raising or growth strategy.",
+          "verified": true,
+          "source_url": "https://www.backbonepartners.com.au"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our goal is to maximise shareholder value. We can run global searches for the right acquirer or a small bespoke processes with known parties.",
+          "verified": true,
+          "source_url": "https://www.backbonepartners.com.au"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Backbone Partners advised us on a timely and successful transaction. They contacted over 80 companies globally to find the right fit",
+          "verified": true,
+          "source_url": "https://www.backbonepartners.com.au/advisory"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Investing in, empowering and actively supporting immigrant founders at pre-seed stage.",
+          "verified": true,
+          "source_url": "https://www.backbonepartners.com.au/investment"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our relationships with venture capital investors in the USA, UK and South-East Asia make us uniquely placed to assist in finding the right investor",
+          "verified": true,
+          "source_url": "https://www.backbonepartners.com.au"
+        },
+        {
+          "field": "sectors",
+          "quote": "16+ years experience encompassing VC investments, corporate and technology company advisory, funds management and as a tech company founder.",
+          "verified": true,
+          "source_url": "https://www.backbonepartners.com.au"
+        }
+      ],
+      "reasoning": "Independent advisory firm whose homepage centres on sell-side M&A, equity capital raising and strategic reviews for founders/VC-backed companies, with a secondary pre-seed investing arm; advisory appears to be the main line. Pages show no HQ address or team size, and the .com.au domain signals an Australian (non-US) base, so it likely fails the US-headquarters target."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 112.5,
+    "model_calls": 8,
+    "tokens_input": 26144,
+    "tokens_output": 9686,
+    "tokens_total": 35830,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 8801,
+        "output": 878,
+        "calls": 4
+      },
+      "judge": {
+        "input": 17343,
+        "output": 8808,
+        "calls": 4
+      }
+    },
+    "tool_calls": 7,
+    "searches": 2,
+    "page_reads": 1,
+    "qualify_calls": 4,
+    "tavily_credits_estimated": 13
+  }
+}

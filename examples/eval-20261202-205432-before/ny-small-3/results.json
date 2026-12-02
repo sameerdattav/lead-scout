@@ -1,0 +1,455 @@
+{
+  "run_id": "ny-small-3",
+  "input_id": "ny-small-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 25,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "M+A Squared LLC",
+      "domain": "mna2.com",
+      "website": "https://mna2.com",
+      "pages": [
+        "https://www.mna2.com/contact",
+        "https://mna2.com/contact",
+        "https://www.mna2.com",
+        "https://www.mna2.com/services",
+        "https://www.mna2.com/privacy",
+        "https://www.mna2.com/termsofuse"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "technology",
+        "media",
+        "communications",
+        "life sciences"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "M+A Squared is a boutique advisory firm specializing in cross-border mergers and acquisitions",
+          "verified": true,
+          "source_url": "https://www.mna2.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Boutique M&A Advisory Firm",
+          "verified": true,
+          "source_url": "https://mna2.com/contact"
+        },
+        {
+          "field": "hq",
+          "quote": "M+A Squared LLC. 510 Fifth Avenue New York, NY 10036",
+          "verified": true,
+          "source_url": "https://www.mna2.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "at the intersection of technology, media, communications, and life sciences",
+          "verified": true,
+          "source_url": "https://www.mna2.com"
+        }
+      ],
+      "reasoning": "Self-described boutique M&A advisory firm whose services pages show only sell-side and buy-side M&A advisory; HQ address on contact page is in New York, NY. Headcount is not stated and no team page was provided."
+    },
+    {
+      "name": "Oaklins DeSilva+Phillips",
+      "domain": "desilvaphillips.com",
+      "website": "https://desilvaphillips.com",
+      "pages": [
+        "http://www.desilvaphillips.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Technology",
+        "Media",
+        "Marketing",
+        "Telecoms"
+      ],
+      "services": [
+        "M&A advisory",
+        "corporate finance"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We are investment bankers for technology, media and marketing companies.",
+          "verified": true,
+          "source_url": "http://www.desilvaphillips.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our TMT team in New York provides M&A and corporate finance services to technology, media and marketing companies.",
+          "verified": true,
+          "source_url": "http://www.desilvaphillips.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Our TMT team in New York provides M&A and corporate finance services",
+          "verified": true,
+          "source_url": "http://www.desilvaphillips.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "We are investment bankers for technology, media and marketing companies.",
+          "verified": true,
+          "source_url": "http://www.desilvaphillips.com"
+        }
+      ],
+      "reasoning": "The firm describes itself as investment bankers providing M&A and corporate finance services to TMT companies, as part of the Oaklins network, fitting the boutique investment bank profile. Location is inferred from its New York-based TMT team rather than an explicit headquarters statement, hence medium confidence; headcount is not stated on the pages."
+    },
+    {
+      "name": "Akin Bay Company",
+      "domain": "akinbay.com",
+      "website": "https://akinbay.com",
+      "pages": [
+        "https://www.akinbay.com/contact-us",
+        "https://www.akinbay.com/our-team",
+        "https://www.akinbay.com/commitment-to-our-clients",
+        "https://akinbay.com",
+        "https://akinbay.com/historic-transactions",
+        "https://akinbay.com/transactions"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "2-2",
+      "sectors": [],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (debt and equity)",
+        "leveraged buyouts & finance",
+        "restructuring",
+        "divestitures",
+        "corporate valuations / fairness opinions",
+        "strategic advisory",
+        "placement agent"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "For the last 33 years Akin Bay Company (''AB'') has been a premier independent U.S. based middle market investment banking and advisory firm. The firm provides Merger & Acquisition, Debt and Equity financing, Restructuring, Strategic Planning and Financial Advisory services.",
+          "verified": true,
+          "source_url": "https://akinbay.com"
+        },
+        {
+          "field": "hq",
+          "quote": "New York Office 780 Third Ave, 32nd Floor New York, NY 10017 USA",
+          "verified": true,
+          "source_url": "https://www.akinbay.com/contact-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "James B. RybakoffPresident and CEO",
+          "verified": true,
+          "source_url": "https://www.akinbay.com/our-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Brian Moore",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "AB covers 6 industry sectors and 40 specific industries.",
+          "verified": true,
+          "source_url": "https://akinbay.com"
+        }
+      ],
+      "reasoning": "Self-described independent U.S. middle market investment banking and advisory firm providing M&A, debt/equity capital raising and restructuring — a boutique investment bank. Contact page shows a single New York office; team page lists two members (CEO and an Associate)."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Madison Park Group",
+      "domain": "madisonparkgroup.com",
+      "website": "https://madisonparkgroup.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Lenox Hill Capital Advisors",
+      "domain": "lenoxhillcapital.com",
+      "website": "https://lenoxhillcapital.com",
+      "pages": [
+        "https://www.lenoxhillcapital.com/team",
+        "https://www.lenoxhillcapital.com/about",
+        "https://www.lenoxhillcapital.com",
+        "https://www.lenoxhillcapital.com/news/rci-transaction-announcement",
+        "https://www.lenoxhillcapital.com/news/lenox-hill-capital-announces-sale-of-tor-truck-corporation-to-ccc-parts-company",
+        "https://www.lenoxhillcapital.com/experience"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "4-4",
+      "sectors": [
+        "Automotive & Truck",
+        "Building & Commercial Products",
+        "Business Services",
+        "Chemicals, Plastics & Advanced Materials",
+        "Construction & Engineering Services",
+        "Consumer Products",
+        "Consumer Services",
+        "Financial & Insurance Services (FIG)",
+        "Industrial Equipment & Machinery",
+        "Manufacturing",
+        "Distribution",
+        "Technology",
+        "Communications, Media & Entertainment",
+        "Oil & Gas Services"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "debt & mezzanine financing / capital raising",
+        "recapitalizations & leveraged buyouts",
+        "financial restructuring",
+        "business valuations",
+        "ownership transition planning",
+        "strategic partnering & joint ventures"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Lenox Hill Capital Advisors is a private advisory firm specializing in mergers & acquisitions.",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "The firm provides specialized investment banking and advisory services to private clients, including mergers & acquisitions transactions, private equity transactions, debt financing or restructuring, mezzanine financing, leveraged buyouts, strategic partnering, joint ventures, ownership transition planning, business valuations, business plan consulting",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/about"
+        },
+        {
+          "field": "headcount",
+          "quote": "Sharif Tanamli MANAGING DIRECTOR",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Eric Feuillatte SENIOR ADVISOR",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Michael Guthammar SENIOR ADVISOR",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Kerry Rotolo SENIOR ADVISOR",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Lenox Hill Capital has advised clients in transactions in a wide variety of industries, including manufacturing, business services, consumer products and services, and distribution segments.",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Automotive & Truck",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/experience"
+        },
+        {
+          "field": "sectors",
+          "quote": "Construction & Engineering Services",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/experience"
+        },
+        {
+          "field": "sectors",
+          "quote": "Financial & Insurance Services (FIG)",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/experience"
+        },
+        {
+          "field": "sectors",
+          "quote": "expertise in specialized industries, including: consumer products, industrial products, technology, communications, media & entertainment, construction & engineering, oil & gas services",
+          "verified": true,
+          "source_url": "https://www.lenoxhillcapital.com/team"
+        }
+      ],
+      "reasoning": "Independent private advisory firm whose sole focus is M&A and capital transactions for privately-held middle-market companies; it self-describes as providing investment banking services, fitting a boutique investment bank. Team page lists four professionals (1 Managing Director, 3 Senior Advisors); no headquarters location is stated on the pages, so location fields are null."
+    },
+    {
+      "name": "Marlin & Associates",
+      "domain": "marlinllc.com",
+      "website": "https://marlinllc.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "BMI Mergers & Acquisitions",
+      "domain": "bmimergers.com",
+      "website": "https://bmimergers.com",
+      "pages": [
+        "https://www.bmimergers.com/bmi-mergers-acquisitions-announces-the-addition-of-matt-tortora-to-its-team-and-the-opening-of-an-office-in-chicago",
+        "https://www.bmimergers.com/2023/11/21/bmi-mergers-acquisitions-welcomes-brendon-derr-to-the-team",
+        "https://www.bmimergers.com/team-member/josh-harris",
+        "https://www.bmimergers.com/privacy-policy",
+        "https://www.bmimergers.com/bmi-in-the-top-20-national-list-of-lower-middle-market-investment-bankers-2021",
+        "https://www.bmimergers.com/industry/business-services"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:state:PA",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Philadelphia",
+      "hq_state": "PA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "business services",
+        "professional services",
+        "technology",
+        "marketing services",
+        "staffing",
+        "government services",
+        "architecture",
+        "industrial services",
+        "security & facilities services",
+        "manufacturing"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A (targeted acquisition service)",
+        "business valuations",
+        "pre-sale / exit preparation"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We are experienced merger and acquisition advisors, business brokers, and M&A investment bankers. We specialize in the sale of privately held businesses primarily with values between $1 million and $100 million.",
+          "verified": true,
+          "source_url": "https://www.bmimergers.com/bmi-in-the-top-20-national-list-of-lower-middle-market-investment-bankers-2021"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Local M&A Firm captures slot in the Top 20 national list of Lower Middle Market Investment Bankers",
+          "verified": true,
+          "source_url": "https://www.bmimergers.com/bmi-in-the-top-20-national-list-of-lower-middle-market-investment-bankers-2021"
+        },
+        {
+          "field": "hq",
+          "quote": "Philadelphia, PA – April 22, 2021…BMI Mergers & Acquisitions, a national M&A firm based in Philadelphia",
+          "verified": true,
+          "source_url": "https://www.bmimergers.com/bmi-in-the-top-20-national-list-of-lower-middle-market-investment-bankers-2021"
+        },
+        {
+          "field": "sectors",
+          "quote": "BMI Mergers & Acquisitions has extensive M&A experience across a range of business services sectors, including marketing, government services, architecture, staffing, and industrial services.",
+          "verified": true,
+          "source_url": "https://www.bmimergers.com/industry/business-services"
+        },
+        {
+          "field": "sectors",
+          "quote": "business services firms including security, janitorial, facilities, field services, and more",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "An independent, Philadelphia-based M&A firm self-described as lower middle market M&A investment bankers / business brokers specializing in sell-side deals of $1M–$100M businesses, plus a Chicago office opened in 2020. Type and HQ are clearly stated on the pages; headcount is not explicitly stated and no full team page is provided."
+    },
+    {
+      "name": "Allomet Partners",
+      "domain": "allometpartners.com",
+      "website": "https://allometpartners.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "EC Mergers & Acquisitions",
+      "domain": "ecmga.com",
+      "website": "https://ecmga.com",
+      "pages": [
+        "https://ecmga.com"
+      ],
+      "status": "review",
+      "reason": "no_site_content"
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 349.4,
+    "model_calls": 11,
+    "tokens_input": 42956,
+    "tokens_output": 9196,
+    "tokens_total": 52152,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 23703,
+        "output": 1375,
+        "calls": 6
+      },
+      "judge": {
+        "input": 19253,
+        "output": 7821,
+        "calls": 5
+      }
+    },
+    "tool_calls": 13,
+    "searches": 2,
+    "page_reads": 2,
+    "qualify_calls": 9,
+    "tavily_credits_estimated": 17
+  }
+}

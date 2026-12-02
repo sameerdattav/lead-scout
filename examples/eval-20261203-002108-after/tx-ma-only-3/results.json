@@ -1,0 +1,1023 @@
+{
+  "run_id": "tx-ma-only-3",
+  "input_id": "tx-ma-only-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "TX"
+    ],
+    "firm_types": [
+      "ma_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "Kratos Capital, LLC",
+      "domain": "kratoscapital.com",
+      "website": "https://kratoscapital.com",
+      "pages": [
+        "https://www.kratoscapital.com/contact",
+        "https://www.kratoscapital.com/about-kratos",
+        "https://www.kratoscapital.com/thank-you",
+        "https://www.kratoscapital.com/join-kratos",
+        "https://www.kratoscapital.com/transactions",
+        "https://www.kratoscapital.com"
+      ],
+      "given_domain": "kratoscapital.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A (buyer representation)",
+        "mergers and acquisitions advisory",
+        "private capital raises / growth capital",
+        "recapitalization",
+        "corporate finance",
+        "exit planning"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Kratos Capital is a privately held middle-market M&A advisory firm based in Dallas, Texas",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com/about-kratos"
+        },
+        {
+          "field": "firm_type",
+          "quote": "As a boutique M&A advisory firm, we build a managed, tailored process around each transaction",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com/about-kratos"
+        },
+        {
+          "field": "hq",
+          "quote": "middle-market M&A advisory firm based in Dallas, Texas",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com/about-kratos"
+        },
+        {
+          "field": "hq",
+          "quote": "currently looking to add talented, hard-working individuals to our Dallas, Texas location",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com/join-kratos"
+        },
+        {
+          "field": "sectors",
+          "quote": "working with privately held and family-run companies on mergers and acquisitions, private capital raises, and corporate finance",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com"
+        }
+      ],
+      "reasoning": "The site repeatedly self-describes the firm as a boutique, middle-market M&A advisory firm headquartered in Dallas, Texas, with sell-side M&A as its core service; capital raising and corporate finance are secondary offerings, so ma_advisory is the best fit. No explicit headcount is stated anywhere on the pages."
+    },
+    {
+      "name": "Parkland Capital Partners",
+      "domain": "parklandcp.com",
+      "website": "https://parklandcp.com",
+      "pages": [
+        "https://parklandcp.com/team/leadership",
+        "https://parklandcp.com/about-us",
+        "https://parklandcp.com/team",
+        "https://parklandcp.com/insights",
+        "https://parklandcp.com/locations",
+        "https://parklandcp.com/company/mission-values"
+      ],
+      "given_domain": "parklandcp.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "2-?",
+      "sectors": [
+        "property management",
+        "real estate services",
+        "home services",
+        "infrastructure",
+        "business services",
+        "energy",
+        "industrials"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "recapitalization / growth equity (partial liquidity)",
+        "business valuation",
+        "exit planning"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Parkland Capital Partners is a lower middle market M&A advisory firm headquartered in Dallas, Texas.",
+          "verified": true,
+          "source_url": "https://parklandcp.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Austin’s advisory work spans the full transaction lifecycle: sell-side M&A, buy-side acquisitions, recapitalizations, and exit planing",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "hq",
+          "quote": "Parkland Capital Partners is based in Dallas, Texas - one of the most active M&A markets in the country.",
+          "verified": true,
+          "source_url": "https://parklandcp.com/locations"
+        },
+        {
+          "field": "headcount",
+          "quote": "## Austin Hartley",
+          "verified": false,
+          "source_url": "https://parklandcp.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "## Tanner Schmidt",
+          "verified": false,
+          "source_url": "https://parklandcp.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "with deep specialization in property management, real estate services, home services, and infrastructure",
+          "verified": true,
+          "source_url": "https://parklandcp.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "We concentrate our practice in sectors we know deeply: property management, business services, energy, infrastructure, and industrials.",
+          "verified": true,
+          "source_url": "https://parklandcp.com/company/mission-values"
+        }
+      ],
+      "reasoning": "The site explicitly self-describes the firm as \"a lower middle market M&A advisory firm headquartered in Dallas, Texas,\" focused on sell-side/buy-side M&A, recapitalizations, and exit planning, making both type and HQ unambiguous. The team page (truncated) shows two named senior members (Austin Hartley, Tanner Schmidt), so headcount is at least 2 but the full count is unknown."
+    },
+    {
+      "name": "MDR & Associates",
+      "domain": "mdrma.com",
+      "website": "https://mdrma.com",
+      "pages": [
+        "https://mdrma.com/our-core-values",
+        "https://mdrma.com/business-sales-mergers-acquisitions",
+        "https://mdrma.com/faq",
+        "https://mdrma.com/done-deals",
+        "https://mdrma.com/houston-mergers-acquisitions-advisors",
+        "https://mdrma.com/options-for-family-owned-businesses"
+      ],
+      "given_domain": "mdrma.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Frisco",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "manufacturing",
+        "home services",
+        "distribution",
+        "business services"
+      ],
+      "services": [
+        "sell-side M&A",
+        "business sales / divestitures"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "MDR & Associates is a boutique mergers and acquisitions advisory firm. We represent owners of privately held Texas companies worth $5 million to $100 million",
+          "verified": true,
+          "source_url": "https://mdrma.com/our-core-values"
+        },
+        {
+          "field": "hq",
+          "quote": "From our office in Frisco to owners in Dallas, Fort Worth, Austin, Houston and San Antonio — selling Texas companies for maximum value.",
+          "verified": true,
+          "source_url": "https://mdrma.com/our-core-values"
+        },
+        {
+          "field": "sectors",
+          "quote": "most of them in manufacturing, home services, distribution and business services.",
+          "verified": true,
+          "source_url": "https://mdrma.com/our-core-values"
+        }
+      ],
+      "reasoning": "The firm self-describes as a boutique M&A advisory whose sole line of business is sell-side representation of privately held Texas companies ($5M–$100M), which fits M&A advisory rather than business brokering of Main Street deals. Its single office is in Frisco, TX."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "The Post Oak Group",
+      "domain": "postoakgroup.co",
+      "website": "https://postoakgroup.co",
+      "pages": [
+        "https://www.postoakgroup.co/team",
+        "https://www.postoakgroup.co/transaction",
+        "https://www.postoakgroup.co/privacy-policy",
+        "https://www.postoakgroup.co/careers",
+        "https://www.postoakgroup.co/services/mergers-and-acquisitions-advisory",
+        "https://www.postoakgroup.co"
+      ],
+      "given_domain": "postoakgroup.co",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_300_over_200",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Houston",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "300-?",
+      "sectors": [],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "cross-border M&A",
+        "divestitures & carve-outs",
+        "capital raising (private placements, growth financing)",
+        "wealth advisory",
+        "institutional research"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Boutique Investment Bank With Over 250 Years of Industry Expertise",
+          "verified": true,
+          "source_url": "https://www.postoakgroup.co"
+        },
+        {
+          "field": "firm_type",
+          "quote": "As a Houston-based boutique investment bank, we work on transactions that define industries and transform businesses.",
+          "verified": true,
+          "source_url": "https://www.postoakgroup.co/careers"
+        },
+        {
+          "field": "hq",
+          "quote": "The Post Oak Group is a Houston-based investment bank serving the middle market",
+          "verified": true,
+          "source_url": "https://www.postoakgroup.co"
+        },
+        {
+          "field": "headcount",
+          "quote": "300+ Team Members Globally",
+          "verified": true,
+          "source_url": "https://www.postoakgroup.co"
+        }
+      ],
+      "reasoning": "Self-described Houston-based boutique investment bank offering M&A advisory, capital markets, wealth advisory, and institutional research; HQ in Houston, TX is unambiguous. The homepage claims 300+ team members globally, which exceeds the 2-200 ideal and may include affiliates given the transaction disclaimer, but it is the only explicit headcount statement."
+    },
+    {
+      "name": "Morgan Kingston Advisors",
+      "domain": "morgankingston.com",
+      "website": "https://morgankingston.com",
+      "pages": [
+        "https://www.morgankingston.com/team",
+        "https://www.morgankingston.com/news/2026/10/26/team-partners-completes-recapitalization-with-pie-tap-pizza-rotisserie-bar",
+        "https://www.morgankingston.com/news/2020/10/15/news-via-313-process-had-multiple-private-equity-amp-family-office-bidders",
+        "https://www.morgankingston.com",
+        "https://www.morgankingston.com/news/2018/11/29/press-release-restaurant-finance-monitor",
+        "https://www.morgankingston.com/transactions"
+      ],
+      "given_domain": "morgankingston.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Austin",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "2-2",
+      "sectors": [
+        "restaurants",
+        "food & beverage",
+        "consumer products",
+        "retail",
+        "healthcare"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "sales & divestitures",
+        "debt capital raising",
+        "equity capital raising",
+        "recapitalizations",
+        "financial restructuring",
+        "strategic advisory",
+        "valuations"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Morgan Kingston Advisors, LLC (“Morgan Kingston” or “MKA”) is a boutique investment bank headquartered in Austin, Texas.",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com"
+        },
+        {
+          "field": "hq",
+          "quote": "is a boutique investment bank headquartered in Austin, Texas",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "Susan Miller, Partner, co-founded Morgan Kingston Advisors in 2018.",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Sean Mirzabegian, Partner, co-founded Morgan Kingston in 2018.",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "We are focused on supporting middle market restaurant companies, including independent brands, franchisors and franchisees.",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com"
+        }
+      ],
+      "reasoning": "The site explicitly self-describes Morgan Kingston Advisors as \"a boutique investment bank headquartered in Austin, Texas,\" focused on middle-market restaurant companies, with M&A, capital raises, restructuring and strategic advisory services. The team page lists two Partners (the founding duo), so headcount is 2."
+    },
+    {
+      "name": "Crutchfield Capital",
+      "domain": "crutchfieldcapital.com",
+      "website": "https://crutchfieldcapital.com",
+      "pages": [
+        "https://crutchfieldcapital.com/our-team",
+        "https://crutchfieldcapital.com/team/robert-h-crutchfield",
+        "https://crutchfieldcapital.com/team/j-b-dollison",
+        "https://crutchfieldcapital.com/team/william-r-cornelius",
+        "https://crutchfieldcapital.com/about",
+        "https://crutchfieldcapital.com"
+      ],
+      "given_domain": "crutchfieldcapital.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "8-9",
+      "sectors": [
+        "Energy Services",
+        "Healthcare Products & Services",
+        "Manufacturing",
+        "Distribution",
+        "Technology",
+        "Consumer Products",
+        "Industrial Services"
+      ],
+      "services": [
+        "Sell-side and buy-side M&A advisory",
+        "Capital raising / institutional financing",
+        "Strategic financial consultation"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Crutchfield Capital is a boutique middle-market investment banking firm dedicated to producing premium results.",
+          "verified": true,
+          "source_url": "https://crutchfieldcapital.com/about"
+        },
+        {
+          "field": "headcount",
+          "quote": "#### J.B. Dollison\n\nManaging Director\n\n#### Eric W. Roddiger\n\nManaging Director\n\n#### Richard G. Wilson, Jr.\n\nManaging Director\n\n#### William R. Cornelius\n\nManaging Director\n\n#### Marek J. Biczynski\n\nManaging Director\n\n#### Nicholas E. Dela Cruz\n\nManaging Director\n\n#### Thomas F. Powell\n\nDirector\n\n#### Stephen M. Godfrey\n\nDirector",
+          "verified": false,
+          "source_url": "https://crutchfieldcapital.com/our-team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "Energy Services",
+          "verified": true,
+          "source_url": "https://crutchfieldcapital.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Healthcare Products & Services",
+          "verified": true,
+          "source_url": "https://crutchfieldcapital.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "including manufacturing, distribution, technology, consumer products, healthcare, and industrial services",
+          "verified": true,
+          "source_url": "https://crutchfieldcapital.com/team/robert-h-crutchfield"
+        }
+      ],
+      "reasoning": "The site explicitly calls Crutchfield Capital a \"boutique middle-market investment banking firm\" doing M&A and financing advisory, and the team page shows 8 senior members (plus one Senior Advisor). No office address is stated on the provided pages (only biographical Houston references), so HQ fields are left null and confidence is medium."
+    },
+    {
+      "name": "Alden Advisors",
+      "domain": "aldenadvisors.com",
+      "website": "https://aldenadvisors.com",
+      "pages": [
+        "https://aldenadvisors.com/team",
+        "https://aldenadvisors.com/manifesto",
+        "https://aldenadvisors.com/feeds/service/investment-banks-atlanta",
+        "https://aldenadvisors.com/feeds/service/investment-banks-los-angeles",
+        "https://aldenadvisors.com/success",
+        "https://aldenadvisors.com/feeds/blog/lower-middle-market-investment-banks"
+      ],
+      "given_domain": "aldenadvisors.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "technology",
+        "companies with niche intellectual property",
+        "software / SaaS",
+        "semiconductors"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "corporate carve-outs and divestitures",
+        "capital raising",
+        "due diligence support",
+        "restructuring advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Derrick Reagins is the founder and Managing Director of Alden Advisors, a boutique investment banking firm based in Dallas, Texas.",
+          "verified": true,
+          "source_url": "https://aldenadvisors.com/feeds/service/investment-banks-atlanta"
+        },
+        {
+          "field": "firm_type",
+          "quote": "The firm provides sell-side and buy-side M&A advisory, corporate carve-outs and divestitures, and capital-raising services to founder-led and institutionally backed companies",
+          "verified": true,
+          "source_url": "https://aldenadvisors.com/feeds/service/investment-banks-los-angeles"
+        },
+        {
+          "field": "hq",
+          "quote": "Alden Advisors is an international technology-focused investment banking firm headquartered in Dallas, with representation in France.",
+          "verified": true,
+          "source_url": "https://aldenadvisors.com/feeds/service/investment-banks-los-angeles"
+        },
+        {
+          "field": "hq",
+          "quote": "Address: 10440 N. Central Expressway, Suite 655, Dallas, TX 75231",
+          "verified": true,
+          "source_url": "https://aldenadvisors.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Experts In Unlocking Value In Technology and Companies with Niche IP Experiences",
+          "verified": true,
+          "source_url": "https://aldenadvisors.com/team"
+        }
+      ],
+      "reasoning": "Self-described boutique investment banking firm headquartered in Dallas, TX, providing sell-side and buy-side M&A, divestitures, and capital raising with a technology/IP focus. Headcount not countable: the team page shows only the founder and appears truncated."
+    },
+    {
+      "name": "Pinecrest Capital Partners",
+      "domain": "pinecrestcap.com",
+      "website": "https://pinecrestcap.com",
+      "pages": [
+        "https://pinecrestcap.com/team/geoff-dunham",
+        "https://pinecrestcap.com/team/bobby-renkes",
+        "https://pinecrestcap.com/team/scott-renkes",
+        "https://pinecrestcap.com/pinecrest-capital-partners-announces-additions-to-the-team_",
+        "https://pinecrestcap.com/pinecrest-celebrates-10-years",
+        "https://pinecrestcap.com/pinecrest-capital-partners-serves-as-exclusive-financial-advisor-to-lcr-contractors-completes-investment-transaction-for-the-spray-fireproofing-and-thermal-insulation-company"
+      ],
+      "given_domain": "pinecrestcap.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "7-?",
+      "sectors": [
+        "healthcare",
+        "business services",
+        "manufacturing",
+        "distribution",
+        "consumer services, products, and retail"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising",
+        "strategic operations advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "its 10-year anniversary as a leading middle-market investment bank",
+          "verified": true,
+          "source_url": "https://pinecrestcap.com/pinecrest-celebrates-10-years"
+        },
+        {
+          "field": "firm_type",
+          "quote": "grown its team and capabilities to provide capital raising, mergers and acquisitions, and strategic operations advisory to private companies across the nation",
+          "verified": true,
+          "source_url": "https://pinecrestcap.com/pinecrest-celebrates-10-years"
+        },
+        {
+          "field": "hq",
+          "quote": "Pinecrest Capital Partners is a premier investment banking firm based in Dallas, Texas",
+          "verified": true,
+          "source_url": "https://pinecrestcap.com/pinecrest-capital-partners-announces-additions-to-the-team_"
+        },
+        {
+          "field": "headcount",
+          "quote": "our five founding members: Senior Managing Director Barrett Kingsriter, Managing Director Bobby Renkes, and Directors Scott Renkes, Wes Romanowski, and Geoff Dunham",
+          "verified": true,
+          "source_url": "https://pinecrestcap.com/pinecrest-celebrates-10-years"
+        },
+        {
+          "field": "headcount",
+          "quote": "today announced both the hiring of Liam White as an Associate and Luke Dodson as an Analyst",
+          "verified": false,
+          "source_url": "https://pinecrestcap.com/pinecrest-capital-partners-announces-additions-to-the-team_",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "extensive experience in healthcare, business services, manufacturing, distribution, and consumer services, products, and retail companies",
+          "verified": true,
+          "source_url": "https://pinecrestcap.com/team/bobby-renkes"
+        }
+      ],
+      "reasoning": "Independent, Dallas-based middle-market investment bank founded in 2014, providing M&A and capital raising advisory to private companies; the W. Conshohocken, PA address belongs to its unaffiliated registered representative BA Securities, not the firm itself. Headcount is at least 7 based on named team members across the pages."
+    },
+    {
+      "name": "Harney Capital",
+      "domain": "harneycapital.com",
+      "website": "https://harneycapital.com",
+      "pages": [
+        "https://harneycapital.com/managing-director-ben-gonzalez",
+        "https://harneycapital.com/harney-capital-welcomes-carl-esterhuysen",
+        "https://harneycapital.com/avoiding-common-mistakes-in-middle-market-transactions",
+        "https://www.harneycapital.com",
+        "https://harneycapital.com/what-is-the-sell-side-ma-process",
+        "https://harneycapital.com/building-a-sellable-business-preparing-for-a-premium-valuation"
+      ],
+      "given_domain": "harneycapital.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "sell-side M&A",
+        "debt and equity capital raising",
+        "special situations / distressed refinancing",
+        "rescue and bridge financing",
+        "DIP and exit financing",
+        "distressed and event-driven sale processes"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "is a boutique investment banking firm that specializes in mergers and acquisitions, raising debt or equity capital, and providing strategic options to owners of privately held middle market companies",
+          "verified": true,
+          "source_url": "https://harneycapital.com/managing-director-ben-gonzalez"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Harney Capital, an investment banking firm that provides capital and M&A solutions for private and closely held companies",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Industry agnostic. Underwritten on capital structure, collateral, and liquidity rather than sector.",
+          "verified": true,
+          "source_url": "https://www.harneycapital.com"
+        }
+      ],
+      "reasoning": "The firm repeatedly self-describes as a boutique investment bank focused on M&A, debt/equity capital raising, and special situations/distressed processes for middle-market companies, so the type is unambiguous; however, the provided pages contain no headquarters location or headcount information, so confidence is medium and those fields are null."
+    },
+    {
+      "name": "Elliott Baxter & Company Ltd (EBB)",
+      "domain": "ebbgroup.com",
+      "website": "https://ebbgroup.com",
+      "pages": [
+        "https://www.ebbgroup.com/corporate-team.html",
+        "https://www.ebbgroup.com/ebb-head-office.html",
+        "https://www.ebbgroup.com/matthew-elliott-appointed-to-the-board-of-directors.html",
+        "https://www.ebbgroup.com/why-choose-ebb.html",
+        "https://www.ebbgroup.com/the-directors1.html",
+        "https://www.ebbgroup.com"
+      ],
+      "given_domain": "ebbgroup.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "type:other_or_unclear",
+      "firm_type": "other_or_unclear",
+      "hq_city": "Ash Vale, Farnborough",
+      "hq_state": "null",
+      "hq_country": "United Kingdom",
+      "headcount": null,
+      "sectors": [
+        "paper and board distribution",
+        "office products",
+        "packaging/carton board"
+      ],
+      "services": [
+        "paper and board supply/distribution",
+        "next-day delivery via own fleet",
+        "guillotine service",
+        "sample/swatch requests"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Elliott Baxter & Company Ltd is the UK and Ireland's leading independent paper and board supplier.",
+          "verified": false,
+          "source_url": "https://www.ebbgroup.com/why-choose-ebb.html",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "hq",
+          "quote": "Elliott Baxter and Company Limited Nexus Park Lysons Avenue Ash Vale Farnborough GU12 5QE",
+          "verified": false,
+          "source_url": "https://www.ebbgroup.com/ebb-head-office.html",
+          "guard": "does not name the claimed city, state or an address"
+        },
+        {
+          "field": "headcount",
+          "quote": "We are comprised of four divisions stocking and supplying paper, board and office products across the UK and Ireland from eleven state-of-the-art distributions depots using our own fleet of vehicles.",
+          "verified": true,
+          "source_url": "https://www.ebbgroup.com/why-choose-ebb.html"
+        },
+        {
+          "field": "sectors",
+          "quote": "stocking and supplying paper, board and office products across the UK and Ireland",
+          "verified": true,
+          "source_url": "https://www.ebbgroup.com/why-choose-ebb.html"
+        }
+      ],
+      "reasoning": "EBB is a UK/Ireland paper, board and office products distributor with eleven depots and its own delivery fleet — not an investment bank or M&A/capital/restructuring advisory, and it is headquartered in the UK, so it does not qualify for the target list. No advisory or financial services are mentioned anywhere on the pages."
+    },
+    {
+      "name": "Focus Strategies",
+      "domain": "focusstrategies.com",
+      "website": "https://focusstrategies.com",
+      "pages": [
+        "https://focusstrategies.com"
+      ],
+      "given_domain": "focusstrategies.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "type:other_or_unclear",
+      "firm_type": "other_or_unclear",
+      "hq_city": null,
+      "hq_state": null,
+      "hq_country": null,
+      "headcount": null,
+      "sectors": [],
+      "services": [],
+      "confidence": "low",
+      "evidence": [],
+      "reasoning": "The provided page is only a GoDaddy domain-for-sale listing for focusstrategies.com; it contains no information about any firm, so no classification, headquarters, or headcount can be verified."
+    },
+    {
+      "name": "GulfStar Group",
+      "domain": "gulfstargroup.com",
+      "website": "https://gulfstargroup.com",
+      "pages": [
+        "https://gulfstargroup.com/team/kent-kahle",
+        "https://gulfstargroup.com/team/brian-lobo",
+        "https://gulfstargroup.com/about",
+        "https://gulfstargroup.com/team/bryan-frederickson",
+        "https://gulfstargroup.com/app/uploads/2026/10/GulfStar-Overview.pdf",
+        "https://gulfstargroup.com"
+      ],
+      "given_domain": "gulfstargroup.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Houston",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Energy, Power & Infrastructure",
+        "Consumer Products & Services",
+        "Industrial Services & Manufacturing",
+        "Specialty Distribution",
+        "Environmental & Sustainability",
+        "Business Services",
+        "Software & Tech-Enabled Services",
+        "Healthcare"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "debt and equity private placements (capital raising)",
+        "recapitalizations",
+        "financial restructuring",
+        "strategic / technical financial advisory",
+        "valuation opinions & expert testimony"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "GulfStar is one of the leading middle market investment banking firms in the United States",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "create a dominant, advisory-only investment banking boutique in the Southwest",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "GulfStar Group | 700 Louisiana Street, Suite 3800, Houston, Texas 77002",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/app/uploads/2026/10/GulfStar-Overview.pdf"
+        },
+        {
+          "field": "sectors",
+          "quote": "Energy, Power & Infrastructure",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/team/kent-kahle"
+        },
+        {
+          "field": "sectors",
+          "quote": "Consumer Products & Services Industrial Services & Manufacturing Specialty Distribution Environmental & Sustainability",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Business Services Software & Tech-Enabled Services Healthcare Industries",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "Independently owned middle market investment banking boutique founded 1990, explicitly described as an \"advisory-only investment banking boutique,\" doing M&A, private placements, restructuring and advisory work. Headquarters page lists Houston, Texas; no headcount is stated anywhere on the pages."
+    },
+    {
+      "name": "Telos Capital Advisors",
+      "domain": "teloscap.com",
+      "website": "https://teloscap.com",
+      "pages": [
+        "https://www.teloscap.com/contact",
+        "https://www.teloscap.com/our-team",
+        "https://www.teloscap.com/robert-rough",
+        "https://www.teloscap.com/transactions",
+        "https://www.teloscap.com/our-differences",
+        "https://www.teloscap.com/bob-lutz"
+      ],
+      "given_domain": "teloscap.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Plano",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "3-3",
+      "sectors": [
+        "industrials",
+        "heavy equipment rental",
+        "healthcare & transportation (air/ground ambulance)",
+        "business services",
+        "commercial & high-end residential glass",
+        "hospitality furniture"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A / sponsor acquisition support",
+        "capital raising (growth capital, senior debt)",
+        "financial advisory for joint ventures",
+        "restructuring-related capital advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We are a different type of investment bank because of our decades of experience operating and investing in businesses.",
+          "verified": true,
+          "source_url": "https://www.teloscap.com/our-differences"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Sell-Side Advisor",
+          "verified": true,
+          "source_url": "https://www.teloscap.com/transactions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Capital Raise Advisor",
+          "verified": true,
+          "source_url": "https://www.teloscap.com/transactions"
+        },
+        {
+          "field": "hq",
+          "quote": "2500 Dallas Parkway, Ste 410 Plano, Texas 75093",
+          "verified": true,
+          "source_url": "https://www.teloscap.com/contact"
+        },
+        {
+          "field": "headcount",
+          "quote": "## [Robert Rough]",
+          "verified": false,
+          "source_url": "https://www.teloscap.com/our-team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "## [Bernard V. Carrico, Jr.]",
+          "verified": false,
+          "source_url": "https://www.teloscap.com/our-team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "## [Bob Lutz]",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Heavy Equipment Rental",
+          "verified": true,
+          "source_url": "https://www.teloscap.com/transactions"
+        },
+        {
+          "field": "sectors",
+          "quote": "Air & Ground Ambulance Provider",
+          "verified": true,
+          "source_url": "https://www.teloscap.com/transactions"
+        },
+        {
+          "field": "sectors",
+          "quote": "Tubular Steel Pipe Manufacturer",
+          "verified": true,
+          "source_url": "https://www.teloscap.com/transactions"
+        },
+        {
+          "field": "sectors",
+          "quote": "Hospitality Furniture Manufacturer",
+          "verified": true,
+          "source_url": "https://www.teloscap.com/transactions"
+        },
+        {
+          "field": "sectors",
+          "quote": "Commercial & High-end Residential Glass",
+          "verified": true,
+          "source_url": "https://www.teloscap.com/transactions"
+        }
+      ],
+      "reasoning": "Small independent firm that self-describes as an investment bank doing sell-side M&A and capital raises for middle-market clients; the team page lists three Managing Directors and the contact page places the Dallas/Plano, Texas office as the principal location."
+    },
+    {
+      "name": "Isagani Yorke Capital Partners",
+      "domain": "isaganiyorke.com",
+      "website": "https://isaganiyorke.com",
+      "pages": [
+        "https://isaganiyorke.com/contact-us",
+        "https://isaganiyorke.com/contact",
+        "https://isaganiyorke.com/about",
+        "https://isaganiyorke.com/about-isagani-yorke",
+        "https://isaganiyorke.com",
+        "https://isaganiyorke.com/fractional-cfo-services"
+      ],
+      "given_domain": "isaganiyorke.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Consumer Products / CPG",
+        "Beverage",
+        "Beauty",
+        "Apparel",
+        "Supplements",
+        "Pet",
+        "Retail",
+        "Transportation & Logistics",
+        "Construction & Home Services (Roofing, HVAC, Plumbing, Specialty Trades)"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A",
+        "quality of earnings",
+        "capital raise strategy",
+        "buyer outreach",
+        "fractional CFO",
+        "fractional controller",
+        "bookkeeping/accounting",
+        "FP&A / budgeting & forecasting",
+        "investor relations & lender packages"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "growing with your company through Bookkeeping, Fractional Controller, Strategic Fractional CFO guidance, and M&A advisory.",
+          "verified": true,
+          "source_url": "https://isaganiyorke.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "trust Isagani Yorke for their Sell-Side M&A Advisory and exit preparation needs",
+          "verified": true,
+          "source_url": "https://isaganiyorke.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "US-based Dallas and New Jersey. Never offshored, never anonymous",
+          "verified": true,
+          "source_url": "https://isaganiyorke.com/fractional-cfo-services"
+        },
+        {
+          "field": "sectors",
+          "quote": "Consumer Package Goods (CPG), Beverage, Beauty, Apparel, Supplement, and Pet Brands trust Isagani Yorke",
+          "verified": true,
+          "source_url": "https://isaganiyorke.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Transportation & Logistics Companies, Roofing & Construction Contractors, HVAC & Plumbing Businesses, and Specialty Trade Companies",
+          "verified": true,
+          "source_url": "https://isaganiyorke.com/about"
+        }
+      ],
+      "reasoning": "Independent firm founded by two ex-investment bankers (UBS, BMO Capital Markets) offering sell-side/buy-side M&A, quality of earnings, and capital raise strategy alongside fractional CFO/bookkeeping, so it fits an independent boutique advisory/investment bank rather than a pure accounting shop; type is slightly mixed since a large share of the offering is fractional finance services. Location rests on \"Dallas and New Jersey\" with Dallas listed first."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 415.0,
+    "model_calls": 22,
+    "tokens_input": 90094,
+    "tokens_output": 23785,
+    "tokens_total": 113879,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 29538,
+        "output": 2384,
+        "calls": 8
+      },
+      "judge": {
+        "input": 60556,
+        "output": 21401,
+        "calls": 14
+      }
+    },
+    "tool_calls": 20,
+    "searches": 3,
+    "page_reads": 3,
+    "qualify_calls": 14,
+    "tavily_credits_estimated": 21
+  }
+}

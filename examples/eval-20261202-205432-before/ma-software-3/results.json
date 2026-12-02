@@ -1,0 +1,374 @@
+{
+  "run_id": "ma-software-3",
+  "input_id": "ma-software-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "MA"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [
+      "software"
+    ],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "AGC Partners",
+      "domain": "agcpartners.com",
+      "website": "https://agcpartners.com",
+      "pages": [
+        "https://www.agcpartners.com/team",
+        "https://www.agcpartners.com/about",
+        "https://www.agcpartners.com/team/jguido?ae21dbb7_page=6&c4553fae_page=3",
+        "https://www.agcpartners.com/team/jonathan-weibrecht",
+        "https://www.agcpartners.com/transactions/agc-partners-advises-riviera-partners-on-its-investment-from-insight-partners",
+        "https://www.agcpartners.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Boston",
+      "hq_state": "MA",
+      "hq_country": "US",
+      "headcount": "70-70",
+      "sectors": [
+        "AI",
+        "SaaS",
+        "Vertical SaaS",
+        "Cybersecurity",
+        "Infrastructure & Cloud",
+        "DevOps",
+        "Financial Technology",
+        "Hospitality & Travel Tech",
+        "HCIT & Life Sciences",
+        "Gaming",
+        "LegalTech",
+        "EdTech",
+        "Energy & Industrial Tech",
+        "Defense Technology",
+        "Supply Chain",
+        "HR Tech",
+        "Internet of Things",
+        "Big Data",
+        "AR/VR",
+        "Built Ecosystem",
+        "Restaurant Tech",
+        "Digital Marketing, Media & Marketing Technology"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "growth equity / capital raising",
+        "financial advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The Leading Investment Bank for AI & SaaS Companies",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "AGC Partners advises AI and SaaS companies on M&A and growth equity transactions",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Over 585 transactions completed since inception in 2003; AGC consistently ranks as the leading tech boutique",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "Experienced 70 member team with offices in Boston, NYC, London, Silicon Valley, LA, Minneapolis, Denver, and Chicago.",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com/about"
+        },
+        {
+          "field": "headcount",
+          "quote": "Experienced 70 member team with offices in Boston, NYC, London, Silicon Valley, LA, Minneapolis, Denver, and Chicago.",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Deep sector knowledge across AI and every important tech sector and sub-sector. AGC focuses exclusively on technology",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "With offices across the US and Europe, AGC’s team brings global coverage across the tech landscape.",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com/team"
+        }
+      ],
+      "reasoning": "Founder-led, independent tech boutique investment bank advising on M&A and growth equity; Boston is the first-listed office and home of the Co-Founder/CEO, with an explicitly stated 70-member team — squarely within the target profile."
+    },
+    {
+      "name": "Aeris Partners",
+      "domain": "aerispartners.com",
+      "website": "https://aerispartners.com",
+      "pages": [
+        "https://www.aerispartners.com/about",
+        "https://www.aerispartners.com/news/aeris-partners-launches-new-san-francisco-office-hires-gray-eklund-to-help-drive-west-coast-expansion",
+        "https://www.aerispartners.com/news/aeris-advises-on-center-software-on-acquisition-by-roper-technologies",
+        "https://www.aerispartners.com/news/aeris-advises-grammarly-on-its-110-million-minority-investment",
+        "https://www.aerispartners.com/news/aeris-partners-hires-brian-soloway-managing-director-expands-healthcare-it-ma-advisory-practice-and-launches-los-angeles-office",
+        "https://www.aerispartners.com/news/aeris-serves-as-the-exclusive-ma-advisor-to-workwave-on-its-acquisition-by-ifs"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Boston",
+      "hq_state": "MA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Software and SaaS",
+        "Tech-enabled services",
+        "Healthcare IT (HCIT)",
+        "EdTech",
+        "FinTech",
+        "GovTech",
+        "HR Tech",
+        "PharmaTech",
+        "Supply Chain (SCM)",
+        "Energy & Power",
+        "Architecture, Engineering & Construction (AEC)",
+        "Analytics",
+        "Transportation and logistics",
+        "Public sector"
+      ],
+      "services": [
+        "Sell-side M&A",
+        "Buy-side M&A",
+        "Leveraged buyouts",
+        "Minority / majority growth equity recapitalizations",
+        "Strategic board advisory & situational review",
+        "Corporate divestitures"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Aeris Partners LLC (“Aeris Partners” or “Aeris”), a leading technology M&A investment bank",
+          "verified": true,
+          "source_url": "https://www.aerispartners.com/news/aeris-partners-launches-new-san-francisco-office-hires-gray-eklund-to-help-drive-west-coast-expansion"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We deliver transformational sell-side, buy-side, and strategic advisory services",
+          "verified": true,
+          "source_url": "https://www.aerispartners.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "Our senior team, operating from offices in Boston, San Francisco and Los Angeles",
+          "verified": true,
+          "source_url": "https://www.aerispartners.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "BOSTON, MA (November 7, 2017) – Aeris Partners is pleased to announce",
+          "verified": true,
+          "source_url": "https://www.aerispartners.com/news/aeris-serves-as-the-exclusive-ma-advisor-to-workwave-on-its-acquisition-by-ifs"
+        },
+        {
+          "field": "sectors",
+          "quote": "founder-owned software, SaaS, and tech-enabled services companies spanning a range of high-growth verticals, including EdTech, FinTech, GovTech and Healthcare IT",
+          "verified": true,
+          "source_url": "https://www.aerispartners.com/news/aeris-partners-launches-new-san-francisco-office-hires-gray-eklund-to-help-drive-west-coast-expansion"
+        },
+        {
+          "field": "sectors",
+          "quote": "Aeris advisory services include transformational sell-side M&A, buy-side M&A, and growth equity recapitalizations spanning high-growth market verticals, including Healthcare IT (HCIT), Education (EdTech), Energy & Power, Financial Technology (FinTech), Government (GovTech), HR Tech, Pharma & Life Sciences Tech (PharmaTech), and Supply Chain (SCM)",
+          "verified": true,
+          "source_url": "https://www.aerispartners.com/news/aeris-partners-hires-brian-soloway-managing-director-expands-healthcare-it-ma-advisory-practice-and-launches-los-angeles-office"
+        }
+      ],
+      "reasoning": "An independent technology M&A investment bank (self-described, FINRA-registered broker-dealer) focused on software/SaaS sell-side and buy-side M&A, founded 2010, with Boston as its principal office (first-listed office and consistent press-release dateline). No headcount statement or countable team page is provided."
+    },
+    {
+      "name": "Mirus Capital Advisors",
+      "domain": "merger.com",
+      "website": "https://merger.com",
+      "pages": [
+        "https://merger.com/about-middle-market-investment-bank",
+        "https://merger.com/about-middle-market-investment-bank/careers",
+        "https://merger.com/team/kate-soto",
+        "https://merger.com/mirus-capital-advisors-announced-as-a-finalist-in-the-25th-annual-ma-advisor-awards",
+        "https://merger.com",
+        "https://merger.com/clients"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Burlington",
+      "hq_state": "MA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Technology",
+        "Industrial",
+        "Business Services",
+        "Healthcare & Life Sciences",
+        "Consumer"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "M&A advisory",
+        "capital raising",
+        "fairness opinions & valuations"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Mirus Capital Advisors is a premier independent middle-market investment bank delivering sophisticated transaction advice with precision execution and proven results.",
+          "verified": true,
+          "source_url": "https://merger.com/mirus-capital-advisors-announced-as-a-finalist-in-the-25th-annual-ma-advisor-awards"
+        },
+        {
+          "field": "hq",
+          "quote": "Location: Burlington, MA (On-site, full-time)",
+          "verified": true,
+          "source_url": "https://merger.com/about-middle-market-investment-bank/careers"
+        },
+        {
+          "field": "hq",
+          "quote": "BURLINGTON, Mass., November 16, 2026 – Mirus Capital Advisors, one of New England's largest independent middle-market investment banks",
+          "verified": true,
+          "source_url": "https://merger.com/mirus-capital-advisors-announced-as-a-finalist-in-the-25th-annual-ma-advisor-awards"
+        },
+        {
+          "field": "sectors",
+          "quote": "across the technology, industrial, business services, healthcare and life sciences, and consumer sectors",
+          "verified": true,
+          "source_url": "https://merger.com/mirus-capital-advisors-announced-as-a-finalist-in-the-25th-annual-ma-advisor-awards"
+        }
+      ],
+      "reasoning": "Pages consistently describe Mirus as an independent middle-market investment bank providing M&A advisory, capital raising, and fairness opinion/valuation services, with its office in Burlington, MA. No total headcount is stated (only \"18 Senior Bankers\" is disclosed), so headcount is left null, though the senior-banker count suggests a firm well within the 2-200 target range."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Shea & Company",
+      "domain": "sheaandcompany.com",
+      "website": "https://sheaandcompany.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    }
+  ],
+  "surplus": [
+    {
+      "name": "733Park",
+      "domain": "733park.com",
+      "website": "https://733park.com",
+      "pages": [
+        "https://www.733park.com/our-team",
+        "https://www.733park.com/guides/best-boutique-ma-advisory-firms",
+        "https://www.733park.com/top-fintech-ma-advisory-firms-2026",
+        "https://www.733park.com/info",
+        "https://www.733park.com/top-payments-ma-advisory-firms-2026",
+        "https://www.733park.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Boston",
+      "hq_state": "MA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "payments",
+        "fintech",
+        "AI / artificial intelligence",
+        "vertical SaaS"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "exit planning / exit readiness",
+        "target sourcing for strategic and PE acquirers"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "733Park is deliberately a pure M&A advisory firm, sell-side, buy-side, and exit-readiness work from $5M to $350M in enterprise value, with no capital raises or securities offerings.",
+          "verified": true,
+          "source_url": "https://www.733park.com/guides/best-boutique-ma-advisory-firms"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Not a FINRA-registered broker-dealer. 733Park does not perform capital raises or securities placements; all M&A advisory is conducted under exemptions applicable to private-company M&A.",
+          "verified": true,
+          "source_url": "https://www.733park.com/info"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquarters\n:   One Boston Place, Suite 2600, Boston, MA 02108",
+          "verified": true,
+          "source_url": "https://www.733park.com/info"
+        },
+        {
+          "field": "sectors",
+          "quote": "733Park works exclusively in four verticals: artificial intelligence, financial technology, payments, and software-as-a-service.",
+          "verified": true,
+          "source_url": "https://www.733park.com/info"
+        },
+        {
+          "field": "sectors",
+          "quote": "The boutique M&A advisory firm for AI, fintech, payments, and vertical SaaS companies. Representing $5M–$350M transactions, led personally by founder and managing director Lane Gordon.",
+          "verified": true,
+          "source_url": "https://www.733park.com/info"
+        }
+      ],
+      "reasoning": "The site unambiguously describes 733Park as a Boston-based boutique M&A advisory firm working exclusively in four verticals (AI, fintech, payments, vertical SaaS), with sell-side, buy-side and exit-planning engagements; it explicitly states it performs no capital raises or securities placements and is not a FINRA-registered broker-dealer, making ma_advisory the precise fit. HQ is stated on the info page in Boston, MA; no headcount is explicitly stated and the team page shows only the founder, so headcount is left null."
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "seconds": 116.2,
+    "model_calls": 10,
+    "tokens_input": 41085,
+    "tokens_output": 7121,
+    "tokens_total": 48206,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 19533,
+        "output": 1336,
+        "calls": 6
+      },
+      "judge": {
+        "input": 21552,
+        "output": 5785,
+        "calls": 4
+      }
+    },
+    "tool_calls": 11,
+    "searches": 3,
+    "page_reads": 2,
+    "qualify_calls": 6,
+    "tavily_credits_estimated": 11
+  }
+}

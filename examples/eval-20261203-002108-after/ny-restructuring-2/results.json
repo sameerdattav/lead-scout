@@ -1,0 +1,435 @@
+{
+  "run_id": "ny-restructuring-2",
+  "input_id": "ny-restructuring-2",
+  "status": "partial",
+  "stop_reason": "max_seconds",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "firm_types": [
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 1,
+  "firms": [
+    {
+      "name": "Getzler Henrich & Associates",
+      "domain": "getzlerhenrich.com",
+      "website": "https://getzlerhenrich.com",
+      "pages": [
+        "https://getzlerhenrich.com/team/ramy-aly",
+        "https://getzlerhenrich.com/our-people",
+        "https://getzlerhenrich.com/getzler-henrich-advises-hawthorne-race-course-in-chapter-11-restructuring-and-sale-process",
+        "https://getzlerhenrich.com/getzler-henrich-names-ann-huynh-managing-director-and-co-head-of-houston-office",
+        "https://getzlerhenrich.com/wp-content/uploads/2024/02/Getzler-Henrich-Real-Estate-and-Hospitality-One-Page-Overview-2024.pdf",
+        "https://getzlerhenrich.com"
+      ],
+      "given_domain": "getzlerhenrich.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "restructuring_advisory",
+      "hq_city": "New York City",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "middle-market companies",
+        "consumer products",
+        "manufacturing",
+        "distribution",
+        "food",
+        "power",
+        "renewables",
+        "oil & gas",
+        "healthcare",
+        "retail",
+        "commercial real estate",
+        "hospitality"
+      ],
+      "services": [
+        "turnaround advisory",
+        "financial restructuring (in-court and out-of-court)",
+        "crisis management",
+        "bankruptcy advisory / Chapter 11 financial advisory",
+        "workouts and liquidity management",
+        "interim management",
+        "fiduciary services",
+        "litigation support and expert testimony",
+        "transaction advisory",
+        "M&A / sale process advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Getzler Henrich & Associates, the turnaround, restructuring, and financial advisory practice within Hilco Global Professional Services, is serving as the exclusive financial advisor to Hawthorne Race Course in connection with its Chapter 11 restructuring and sale process.",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/getzler-henrich-advises-hawthorne-race-course-in-chapter-11-restructuring-and-sale-process"
+        },
+        {
+          "field": "firm_type",
+          "quote": "the firm specializes in corporate turnarounds, financial restructuring, crisis management, and bankruptcy advisory for middle-market company",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/getzler-henrich-advises-hawthorne-race-course-in-chapter-11-restructuring-and-sale-process"
+        },
+        {
+          "field": "hq",
+          "quote": "Founded in 1968 and headquartered in New York City",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/getzler-henrich-advises-hawthorne-race-course-in-chapter-11-restructuring-and-sale-process"
+        },
+        {
+          "field": "sectors",
+          "quote": "engagements across various industries, including consumer products, manufacturing, distribution, and food, amongst others",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/team/ramy-aly"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our team has extensive experience in commercial real estate and hospitality",
+          "verified": true,
+          "source_url": "https://getzlerhenrich.com/wp-content/uploads/2024/02/Getzler-Henrich-Real-Estate-and-Hospitality-One-Page-Overview-2024.pdf"
+        }
+      ],
+      "reasoning": "The firm's main line of business is turnaround, restructuring, crisis management and bankruptcy advisory for middle-market companies, making restructuring_advisory the clear fit; note it is not independent — it operates as a practice within Hilco Global (a subsidiary of ORIX Corporation USA), with the parent citing 810+ professionals. HQ is explicitly New York City; no Getzler Henrich-specific headcount is stated (the team page is truncated), so headcount is null."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Ducera Partners LLC",
+      "domain": "ducerapartners.com",
+      "website": "https://ducerapartners.com",
+      "pages": [
+        "https://ducerapartners.com/news-and-insights/andre-kursancew-joins-ducera-partners-as-a-managing-director-in-the-firms-mergers-and-acquisitions-group",
+        "https://ducerapartners.com/leadership",
+        "https://ducerapartners.com/news/eli-silverman-joins-ducera-partners-as-a-managing-director",
+        "https://ducerapartners.com/story",
+        "https://ducerapartners.com/news/ducera-partners-announces-west-coast-expansion",
+        "https://ducerapartners.com/expertise"
+      ],
+      "given_domain": "ducerapartners.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "33-?",
+      "sectors": [],
+      "services": [
+        "M&A strategic advisory (sell-side, merger, buy-side)",
+        "divestitures, carve-outs and spin-offs",
+        "cross-border transaction advisory",
+        "takeover defense and shareholder advisory",
+        "fairness opinions and special committee representation",
+        "restructuring advisory (in-court and out-of-court)",
+        "liability management",
+        "capital markets",
+        "growth capital"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Ducera Partners is a leading investment bank with expertise in mergers & acquisitions, strategic advisory, restructuring, liability management, capital markets, and growth capital",
+          "verified": true,
+          "source_url": "https://ducerapartners.com/news-and-insights/andre-kursancew-joins-ducera-partners-as-a-managing-director-in-the-firms-mergers-and-acquisitions-group"
+        },
+        {
+          "field": "hq",
+          "quote": "a leading independent investment bank headquartered in New York City",
+          "verified": true,
+          "source_url": "https://ducerapartners.com/news/ducera-partners-announces-west-coast-expansion"
+        }
+      ],
+      "reasoning": "Independently owned (\"100% Partner-Owned\", \"100% Conflict Free\") investment bank headquartered in New York with M&A, restructuring and capital advisory services, fitting the boutique investment bank profile. Headcount_min of 33 comes from counting the leadership page (11 partners, CHRO, 9 managing directors, 11 directors, plus 2 senior advisors); no total staff figure is stated, so max is null."
+    },
+    {
+      "name": "Teneo",
+      "domain": "teneo.com",
+      "website": "https://teneo.com",
+      "pages": [
+        "https://www.teneo.com/news/announcements/teneo-expands-us-transactions-team-with-addition-of-tj-white",
+        "https://www.teneo.com/people",
+        "https://www.teneo.com/person/stephen-cohen",
+        "https://www.teneo.com/careers/open-positions",
+        "https://www.teneo.com/our-firm",
+        "https://www.teneo.com/service/financial-advisory"
+      ],
+      "given_domain": "teneo.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "type:consulting_or_accounting_or_law",
+      "firm_type": "consulting_or_accounting_or_law",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "Strategy & communications advisory",
+        "Management consulting",
+        "Financial advisory (capital advisory, corporate insolvency & bankruptcy, business transformation, forensic, special situations)",
+        "Financial communications & investor relations",
+        "Crisis management",
+        "Risk advisory (geopolitical risk)",
+        "People advisory (executive search, board search)"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Teneo is the global CEO advisory firm.",
+          "verified": true,
+          "source_url": "https://www.teneo.com/careers/open-positions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "we provide advisory services across our five business segments on a stand-alone or fully integrated basis",
+          "verified": true,
+          "source_url": "https://www.teneo.com/careers/open-positions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "a seasoned transactions communications advisor, as a Senior Managing Director in its U.S. Strategy and Communications business",
+          "verified": true,
+          "source_url": "https://www.teneo.com/news/announcements/teneo-expands-us-transactions-team-with-addition-of-tj-white"
+        },
+        {
+          "field": "firm_type",
+          "quote": "He is focused on advising C-Suite executives and Boards on a wide range of financial communications, investor relations and crisis issues",
+          "verified": true,
+          "source_url": "https://www.teneo.com/person/stephen-cohen"
+        },
+        {
+          "field": "hq",
+          "quote": "The firm serves clients across the world's leading financial and regulatory capitals.",
+          "verified": false,
+          "source_url": "https://www.teneo.com/news/announcements/teneo-expands-us-transactions-team-with-addition-of-tj-white",
+          "guard": "does not name the claimed city, state or an address"
+        }
+      ],
+      "reasoning": "Teneo is a large, diversified global CEO advisory/consulting firm spanning management consulting, strategy & communications, risk, people, and financial advisory; even its M&A/transactions work is communications advisory rather than deal execution, so it is not an independent boutique investment bank or dedicated M&A/capital/restructuring advisory. The pages state no principal office or headcount figures, so HQ and headcount are left null."
+    },
+    {
+      "name": "Loughlin Meghji + Company",
+      "domain": "lmjco.com",
+      "website": "https://lmjco.com",
+      "pages": [],
+      "given_domain": "lmjco.com",
+      "domain_source": "given_no_content_lookup_failed",
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Portage Point Partners",
+      "domain": "portagepointpartners.com",
+      "website": "https://portagepointpartners.com",
+      "pages": [
+        "https://portagepointpartners.com/experts/ryan-adams",
+        "https://portagepointpartners.com/experts/rahul-gaur",
+        "https://portagepointpartners.com/experts/adam-pollak",
+        "https://portagepointpartners.com/experts",
+        "https://portagepointpartners.com/company-news/ten-years-of-portage-point-partners",
+        "https://portagepointpartners.com/careers"
+      ],
+      "given_domain": "portagepointpartners.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "outside_criteria:type:ma_advisory",
+      "firm_type": "ma_advisory",
+      "hq_city": "Atlanta",
+      "hq_state": "GA",
+      "hq_country": "US",
+      "headcount": "200-?",
+      "sectors": [
+        "Automotive & Industrials",
+        "Aviation & Aerospace",
+        "Business & Industrial Services",
+        "Consumer Products",
+        "Energy, Power & Processing",
+        "Financial Services & Crypto",
+        "Healthcare",
+        "Pharmaceuticals",
+        "Restaurants, Food & Beverages",
+        "Retail",
+        "Telecom, Media & Technology",
+        "Transportation & Logistics"
+      ],
+      "services": [
+        "Transaction Advisory Services",
+        "Valuations",
+        "Transaction Execution Services",
+        "Office of the CFO",
+        "Performance Improvement",
+        "Interim Management",
+        "Investment Banking",
+        "Turnaround & Restructuring Services"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Transaction Advisory Services Valuations Transaction Execution Services Office of the CFO Performance Improvement Interim Management Investment Banking Turnaround & Restructuring Services",
+          "verified": true,
+          "source_url": "https://portagepointpartners.com/experts/ryan-adams"
+        },
+        {
+          "field": "headcount",
+          "quote": "Today, Portage Point is more than 200 professionals across 11 offices.",
+          "verified": true,
+          "source_url": "https://portagepointpartners.com/company-news/ten-years-of-portage-point-partners"
+        },
+        {
+          "field": "hq",
+          "quote": "Job Location Atlanta, GA Boston, MA Chicago, IL Dallas, TX",
+          "verified": true,
+          "source_url": "https://portagepointpartners.com/careers"
+        },
+        {
+          "field": "sectors",
+          "quote": "Industries Automotive & Industrials Aviation & Aerospace Business & Industrial Services Consumer Products Energy, Power & Processing Financial Services & Crypto Healthcare",
+          "verified": true,
+          "source_url": "https://portagepointpartners.com/experts/ryan-adams"
+        }
+      ],
+      "reasoning": "A multi-service advisory platform spanning transaction advisory, valuations, CFO services, performance improvement, investment banking (via FINRA-member Triple P Securities) and turnaround & restructuring; investment banking is one line among many, so best classified as M&A/transaction advisory rather than a boutique investment bank. No office is marked headquarters, so the first listed location (Atlanta, GA) is used, and the firm states it is 'more than 200 professionals across 11 offices,' which exceeds the 2-200 target range."
+    },
+    {
+      "name": "Carl Marks & Co. Inc.",
+      "domain": "carlmarks.com",
+      "website": "https://carlmarks.com",
+      "pages": [
+        "https://carlmarks.com/people",
+        "https://carlmarks.com/carl-marks-advisors-honored-as-outstanding-turnaround-firm-in-turnarounds-workouts-special-report",
+        "https://carlmarks.com",
+        "https://carlmarks.com/advisory-services",
+        "https://carlmarks.com/carl-marks-advisors-promotes-brian-williams-to-partner",
+        "https://carlmarks.com/history"
+      ],
+      "given_domain": "carlmarks.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "type:private_equity_or_vc",
+      "firm_type": "private_equity_or_vc",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Middle market",
+        "Energy",
+        "Aerospace & Defense",
+        "U.S. Federal services contractors",
+        "Healthcare",
+        "Real Estate"
+      ],
+      "services": [
+        "Financial and operational restructuring advisory",
+        "Mergers & acquisitions advice",
+        "Capital raising / sourcing of capital",
+        "Strategic business assessments",
+        "Interim management",
+        "Principal investing (private equity and credit opportunities)"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The CMA Group is an investment bank that provides financial and operational advisory services.",
+          "verified": true,
+          "source_url": "https://carlmarks.com/advisory-services"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Carl Marks Advisory Group LLC (The CMA Group), a New York-based corporate restructuring and investment banking firm serving middle-market companies",
+          "verified": true,
+          "source_url": "https://carlmarks.com/carl-marks-advisors-promotes-brian-williams-to-partner"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Today, Carl Marks & Co. is one of the investment community’s most experienced merchant banking firms, operating in principal investing and advisory services.",
+          "verified": true,
+          "source_url": "https://carlmarks.com"
+        },
+        {
+          "field": "hq",
+          "quote": "a young entrepreneur named Carl Marks started a foreign securities exchange business in the heart of New York City",
+          "verified": true,
+          "source_url": "https://carlmarks.com"
+        },
+        {
+          "field": "hq",
+          "quote": "The CMA Group is the corporate restructuring and investment banking arm of Carl Marks & Co., one of Wall Street’s most experienced merchant banking firms",
+          "verified": false,
+          "source_url": "https://carlmarks.com/carl-marks-advisors-promotes-brian-williams-to-partner",
+          "guard": "does not name the claimed city, state or an address"
+        },
+        {
+          "field": "sectors",
+          "quote": "a leading corporate restructuring and investment banking firm serving middle market companies",
+          "verified": true,
+          "source_url": "https://carlmarks.com/carl-marks-advisors-promotes-brian-williams-to-partner"
+        },
+        {
+          "field": "sectors",
+          "quote": "With a primary focus in the energy industry",
+          "verified": true,
+          "source_url": "https://carlmarks.com/carl-marks-advisors-promotes-brian-williams-to-partner"
+        },
+        {
+          "field": "sectors",
+          "quote": "focuses its investments on U.S. Federal services contractors and aerospace & defense",
+          "verified": true,
+          "source_url": "https://carlmarks.com/history"
+        }
+      ],
+      "reasoning": "Carl Marks & Co. is a family-owned merchant banking platform that both invests its own capital (Carl Marks Management Company credit strategy, CM Equity Partners private equity, real estate, healthcare) and runs an advisory arm, The CMA Group (restructuring/investment banking, on a separate site thecmagroup.com). Since the pages present principal investing and advisory as co-equal lines rather than advisory being clearly the main line, the firm defaults to private_equity_or_vc. Headcount is null: the people page shows only a subset of nine corporate-level personnel (mostly Carl Marks Management Company), while advisory professionals sit on the external CMA Group site."
+    }
+  ],
+  "surplus": [],
+  "errors": [
+    {
+      "name": "Carl Marks Advisors",
+      "domain": "carlmarks.com",
+      "status": "error",
+      "reason": "OpenAIAPIError: Error code: 504"
+    }
+  ],
+  "stats": {
+    "seconds": 1879.6,
+    "model_calls": 18,
+    "tokens_input": 110262,
+    "tokens_output": 20707,
+    "tokens_total": 130969,
+    "model_calls_without_token_counts": 1,
+    "tokens_by_role": {
+      "scout": {
+        "input": 85047,
+        "output": 7204,
+        "calls": 11
+      },
+      "judge": {
+        "input": 25215,
+        "output": 13503,
+        "calls": 6
+      }
+    },
+    "tool_calls": 20,
+    "searches": 10,
+    "page_reads": 2,
+    "qualify_calls": 8,
+    "tavily_credits_estimated": 21
+  },
+  "shortfall": "1 of 2 firms verified; stopped because max_seconds; 5 checked firms did not pass, 1 checks failed with errors"
+}

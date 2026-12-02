@@ -1,0 +1,337 @@
+{
+  "run_id": "ny-any-3",
+  "input_id": "ny-any-3",
+  "status": "partial",
+  "stop_reason": "max_model_calls",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 0,
+  "firms": [],
+  "not_returned": [
+    {
+      "name": "Adams & Royer Inc",
+      "domain": null,
+      "status": "unresolved",
+      "reason": "could not find the firm's own website"
+    },
+    {
+      "name": "Achelous Partners",
+      "domain": "achelous.com",
+      "website": "https://achelous.com",
+      "pages": [
+        "https://achelous.com/contact",
+        "https://achelous.com/financial-advisory",
+        "https://achelous.com/mergers-acquisitions",
+        "https://achelous.com/transactions",
+        "https://achelous.com",
+        "https://achelous.com/firm"
+      ],
+      "status": "review",
+      "reason": "type_evidence_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": null,
+      "headcount": null,
+      "sectors": [
+        "healthcare",
+        "life science",
+        "biotech",
+        "pharma"
+      ],
+      "services": [
+        "Mergers & Acquisitions",
+        "Financial Advisory"
+      ],
+      "confidence": "high",
+      "evidence": [],
+      "reasoning": ""
+    },
+    {
+      "name": "Acadian Capital Group",
+      "domain": "acadiancap.com",
+      "website": "https://acadiancap.com",
+      "pages": [
+        "https://www.acadiancap.com/insights",
+        "https://www.acadiancap.com/capital-partners",
+        "https://www.acadiancap.com/launches-new-division-appoints-managing-director",
+        "https://www.acadiancap.com/press/acadian-capital-group-launches-new-division-appoints-managing-director",
+        "https://www.acadiancap.com",
+        "https://www.acadiancap.com/press/acg-merger"
+      ],
+      "status": "rejected",
+      "reason": "type:private_equity_or_vc",
+      "firm_type": "private_equity_or_vc",
+      "hq_city": "Baton Rouge",
+      "hq_state": "LA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "private equity"
+      ],
+      "services": [
+        "M&A Advisory",
+        "Investment Banking",
+        "Family Office Management",
+        "Portfolio Company Operations"
+      ],
+      "confidence": "medium",
+      "evidence": [],
+      "reasoning": ""
+    },
+    {
+      "name": "MergersCorp",
+      "domain": null,
+      "status": "unresolved",
+      "reason": "could not find the firm's own website"
+    },
+    {
+      "name": "Allen & Company",
+      "domain": null,
+      "status": "unresolved",
+      "reason": "could not find the firm's own website"
+    },
+    {
+      "name": "FE International",
+      "domain": "feinternational.com",
+      "website": "https://feinternational.com",
+      "pages": [
+        "https://www.feinternational.com/about-us",
+        "https://www.feinternational.com/industries/agency-marketing-solutions",
+        "https://www.feinternational.com/blog/allan-mooney-partner-fe-international",
+        "https://www.feinternational.com",
+        "https://www.feinternational.com/services/private-sales-and-acquisitions",
+        "https://www.feinternational.com/services/investment-banking"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Agency & Marketing Solutions",
+        "Fintech",
+        "Marketplace Apps",
+        "EdTech",
+        "Ecommerce & Consumer Products"
+      ],
+      "services": [
+        "M&A advisory",
+        "Private capital placement",
+        "Valuation services",
+        "Buy-side acquisitions",
+        "Sell-side divestitures",
+        "Due diligence",
+        "Early stage funding"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "FE International is an award-winning strategic advisor for technology businesses",
+          "verified": true,
+          "source_url": "https://www.feinternational.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Investment banking built for the middle market including M&A, private capital placement, and valuation services provided by FE Capital Markets",
+          "verified": true,
+          "source_url": "https://www.feinternational.com/industries/agency-marketing-solutions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "FE International, a leading technology M&A advisory firm",
+          "verified": true,
+          "source_url": "https://www.feinternational.com/blog/allan-mooney-partner-fe-international"
+        },
+        {
+          "field": "firm_type",
+          "quote": "FE International's highly specialized and proven advisors are dedicated to serving the middle-market tech sector",
+          "verified": true,
+          "source_url": "https://www.feinternational.com/services/private-sales-and-acquisitions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We are an independent firm and specialize in select technology sectors",
+          "verified": true,
+          "source_url": "https://www.feinternational.com/services/investment-banking"
+        }
+      ],
+      "reasoning": ""
+    },
+    {
+      "name": "LSH Partners",
+      "domain": "lshpartners.com",
+      "website": "https://lshpartners.com",
+      "pages": [
+        "https://lshpartners.com/dt_team/said-armutcuoglu",
+        "https://lshpartners.com/transactions",
+        "https://www.lshpartners.com/transactions",
+        "https://www.lshpartners.com/investment-banking",
+        "https://lshpartners.com",
+        "https://www.lshpartners.com"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "financial services",
+        "Technology, Media and Telecommunications",
+        "Logistics and Transportation",
+        "consumer products",
+        "communications",
+        "satellite",
+        "space",
+        "national defense"
+      ],
+      "services": [
+        "investment banking",
+        "corporate finance",
+        "private capital advisory",
+        "M&A",
+        "restructuring",
+        "capital markets",
+        "placement agent",
+        "fairness opinion",
+        "valuation"
+      ],
+      "confidence": "high",
+      "evidence": [],
+      "reasoning": ""
+    },
+    {
+      "name": "Republic Capital Group",
+      "domain": "republiccg.com",
+      "website": "https://republiccg.com",
+      "pages": [
+        "https://republiccg.com/about",
+        "https://republiccg.com/team",
+        "https://republiccg.com/team/john-langston",
+        "https://republiccg.com/republic-capital-group-advises-4-5-billion-aum-graypoint-on-its-merger-with-cerity-partners-over-130-billion-in-aum",
+        "https://republiccg.com/mergers-acquisitions",
+        "https://republiccg.com"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": null,
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Financial Services",
+        "Business Services",
+        "Industrials",
+        "Retail",
+        "Marketing",
+        "Healthcare",
+        "Technology",
+        "Manufacturing",
+        "Energy",
+        "Transportation",
+        "Construction",
+        "Real Estate",
+        "Wealth and Asset Management"
+      ],
+      "services": [
+        "Mergers & Acquisitions",
+        "Capital Markets",
+        "Enterprise Advisory",
+        "Private Investments",
+        "Sales",
+        "Capital",
+        "Valuations",
+        "Succession"
+      ],
+      "confidence": "high",
+      "evidence": [],
+      "reasoning": "Republic Capital Group is explicitly described as a \"boutique investment bank\" on both the About and M&A pages. The firm provides M&A advisory services to sell-side and buy-side clients in the financial services industry, with a focus on wealth and asset management firms."
+    },
+    {
+      "name": "Oberon Securities",
+      "domain": "oberonsecurities.com",
+      "website": "https://oberonsecurities.com",
+      "pages": [
+        "https://oberonsecurities.com/about-us",
+        "https://oberonsecurities.com/team",
+        "https://oberonsecurities.com",
+        "http://oberonsecurities.com/wp-content/uploads/2020/07/OberonNewsletter-December2017.pdf",
+        "https://oberonsecurities.com/industries",
+        "https://oberonsecurities.com/wp-content/uploads/2020/07/OberonNewsletter-April2018.pdf"
+      ],
+      "status": "review",
+      "reason": "type_evidence_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Aerospace, Defense, Government & Security",
+        "Business Services",
+        "Consumer & Retail"
+      ],
+      "services": [
+        "sell-side advisory services",
+        "buy-side advisory services",
+        "equity financing",
+        "debt financing",
+        "restructuring support",
+        "valuation services"
+      ],
+      "confidence": "high",
+      "evidence": [],
+      "reasoning": "Oberon Securities is described as an investment bank for middle market businesses that provides M&A advisory, equity financing, debt financing, and restructuring services. The firm is based in New York City with approximately 70 professionals."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 979.9,
+    "model_calls": 30,
+    "tokens_input": 221411,
+    "tokens_output": 10017,
+    "tokens_total": 231428,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 191649,
+        "output": 2244,
+        "calls": 21
+      },
+      "judge": {
+        "input": 29762,
+        "output": 7773,
+        "calls": 9
+      }
+    },
+    "tool_calls": 24,
+    "searches": 8,
+    "page_reads": 7,
+    "qualify_calls": 9,
+    "tavily_credits_estimated": 27
+  },
+  "shortfall": "0 of 3 firms verified; stopped because max_model_calls; 9 checked firms did not pass, 0 checks failed with errors"
+}

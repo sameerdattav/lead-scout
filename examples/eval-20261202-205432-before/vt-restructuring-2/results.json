@@ -1,0 +1,47 @@
+{
+  "run_id": "vt-restructuring-2",
+  "input_id": "vt-restructuring-2",
+  "status": "partial",
+  "stop_reason": "max_consecutive_errors",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "VT"
+    ],
+    "firm_types": [
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 0,
+  "firms": [],
+  "not_returned": [],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 363.7,
+    "model_calls": 13,
+    "tokens_input": 120430,
+    "tokens_output": 10081,
+    "tokens_total": 130511,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 120430,
+        "output": 10081,
+        "calls": 13
+      }
+    },
+    "tool_calls": 24,
+    "searches": 15,
+    "page_reads": 9,
+    "qualify_calls": 0,
+    "tavily_credits_estimated": 23
+  },
+  "shortfall": "0 of 2 firms verified; stopped because max_consecutive_errors; 0 checked firms did not pass, 0 checks failed with errors"
+}

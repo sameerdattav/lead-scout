@@ -1,0 +1,424 @@
+{
+  "run_id": "tx-any-3",
+  "input_id": "tx-any-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "TX"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "Kratos Capital, LLC",
+      "domain": "kratoscapital.com",
+      "website": "https://kratoscapital.com",
+      "pages": [
+        "https://www.kratoscapital.com/contact",
+        "https://www.kratoscapital.com/about-kratos",
+        "https://www.kratoscapital.com/thank-you",
+        "https://www.kratoscapital.com/transactions",
+        "https://www.kratoscapital.com",
+        "https://www.kratoscapital.com/locations/texas/san-antonio"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "Sell-side M&A advisory",
+        "Buy-side M&A advisory",
+        "Private capital raising",
+        "Corporate finance advisory",
+        "Debt restructuring"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Kratos Capital is a privately held middle-market M&A advisory firm based in Dallas, Texas.",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com/about-kratos"
+        },
+        {
+          "field": "firm_type",
+          "quote": "As a boutique M&A advisory firm, we build a managed, tailored process around each transaction",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com/about-kratos"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Kratos Capital is ready to guide your sell-side M&A transaction, backed by a team of qualified investment bankers",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com/contact"
+        },
+        {
+          "field": "hq",
+          "quote": "Kratos Capital is a privately held middle-market M&A advisory firm based in Dallas, Texas.",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com/about-kratos"
+        },
+        {
+          "field": "hq",
+          "quote": "Kratos Capital is a Dallas-based, nationally active middle market M&A advisory firm working with privately held and family-run companies on mergers and acquisitions, private capital raises, and corporate finance",
+          "verified": true,
+          "source_url": "https://www.kratoscapital.com"
+        }
+      ],
+      "reasoning": "Privately held, independently owned firm whose bankers are repeatedly described as investment bankers handling sell-side M&A, private capital raises, and corporate finance, and it self-describes as a boutique M&A advisory firm — fitting the boutique investment bank profile. HQ is clearly Dallas, Texas; no headcount figures are stated on the pages."
+    },
+    {
+      "name": "Pinecrest Capital Partners",
+      "domain": "pinecrestcap.com",
+      "website": "https://pinecrestcap.com",
+      "pages": [
+        "https://pinecrestcap.com/team/geoff-dunham",
+        "https://pinecrestcap.com/team/bobby-renkes",
+        "https://pinecrestcap.com/team/scott-renkes",
+        "https://pinecrestcap.com/pinecrest-capital-partners-announces-additions-to-the-team_",
+        "https://pinecrestcap.com/pinecrest-celebrates-10-years",
+        "https://pinecrestcap.com/pinecrest-capital-partners-serves-as-exclusive-financial-advisor-to-lcr-contractors-completes-investment-transaction-for-the-spray-fireproofing-and-thermal-insulation-company"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "healthcare",
+        "business services",
+        "manufacturing",
+        "distribution",
+        "consumer services, products, and retail"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising",
+        "strategic and growth advisory",
+        "strategic operations advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "an investment banking firm in Dallas, TX that offers exclusive advisory services to middle market companies",
+          "verified": true,
+          "source_url": "https://pinecrestcap.com/pinecrest-capital-partners-announces-additions-to-the-team_"
+        },
+        {
+          "field": "firm_type",
+          "quote": "provide capital raising, mergers and acquisitions, and strategic operations advisory to private companies across the nation",
+          "verified": true,
+          "source_url": "https://pinecrestcap.com/pinecrest-celebrates-10-years"
+        },
+        {
+          "field": "hq",
+          "quote": "Pinecrest Capital Partners is a premier investment banking firm based in Dallas, Texas",
+          "verified": true,
+          "source_url": "https://pinecrestcap.com/pinecrest-capital-partners-announces-additions-to-the-team_"
+        },
+        {
+          "field": "sectors",
+          "quote": "extensive experience in healthcare, business services, manufacturing, distribution, and consumer services, products, and retail companies",
+          "verified": true,
+          "source_url": "https://pinecrestcap.com/team/bobby-renkes"
+        }
+      ],
+      "reasoning": "An independent, self-described middle-market investment banking firm founded in 2014 in Dallas, TX, advising on M&A and capital raising for private companies ($25M-$500M enterprise values) — squarely a boutique investment bank. No team page count was provided, so headcount is left null."
+    },
+    {
+      "name": "GulfStar Group",
+      "domain": "gulfstargroup.com",
+      "website": "https://gulfstargroup.com",
+      "pages": [
+        "https://gulfstargroup.com/team/brian-lobo",
+        "https://gulfstargroup.com/about",
+        "https://gulfstargroup.com/abl-management-inc-has-been-acquired-by-elior-north-america",
+        "https://gulfstargroup.com/app/uploads/2026/10/GulfStar-Overview.pdf",
+        "https://gulfstargroup.com",
+        "https://gulfstargroup.com/transactions"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Houston",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Energy, Power & Infrastructure",
+        "Consumer Products & Services",
+        "Industrial Services & Manufacturing",
+        "Specialty Distribution",
+        "Environmental & Sustainability",
+        "Business Services",
+        "Software & Tech-Enabled Services",
+        "Healthcare"
+      ],
+      "services": [
+        "Sell-side M&A",
+        "Buy-side M&A",
+        "Recapitalizations",
+        "Debt private placements",
+        "Equity private placements",
+        "Financial restructuring",
+        "Strategic advisory",
+        "Opinion services",
+        "Succession planning"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "GulfStar is one of the leading middle market investment banking firms in the United States.",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our services include mergers and acquisitions, debt and equity private placements, and technical financial advisory services.",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "GulfStar is a leading middle market investment bank headquartered in Houston.",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/abl-management-inc-has-been-acquired-by-elior-north-america"
+        },
+        {
+          "field": "hq",
+          "quote": "GulfStar Group | 700 Louisiana Street, Suite 3800, Houston, Texas 77002",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/app/uploads/2026/10/GulfStar-Overview.pdf"
+        },
+        {
+          "field": "sectors",
+          "quote": "Energy, Power & Infrastructure",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/team/brian-lobo"
+        },
+        {
+          "field": "sectors",
+          "quote": "Consumer Products & Services",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/abl-management-inc-has-been-acquired-by-elior-north-america"
+        },
+        {
+          "field": "sectors",
+          "quote": "Industrial Services & Manufacturing",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/team/brian-lobo"
+        },
+        {
+          "field": "sectors",
+          "quote": "Specialty Distribution",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/team/brian-lobo"
+        },
+        {
+          "field": "sectors",
+          "quote": "Environmental & Sustainability",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/app/uploads/2026/10/GulfStar-Overview.pdf"
+        },
+        {
+          "field": "sectors",
+          "quote": "Software & Tech-Enabled Services",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/app/uploads/2026/10/GulfStar-Overview.pdf"
+        }
+      ],
+      "reasoning": "Self-described independent, advisory-only middle market investment banking firm (founded 1990) headquartered in Houston, Texas, offering M&A, private placements, and financial restructuring — a clear boutique investment bank. No explicit headcount is stated on the provided pages."
+    }
+  ],
+  "not_returned": [],
+  "surplus": [
+    {
+      "name": "Morgan Kingston Advisors, LLC",
+      "domain": "morgankingston.com",
+      "website": "https://morgankingston.com",
+      "pages": [
+        "https://www.morgankingston.com/team",
+        "https://www.morgankingston.com/news/2026/10/26/team-partners-completes-recapitalization-with-pie-tap-pizza-rotisserie-bar",
+        "https://www.morgankingston.com/news/2020/10/15/news-via-313-process-had-multiple-private-equity-amp-family-office-bidders",
+        "https://www.morgankingston.com",
+        "https://www.morgankingston.com/news/2018/11/29/press-release-restaurant-finance-monitor",
+        "https://www.morgankingston.com/transactions"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Austin",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "2-2",
+      "sectors": [
+        "restaurants",
+        "food & beverage"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "sales & divestitures",
+        "equity capital raises",
+        "debt capital raises",
+        "financial restructuring",
+        "strategic advisory",
+        "valuations"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "is a boutique investment bank headquartered in Austin, Texas",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Morgan Kingston Advisors, LLC (“Morgan Kingston” or “MKA”) is a boutique investment bank headquartered in Austin, Texas.",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "### susan miller, Partner",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "### Sean mirzabegian, Partner",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "We are focused on supporting middle market restaurant companies, including independent brands, franchisors and franchisees",
+          "verified": true,
+          "source_url": "https://www.morgankingston.com"
+        }
+      ],
+      "reasoning": "The firm explicitly describes itself as \"a boutique investment bank headquartered in Austin, Texas,\" with M&A, capital raising, restructuring and strategic advisory services focused on restaurants. The team page lists only two members (both Partners), so the countable headcount is 2."
+    },
+    {
+      "name": "The Post Oak Group",
+      "domain": "postoakgroup.co",
+      "website": "https://postoakgroup.co",
+      "pages": [
+        "https://postoakgroup.co/team",
+        "https://www.postoakgroup.co/team",
+        "https://postoakgroup.co/careers",
+        "https://www.postoakgroup.co/careers?q=cybersecurity&location=united+kingdom",
+        "https://www.postoakgroup.co/privacy-policy",
+        "https://www.postoakgroup.co/careers"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Houston",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "9-?",
+      "sectors": [],
+      "services": [
+        "M&A advisory (sell-side/buy-side, cross-border)",
+        "Capital markets advisory / capital raising"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "As a Houston-based boutique investment bank, we work on transactions that define industries and transform businesses.",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/careers"
+        },
+        {
+          "field": "hq",
+          "quote": "As a Houston-based boutique investment bank",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/careers"
+        },
+        {
+          "field": "headcount",
+          "quote": "###### Karan Ramchandani",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "###### Scott Schopen",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "###### James Vrachas",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our leadership brings experience across international capital markets and cross-border M&A",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/team"
+        },
+        {
+          "field": "firm_type",
+          "quote": "From initial strategy to successful closing, The Post Oak Group delivers disciplined execution and senior-level guidance across both M&A and capital markets transactions.",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/careers"
+        }
+      ],
+      "reasoning": "The firm's own careers page explicitly calls it a \"Houston-based boutique investment bank,\" and its team page shows M&A and capital markets leadership, making type and location unambiguous. The team page lists at least 9 named leadership members but is truncated, so only a minimum headcount can be verified."
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "seconds": 140.1,
+    "model_calls": 9,
+    "tokens_input": 32548,
+    "tokens_output": 7180,
+    "tokens_total": 39728,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 8306,
+        "output": 881,
+        "calls": 4
+      },
+      "judge": {
+        "input": 24242,
+        "output": 6299,
+        "calls": 5
+      }
+    },
+    "tool_calls": 9,
+    "searches": 2,
+    "page_reads": 2,
+    "qualify_calls": 5,
+    "tavily_credits_estimated": 9
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "run_id": "il-any-3",
+  "input_id": "il-any-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "IL"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "Dresner Partners",
+      "domain": "dresnerpartners.com",
+      "website": "https://dresnerpartners.com",
+      "pages": [
+        "https://www.dresnerpartners.com/leadership",
+        "https://www.dresnerpartners.com/international",
+        "https://www.dresnerpartners.com/leadership/article.asp?id=3",
+        "https://www.dresnerpartners.com/leadership/steven-dresner",
+        "https://www.dresnerpartners.com/news/article.asp?id=26336",
+        "https://www.dresnerpartners.com"
+      ],
+      "given_domain": "dresnerpartners.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Aerospace and Defense",
+        "Agriculture and Construction Equipment",
+        "Automotive",
+        "Energy",
+        "Healthcare",
+        "Industrial Services",
+        "Printing and Packaging",
+        "Technology",
+        "Manufacturing and Metals",
+        "Specialty Chemicals",
+        "Transportation Equipment",
+        "Business Services",
+        "IT Services",
+        "Consumer"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (private debt and equity placements)",
+        "financial restructuring and corporate turnaround",
+        "valuations",
+        "strategic consulting",
+        "cross-border M&A"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Founded in 1991, Dresner Partners is an award winning investment bank primarily focused on providing sell side mergers and acquisitions (M&A) advisory services to middle market and lower middle market businesses.",
+          "verified": true,
+          "source_url": "https://www.dresnerpartners.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Dresner Partners is an independent private advisory firm without investment research, debt or equity underwriting or equity positions",
+          "verified": true,
+          "source_url": "https://www.dresnerpartners.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Dresner is an award-winning, FINRA-registered middle-market investment bank headquartered in Chicago, with professionals located in New York, Cleveland, San Diego, Houston, Fort Lauderdale, New Jersey, and the San Francisco Bay Area.",
+          "verified": true,
+          "source_url": "https://www.dresnerpartners.com/news/article.asp?id=26336"
+        },
+        {
+          "field": "sectors",
+          "quote": "Dresner maintains global skill sets in several industries, including Aerospace and Defense, Agriculture and Construction Equipment, Automotive, Energy, Healthcare, Industrial Services, Printing and Packaging, Technology, Manufacturing and Metals, Specialty Chemicals, and Transportation Equipment.",
+          "verified": true,
+          "source_url": "https://www.dresnerpartners.com/international"
+        }
+      ],
+      "reasoning": "An independent, FINRA-registered middle-market investment bank focused on sell-side M&A, private placements, and restructuring, explicitly headquartered in Chicago — a textbook boutique investment bank. No headcount is stated anywhere on the provided pages."
+    },
+    {
+      "name": "Caber Hill Advisors",
+      "domain": "caberhill.com",
+      "website": "https://caberhill.com",
+      "pages": [
+        "https://caberhill.com/team",
+        "https://caberhill.com/team/craig-castelli",
+        "https://caberhill.com/leadership",
+        "https://caberhill.com/caber-hill-advisors-appoints-new-director-of-business-development-richard-curry",
+        "https://caberhill.com/dt_testimonials/page/3",
+        "https://caberhill.com"
+      ],
+      "given_domain": "caberhill.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": "8-9",
+      "sectors": [
+        "Healthcare",
+        "Dental",
+        "Industrial",
+        "Facility Services",
+        "Business Services"
+      ],
+      "services": [
+        "sell-side M&A (Sell a Business)",
+        "buy-side M&A (Buy a Business)",
+        "business valuation"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "M&A Experts Serving the Middle Market",
+          "verified": true,
+          "source_url": "https://caberhill.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Caber Hill Advisors, a leader in advising privately held, middle-market businesses",
+          "verified": true,
+          "source_url": "https://caberhill.com/caber-hill-advisors-appoints-new-director-of-business-development-richard-curry"
+        },
+        {
+          "field": "firm_type",
+          "quote": "a lack of qualified, experienced advisory firms willing to serve small- and middle-market companies",
+          "verified": true,
+          "source_url": "https://caberhill.com/team/craig-castelli"
+        },
+        {
+          "field": "hq",
+          "quote": "He lives in Chicago’s West Town neighborhood with his wife and two children.",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "hq",
+          "quote": "founding its Chicago office and participating in dozens of M&A and valuation engagements",
+          "verified": true,
+          "source_url": "https://caberhill.com/team/craig-castelli"
+        },
+        {
+          "field": "headcount",
+          "quote": "has appointed Richard Curry as its newest Director of Business Development",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Healthcare",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Industrial",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Facility Services",
+          "verified": true,
+          "source_url": "https://caberhill.com/caber-hill-advisors-appoints-new-director-of-business-development-richard-curry"
+        },
+        {
+          "field": "sectors",
+          "quote": "Business Services",
+          "verified": true,
+          "source_url": "https://caberhill.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "deep knowledge of the dental industry",
+          "verified": true,
+          "source_url": "https://caberhill.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "While his foremost expertise is healthcare services M&A, since founding Caber Hill he has worked with companies in several dozen sectors.",
+          "verified": true,
+          "source_url": "https://caberhill.com/team/craig-castelli"
+        }
+      ],
+      "reasoning": "Independent advisory firm founded in 2014 whose core business is sell-side/buy-side M&A and valuation for small- and middle-market companies, fitting ma_advisory. Type and US location are clear, but the headquarters is inferred from Chicago references (residence, Chicago office, 312 phone numbers) rather than an explicit HQ statement, so confidence is medium. Headcount of 8 counted from the team page (9 if the newly announced Director of Business Development is included)."
+    },
+    {
+      "name": "Jordan Knauff & Company",
+      "domain": "jordanknauff.com",
+      "website": "https://jordanknauff.com",
+      "pages": [
+        "https://www.jordanknauff.com/about-us/g-cook-jordan-jr",
+        "https://www.jordanknauff.com/about-us",
+        "https://www.jordanknauff.com",
+        "https://www.jordanknauff.com/videos",
+        "https://www.jordanknauff.com/news/mr-c-hutch-greaves-joins-jordan-knauff-company-as-analyst",
+        "https://www.jordanknauff.com/news/jordan-knauff-company-celebrates-its-twenty-year-anniversary"
+      ],
+      "given_domain": "jordanknauff.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "energy logistics & distribution",
+        "industrial equipment manufacturing",
+        "healthcare technology",
+        "real estate",
+        "building products",
+        "plastic injection molding",
+        "education/career colleges",
+        "warehousing & logistics",
+        "specialty chemicals",
+        "food processing",
+        "telecommunications",
+        "financial services",
+        "software",
+        "manufacturing process control technology"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A / acquisition advisory",
+        "debt and equity capital raising",
+        "strategic financial advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Jordan Knauff & Company (JKC), a Chicago, Illinois-based middle-market investment bank",
+          "verified": true,
+          "source_url": "https://www.jordanknauff.com/news/mr-c-hutch-greaves-joins-jordan-knauff-company-as-analyst"
+        },
+        {
+          "field": "firm_type",
+          "quote": "to provide the best available investment banking services to Middle-Market companies",
+          "verified": true,
+          "source_url": "https://www.jordanknauff.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "a Chicago, Illinois-based middle-market investment bank",
+          "verified": true,
+          "source_url": "https://www.jordanknauff.com/news/mr-c-hutch-greaves-joins-jordan-knauff-company-as-analyst"
+        },
+        {
+          "field": "headcount",
+          "quote": "JKC's entire professional team have spent their careers in the middle-market",
+          "verified": false,
+          "source_url": "https://www.jordanknauff.com/news/mr-c-hutch-greaves-joins-jordan-knauff-company-as-analyst",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "energy logistics and distribution, industrial equipment manufacturing, healthcare technology, real estate, and building products industries",
+          "verified": true,
+          "source_url": "https://www.jordanknauff.com/news/mr-c-hutch-greaves-joins-jordan-knauff-company-as-analyst"
+        },
+        {
+          "field": "sectors",
+          "quote": "plastic injection molding, education/career colleges, energy logistics & distribution, building products & services, warehousing & logistics, specialty chemicals, food processing, telecommunications, financial services, software, and manufacturing process control technology",
+          "verified": true,
+          "source_url": "https://www.jordanknauff.com/about-us/g-cook-jordan-jr"
+        }
+      ],
+      "reasoning": "The site repeatedly describes JKC as an independent Chicago-based middle-market investment bank providing M&A and capital raising services since 2001. Headcount is not explicitly stated nor countable from the provided pages."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Prairie Capital Advisors",
+      "domain": "prairiecap.com",
+      "website": "https://prairiecap.com",
+      "pages": [
+        "https://www.prairiecap.com/team",
+        "https://www.prairiecap.com/people/macie-dorow",
+        "https://www.prairiecap.com/people/jamie-mcqueen",
+        "https://www.prairiecap.com/people/dan-delap",
+        "https://www.prairiecap.com/news/prairie-welcomes-david-gaynor-as-managing-director",
+        "https://www.prairiecap.com"
+      ],
+      "given_domain": "prairiecap.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Oakbrook Terrace",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "sell-side M&A / ownership transition advisory",
+        "ESOP advisory",
+        "dual-path M&A vs ESOP buyout evaluation",
+        "valuations and fairness/solvency opinions",
+        "financial reporting valuations",
+        "consulting (business sustainability, benefit and compensation)"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Prairie Capital Advisors, Inc., a leading corporate advisory and investment banking firm",
+          "verified": true,
+          "source_url": "https://www.prairiecap.com/news/prairie-welcomes-david-gaynor-as-managing-director"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Prairie is a leading financial advisory firm specializing in creating and executing ownership transition strategies for middle-market companies nationwide.",
+          "verified": true,
+          "source_url": "https://www.prairiecap.com/news/prairie-welcomes-david-gaynor-as-managing-director"
+        },
+        {
+          "field": "hq",
+          "quote": "OAKBROOK TERRACE, IL – November 17, 2026 – Prairie Capital Advisors, Inc., ... is pleased to announce the addition of David Gaynor as Managing Director.",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "successfully advised companies and shareholders on over 600 middle-market transactions across a wide variety of industry sectors",
+          "verified": true,
+          "source_url": "https://www.prairiecap.com/team"
+        }
+      ],
+      "reasoning": "Self-described corporate advisory and investment banking firm advising on ownership transitions, M&A and ESOP transactions for middle-market companies; Oakbrook Terrace, IL appears as the lead office in the team listing and the dateline of the firm's press releases. Pages give no explicit headcount (only '8 Offices'), so headcount is left null; no specific sector focus is stated beyond a 'wide variety of industry sectors'."
+    },
+    {
+      "name": "Peakstone Group",
+      "domain": "peakstonegroup.com",
+      "website": "https://peakstonegroup.com",
+      "pages": [
+        "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner",
+        "https://peakstonegroup.com/about-us/the-team/robert-meyer-managing-director",
+        "https://peakstonegroup.com/about-us/the-team",
+        "https://peakstonegroup.com",
+        "https://peakstonegroup.com/news-insights/page/53",
+        "https://peakstonegroup.com/news-insights/page/7"
+      ],
+      "given_domain": "peakstonegroup.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": null,
+      "hq_state": null,
+      "hq_country": null,
+      "headcount": null,
+      "sectors": [
+        "Aerospace and Defense",
+        "Business Services",
+        "Consumer & Retail",
+        "Distribution",
+        "Financial Services",
+        "Mortgage Banking",
+        "Food & Beverage",
+        "Health & Wellness",
+        "Healthcare",
+        "Industrials & Manufacturing",
+        "Metals & Metalforming",
+        "Paper, Plastics & Packaging",
+        "Real Estate",
+        "Software & Data Services",
+        "Transportation & Logistics"
+      ],
+      "services": [
+        "M&A advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Middle Market Investment Banking",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Peakstone Group – M&A Advisory",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner"
+        },
+        {
+          "field": "sectors",
+          "quote": "+ [Aerospace and Defense](https://peakstonegroup.com/industry-focus/aerospace-and-defense/)\n  + [Business Services](https://peakstonegroup.com/industry-focus/business-services/)\n  + [Consumer & Retail](https://peakstonegroup.com/industry-focus/consumer-and-retail/)",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner"
+        },
+        {
+          "field": "sectors",
+          "quote": "+ [Industrials & Manufacturing](https://peakstonegroup.com/industry-focus/industrials/)\n  + [Software & Data Services](https://peakstonegroup.com/industry-focus/technology/)",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "The site self-describes as \"Middle Market Investment Banking\" and \"M&A Advisory\", indicating an independent middle-market M&A-focused investment bank; however, the pages show no office location or headcount, so location cannot be verified."
+    },
+    {
+      "name": "Balmoral Advisors",
+      "domain": "balmoraladvisors.com",
+      "website": "https://balmoraladvisors.com",
+      "pages": [
+        "https://balmoraladvisors.com/our-people/chris-cerimele",
+        "https://beta.balmoraladvisors.com/the-firm/leadership",
+        "https://balmoraladvisors.com/balmoral-advisors-expands-into-technology-media-telecommunications-with-appointment-of-ulf-angelin-as-managing-director",
+        "https://balmoraladvisors.com/groups/leadership",
+        "https://balmoraladvisors.com/the-firm/leadership",
+        "https://balmoraladvisors.com/the-firm/news-and-events"
+      ],
+      "given_domain": "balmoraladvisors.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "5-?",
+      "sectors": [
+        "Building Products",
+        "Chemicals & Materials",
+        "Industrials",
+        "Food & Beverage",
+        "Technology, Media & Telecommunications (TMT)"
+      ],
+      "services": [
+        "Mergers & acquisitions advisory (buy-side and sell-side)",
+        "Corporate divestitures and carve-outs",
+        "Capital raising",
+        "Restructuring / special situations (debtor and creditor)",
+        "Valuation and fairness opinions",
+        "Strategic financial advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Chris Cerimele is the Founder and Managing Partner of Balmoral Advisors, a boutique investment bank he started in 2014.",
+          "verified": true,
+          "source_url": "https://balmoraladvisors.com/our-people/chris-cerimele"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Balmoral Advisors is an independent investment banking firm providing mergers and acquisitions advisory, capital raising, restructuring, valuation, and strategic financial advisory services to middle-market companies",
+          "verified": true,
+          "source_url": "https://balmoraladvisors.com/balmoral-advisors-expands-into-technology-media-telecommunications-with-appointment-of-ulf-angelin-as-managing-director"
+        },
+        {
+          "field": "headcount",
+          "quote": "Chris Cerimele\n\nManaging Partner",
+          "verified": false,
+          "source_url": "https://balmoraladvisors.com/our-people/chris-cerimele",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Ulf Angelin\n\nManaging Director",
+          "verified": false,
+          "source_url": "https://balmoraladvisors.com/the-firm/leadership",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Arya Abedin\n\nManaging Director",
+          "verified": false,
+          "source_url": "https://balmoraladvisors.com/the-firm/leadership",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Dave Kakareka\n\nManaging Director",
+          "verified": false,
+          "source_url": "https://balmoraladvisors.com/the-firm/leadership",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Sheel Desai\n\nVice Presi",
+          "verified": false,
+          "source_url": "https://balmoraladvisors.com/the-firm/leadership",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "especially in the Building Products, Chemicals and Materials, and Industrials sectors",
+          "verified": true,
+          "source_url": "https://balmoraladvisors.com/our-people/chris-cerimele"
+        },
+        {
+          "field": "sectors",
+          "quote": "focus on expanding the firm’s technology, communications, and digital infrastructure franchise",
+          "verified": true,
+          "source_url": "https://balmoraladvisors.com/balmoral-advisors-expands-into-technology-media-telecommunications-with-appointment-of-ulf-angelin-as-managing-director"
+        }
+      ],
+      "reasoning": "The firm's own pages explicitly call it \"a boutique investment bank\" and \"an independent investment banking firm\" serving the middle market, so the type is unambiguous; however, no headquarters location is stated anywhere on the provided pages, and the leadership page (truncated) allows counting only 5 named professionals as a minimum."
+    },
+    {
+      "name": "Colonnade Advisors LLC",
+      "domain": "coladv.com",
+      "website": "https://coladv.com",
+      "pages": [
+        "https://coladv.com/team",
+        "https://coladv.com/services/mergers-acquisitions",
+        "https://coladv.com/colonnade-advises-apc-integrated-services-group-partnership-southfield-capital-partners",
+        "https://coladv.com",
+        "https://coladv.com/podcasts/016",
+        "https://coladv.com/update_category/publications"
+      ],
+      "given_domain": "colonnadeadvisors.com",
+      "domain_source": "name_lookup",
+      "status": "rejected",
+      "reason": "outside_criteria:state:CT",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Greenwich",
+      "hq_state": "CT",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "automotive dealership services",
+        "business services",
+        "financial services"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Colonnade Advisors LLC is a leading investment bank focused on the automotive dealership services, business services and financial services industries.",
+          "verified": true,
+          "source_url": "https://coladv.com"
+        },
+        {
+          "field": "hq",
+          "quote": "GREENWICH, CT; CHESTERFIELD, MO – Southfield Capital announced an investment in APC Integrated Services Group",
+          "verified": true,
+          "source_url": "https://coladv.com/colonnade-advises-apc-integrated-services-group-partnership-southfield-capital-partners"
+        },
+        {
+          "field": "sectors",
+          "quote": "We provide proven M&A expertise and extensive industry knowledge in focused sectors to optimize outcomes for our clients.",
+          "verified": true,
+          "source_url": "https://coladv.com"
+        }
+      ],
+      "reasoning": "Homepage explicitly describes the firm as an independent investment bank providing M&A and capital-raising advisory across three focused sectors, which fits boutique_investment_bank. HQ rests on the press-release dateline convention (Greenwich, CT listed first, with the other city being the client's), not an explicit statement, and the team page is truncated so headcount cannot be counted — hence medium confidence."
+    }
+  ],
+  "surplus": [
+    {
+      "name": "Third Coast Capital Advisors LLC",
+      "domain": "thirdcoastcapitaladvisors.com",
+      "website": "https://thirdcoastcapitaladvisors.com",
+      "pages": [
+        "https://thirdcoastcapitaladvisors.com",
+        "https://thirdcoastcapitaladvisors.com/industries"
+      ],
+      "given_domain": "thirdcoastcapitaladvisors.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Business Services",
+        "Distribution",
+        "Food and Consumer",
+        "Manufacturing"
+      ],
+      "services": [
+        "buy-side M&A advisory for PE firms and corporates (strategic acquisitions, buy-and-build)",
+        "M&A services"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We’ve built our business around the unique needs of private equity firms and corporations seeking strategic acquisitions and pursuing buy-and-build strategies.",
+          "verified": true,
+          "source_url": "https://thirdcoastcapitaladvisors.com/industries"
+        },
+        {
+          "field": "firm_type",
+          "quote": "HomeSenior TeamM&A ServicesIndustriesTransactionsRepresentative ClientsNews.",
+          "verified": true,
+          "source_url": "https://thirdcoastcapitaladvisors.com/industries"
+        },
+        {
+          "field": "hq",
+          "quote": "131 S. Dearborn Street, Suite 2170 | Chicago, IL 60603",
+          "verified": true,
+          "source_url": "https://thirdcoastcapitaladvisors.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our primary sectors of focus are Business Services and Distribution, serving industrial, commercial, professional and residential markets.",
+          "verified": true,
+          "source_url": "https://thirdcoastcapitaladvisors.com/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "Food and Consumer - Areas of expertise include home services, distribution, manufacturing and processing",
+          "verified": true,
+          "source_url": "https://thirdcoastcapitaladvisors.com/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "Manufacturing - Sectors of Expertise include:",
+          "verified": true,
+          "source_url": "https://thirdcoastcapitaladvisors.com/industries"
+        }
+      ],
+      "reasoning": "An independent advisory firm centered on M&A services for private equity firms and corporations pursuing acquisitions and buy-and-build strategies (operating through an outside broker-dealer), headquartered at a single Chicago address; headcount is not shown on the provided pages."
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "seconds": 208.2,
+    "model_calls": 14,
+    "tokens_input": 50448,
+    "tokens_output": 16050,
+    "tokens_total": 66498,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 15695,
+        "output": 1340,
+        "calls": 5
+      },
+      "judge": {
+        "input": 34753,
+        "output": 14710,
+        "calls": 9
+      }
+    },
+    "tool_calls": 14,
+    "searches": 2,
+    "page_reads": 2,
+    "qualify_calls": 10,
+    "tavily_credits_estimated": 16
+  }
+}

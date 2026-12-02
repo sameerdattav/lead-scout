@@ -1,0 +1,890 @@
+{
+  "run_id": "us-tiny-2",
+  "input_id": "us-tiny-2",
+  "status": "partial",
+  "stop_reason": "max_model_calls",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 10,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 0,
+  "firms": [],
+  "not_returned": [
+    {
+      "name": "Windsor Drake",
+      "domain": "windsordrake.com",
+      "website": "https://windsordrake.com",
+      "pages": [
+        "https://windsordrake.com/services",
+        "https://windsordrake.com/strategic-advisory",
+        "https://windsordrake.com",
+        "https://windsordrake.com/best-ma-advisors-new-york",
+        "https://windsordrake.com/sell-side-mergers-and-acquisitions",
+        "https://windsordrake.com/technology-m-and-a"
+      ],
+      "given_domain": "windsordrake.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_unknown_for_size_limit",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "fintech",
+        "software",
+        "cybersecurity",
+        "AI",
+        "business services",
+        "payments",
+        "medtech",
+        "consumer",
+        "specialty finance"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "recapitalizations",
+        "management buyouts / ownership transitions",
+        "exit planning / pre-market positioning",
+        "unsolicited offer response",
+        "corporate development / partnerships"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Technology M&A advisory is sell-side investment banking for software, internet, and technology-enabled companies.",
+          "verified": true,
+          "source_url": "https://windsordrake.com/technology-m-and-a"
+        },
+        {
+          "field": "hq",
+          "quote": "Windsor Drake advises founders and owners on the sale of their companies. Sell-side only, led by senior bankers on every mandate, with offices in New York and Toronto.",
+          "verified": true,
+          "source_url": "https://windsordrake.com"
+        },
+        {
+          "field": "hq",
+          "quote": "New York (375 Park Avenue) and Toronto",
+          "verified": true,
+          "source_url": "https://windsordrake.com/best-ma-advisors-new-york"
+        },
+        {
+          "field": "sectors",
+          "quote": "for founder-led software, fintech and technology companies with enterprise values between $5 million and $300 million",
+          "verified": true,
+          "source_url": "https://windsordrake.com/sell-side-mergers-and-acquisitions"
+        },
+        {
+          "field": "sectors",
+          "quote": "across B2B software, fintech, cybersecurity, AI and business services",
+          "verified": true,
+          "source_url": "https://windsordrake.com/sell-side-mergers-and-acquisitions"
+        }
+      ],
+      "reasoning": "Independent, sell-side-only M&A advisory/investment bank (self-branded \"New York Fintech Investment Bank\") serving founder-led companies at $5M–$300M EV; no headcount figure stated on the pages. New York is the first-listed office and its principal US location, with a second office in Toronto."
+    },
+    {
+      "name": "Salt Creek Advisory",
+      "domain": "saltcreekadvisory.com",
+      "website": "https://saltcreekadvisory.com",
+      "pages": [
+        "https://saltcreekadvisory.com/about",
+        "https://saltcreekadvisory.com/team",
+        "https://saltcreekadvisory.com",
+        "https://saltcreekadvisory.com/articles/ma-advisor-industrials-manufacturing-2026",
+        "https://saltcreekadvisory.com/articles/lower-middle-market-ma-process-2026",
+        "https://saltcreekadvisory.com/articles/top-lower-middle-market-investment-banks-2026"
+      ],
+      "given_domain": "saltcreekadvisory.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_unknown_for_size_limit",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": "4-?",
+      "sectors": [
+        "Early childhood education",
+        "Business services",
+        "Industrials",
+        "MSP and IT services",
+        "Dog daycare and pet care",
+        "HVAC",
+        "Accounting firms"
+      ],
+      "services": [
+        "sell-side M&A advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Salt Creek Advisory is a family-owned, Chicago-based investment bank founded in 2026 by brothers Jack and Connor Pitts.",
+          "verified": true,
+          "source_url": "https://saltcreekadvisory.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Services\n\nSell-side M&A advisory. We represent owners only and do not take buy-side mandates.",
+          "verified": true,
+          "source_url": "https://saltcreekadvisory.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "Founded\n\n2026, in Chicago, Illinois",
+          "verified": true,
+          "source_url": "https://saltcreekadvisory.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Early childhood education, business services, industrials, MSP and IT services, and dog daycare and pet care",
+          "verified": true,
+          "source_url": "https://saltcreekadvisory.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Sector depth in five practice areas, with a growing focus on HVAC and accounting firms.",
+          "verified": true,
+          "source_url": "https://saltcreekadvisory.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "The Principals: Jack and Connor Pitts",
+          "verified": false,
+          "source_url": "https://saltcreekadvisory.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Senior Advisor, Multi-Site Services & Roll-Ups",
+          "verified": false,
+          "source_url": "https://saltcreekadvisory.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Steve Malley, Senior Advisor, Salt Creek Advisory",
+          "verified": false,
+          "source_url": "https://saltcreekadvisory.com/team",
+          "guard": "gives no number"
+        }
+      ],
+      "reasoning": "Self-described independent, family-owned Chicago investment bank doing sell-side M&A only for lower middle market owners ($2M–$75M revenue), which fits boutique_investment_bank. Team page shows two principals plus at least two part-time senior advisors (4 members visible; page truncated, so the true count may be slightly higher)."
+    },
+    {
+      "name": "Peak Technology Partners",
+      "domain": "peak-tech.com",
+      "website": "https://peak-tech.com",
+      "pages": [
+        "https://www.peak-tech.com/team/dave-kirby",
+        "https://www.peak-tech.com/team/ryan-calhoun",
+        "https://www.peak-tech.com/team",
+        "https://www.peak-tech.com/investment-banking-analyst",
+        "https://www.peak-tech.com/experience/mobohubb-acquired-by-guardhouse",
+        "https://www.peak-tech.com/experience/guardhouse-backed-by-sundance-growth"
+      ],
+      "given_domain": "peaktechpartners.com",
+      "domain_source": "name_lookup",
+      "status": "review",
+      "reason": "headcount_20_over_10",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Denver",
+      "hq_state": "CO",
+      "hq_country": "US",
+      "headcount": "20-20",
+      "sectors": [
+        "technology",
+        "software",
+        "tech-enabled services",
+        "B2B SaaS"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "a leading investment bank focused on technology and software companies, is pleased to announce that it served as exclusive financial advisor to Mobohubb",
+          "verified": true,
+          "source_url": "https://www.peak-tech.com/experience/mobohubb-acquired-by-guardhouse"
+        },
+        {
+          "field": "hq",
+          "quote": "DENVER, CO – August 24, 2026",
+          "verified": true,
+          "source_url": "https://www.peak-tech.com/experience/mobohubb-acquired-by-guardhouse"
+        },
+        {
+          "field": "hq",
+          "quote": "Location: San Francisco office",
+          "verified": false,
+          "source_url": "https://www.peak-tech.com/investment-banking-analyst",
+          "guard": "does not name the claimed city, state or an address"
+        },
+        {
+          "field": "headcount",
+          "quote": "Chad Harding   David Kirby   David Stevenson   Scotty Williams   Andrew Stivers   Ryan Calhoun   Daniel Barstein   Taylor Loomis   Dominic Mansour   Matt Wanlass   Nick Bountouvas   Andrew Brown   Brandon Lee   Ethan Watterson   JJ Lindsay   Hudson Gore   Ryan Deuitch   Alex Marzano   Dylan Allman   Julia Piedimonte",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "advises software and tech-enabled services businesses on strategic capital investments and M&A",
+          "verified": true,
+          "source_url": "https://www.peak-tech.com/team/ryan-calhoun"
+        }
+      ],
+      "reasoning": "Independent, technology/software-focused investment bank doing exclusive financial advisor M&A and capital raise work (registered reps of Finalis Securities LLC, i.e., not a bank's own broker-dealer); 20 members counted from the team page. Location is the weaker signal: recent press release is datelined Denver, CO while an analyst posting references a \"San Francisco office,\" so Denver is taken as principal office."
+    },
+    {
+      "name": "AAE",
+      "domain": null,
+      "status": "unresolved",
+      "reason": "could not find the firm's own website"
+    },
+    {
+      "name": "Bravaldo Capital Advisors",
+      "domain": "bravaldocapitaladvisors.com",
+      "website": "https://bravaldocapitaladvisors.com",
+      "pages": [
+        "https://bravaldocapitaladvisors.com/contact-us",
+        "https://bravaldocapitaladvisors.com/team_member/don-bravaldo",
+        "https://bravaldocapitaladvisors.com",
+        "https://bravaldocapitaladvisors.com/press-release/bitzer-us-inc",
+        "https://bravaldocapitaladvisors.com/press-release/redclay",
+        "https://bravaldocapitaladvisors.com/who-we-are"
+      ],
+      "given_domain": "bravaldocapitaladvisors.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_unknown_for_size_limit",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Atlanta",
+      "hq_state": "GA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Industrials",
+        "Business Services",
+        "Technology",
+        "Healthcare"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising",
+        "debt restructuring",
+        "corporate recapitalization",
+        "exit-strategy planning"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Bravaldo Capital Advisors is a boutique Atlanta-based Mergers & Acquisitions and Corporate Finance Advisory Firm, providing independent economic and financial advice and execution services for lower middle market-sized companies",
+          "verified": true,
+          "source_url": "https://bravaldocapitaladvisors.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Overlook II2839 Paces Ferry Road SESuite 450Atlanta, GA 30339",
+          "verified": true,
+          "source_url": "https://bravaldocapitaladvisors.com/contact-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "deep vertical expertise in Industrials, Business Services, Technology and Healthcare related industries",
+          "verified": true,
+          "source_url": "https://bravaldocapitaladvisors.com"
+        }
+      ],
+      "reasoning": "The firm self-describes as a boutique M&A and Corporate Finance advisory firm serving lower middle market companies, doing both sell-side/buy-side M&A and debt/capital transactions, which fits boutique_investment_bank. Its only listed office is in Atlanta, GA; no headcount figures are stated on the pages."
+    },
+    {
+      "name": "Auxo Capital Advisors",
+      "domain": "auxocapitaladvisors.com",
+      "website": "https://auxocapitaladvisors.com",
+      "pages": [
+        "https://auxocapitaladvisors.com/about",
+        "https://auxocapitaladvisors.com/team",
+        "https://auxocapitaladvisors.com/directory/corporate-finance-associates",
+        "https://auxocapitaladvisors.com/directory/founder-m-and-a",
+        "https://auxocapitaladvisors.com/directory",
+        "https://auxocapitaladvisors.com/buy-side-m-a-advisory"
+      ],
+      "given_domain": "auxocapitaladvisors.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "3-?",
+      "sectors": [],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "valuation services (DCF, LBO, comps)",
+        "capital raising (debt and equity)",
+        "recapitalizations",
+        "sell-side readiness / Market Value Study"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Auxo Capital Advisors is a boutique M&A advisory firm built by founders for founders.",
+          "verified": true,
+          "source_url": "https://auxocapitaladvisors.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Auxo Capital Advisors is a middle-market investment banking firm serving business owners, strategic acquirers, and financial sponsors. We advise clients on company sales, acquisitions, and recapitalizations, and help them raise debt and equity capital.",
+          "verified": true,
+          "source_url": "https://auxocapitaladvisors.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "George Barsom — Founder and Managing Director",
+          "verified": false,
+          "source_url": "https://auxocapitaladvisors.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Phil Smith — Managing Director",
+          "verified": false,
+          "source_url": "https://auxocapitaladvisors.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Dr. Philip T. Lavin — Senior Advisor",
+          "verified": false,
+          "source_url": "https://auxocapitaladvisors.com/team",
+          "guard": "gives no number"
+        }
+      ],
+      "reasoning": "The pages self-describe Auxo as a \"boutique M&A advisory firm\" and a \"middle-market investment banking firm\" doing sell-side/buy-side M&A, recapitalizations, and debt/equity raising — squarely a boutique investment bank / M&A advisory. However, no headquarters location is shown anywhere on the provided pages, and the team page lists only three named people (with the page truncated), so location is unverified and headcount is a floor of 3."
+    },
+    {
+      "name": "L40°",
+      "domain": "l40.com",
+      "website": "https://l40.com",
+      "pages": [
+        "https://www.l40.com/about-l40",
+        "https://www.l40.com/team",
+        "https://www.l40.com/insights-category/l40",
+        "https://www.l40.com/sell-side-advisory",
+        "https://www.l40.com/transactions",
+        "https://www.l40.com"
+      ],
+      "given_domain": "l40.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_unknown_for_size_limit",
+      "firm_type": "ma_advisory",
+      "hq_city": "Miami",
+      "hq_state": "FL",
+      "hq_country": "US",
+      "headcount": "4-4",
+      "sectors": [
+        "SaaS",
+        "technology",
+        "AI",
+        "software"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "debt advisory / capital raising"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "L40° is a boutique M&A advisory firm specializing in sell-side M&A for SaaS, tech, and AI companies in the mid-market.",
+          "verified": true,
+          "source_url": "https://www.l40.com/sell-side-advisory"
+        },
+        {
+          "field": "hq",
+          "quote": "With offices in Miami, Lisbon and Madrid, L40° bridges global markets to deliver impactful results.",
+          "verified": true,
+          "source_url": "https://www.l40.com/about-l40"
+        },
+        {
+          "field": "headcount",
+          "quote": "Juan Ignacio García",
+          "verified": false,
+          "source_url": "https://www.l40.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Manuel Amor",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "headcount",
+          "quote": "Ignacio Villanueva",
+          "verified": false,
+          "source_url": "https://www.l40.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Andrea Balletbó",
+          "verified": false,
+          "source_url": "https://www.l40.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "specializing in sell-side M&A for SaaS, tech, and AI companies in the mid-market",
+          "verified": true,
+          "source_url": "https://www.l40.com/sell-side-advisory"
+        }
+      ],
+      "reasoning": "The site explicitly self-describes the firm as \"a boutique M&A advisory firm specializing in sell-side M&A for SaaS, tech, and AI companies,\" so ma_advisory fits best. Three offices are listed with none marked as headquarters, so Miami is used as the first-listed office; the team page lists exactly 4 members."
+    },
+    {
+      "name": "Marlin &amp; Associates",
+      "domain": null,
+      "status": "unresolved",
+      "reason": "could not find the firm's own website"
+    },
+    {
+      "name": "Soreno (soreno.ai)",
+      "domain": "soreno.ai",
+      "website": "https://soreno.ai",
+      "pages": [
+        "https://soreno.ai/articles/hierarchy-of-investment-banking",
+        "https://soreno.ai/articles/change-management-consulting",
+        "https://soreno.ai/articles/best-product-management-companies",
+        "https://soreno.ai/articles/private-equity-strategy-consulting",
+        "https://soreno.ai/articles/capital-one-case-study",
+        "https://soreno.ai/articles/management-consulting-firms-portland-oregon"
+      ],
+      "given_domain": "soreno.ai",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "type:software_or_data_vendor",
+      "firm_type": "software_or_data_vendor",
+      "hq_city": null,
+      "hq_state": null,
+      "hq_country": null,
+      "headcount": null,
+      "sectors": [],
+      "services": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Practice a case interview ... Practice a case free, no sign-up",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "firm_type",
+          "quote": "[Log in](https://app.soreno.ai/sign-in)[Free weekStart your free week](https://app.soreno.ai/sign-up)",
+          "verified": false,
+          "source_url": "https://soreno.ai/articles/capital-one-case-study",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "firm_type",
+          "quote": "[How it works](/#how-it-works)[Features](/#features)[Pricing](/#pricing)[FAQ](/#faq)[Articles](/articles)",
+          "verified": false,
+          "source_url": "https://soreno.ai/articles/capital-one-case-study",
+          "guard": "has no banking or advisory term"
+        }
+      ],
+      "reasoning": "The site sells a case-interview practice tool (log-in, free week, pricing, practice drills); the articles are SEO career/consulting content, not descriptions of an investment banking or M&A advisory practice, so it does not qualify for the target list."
+    },
+    {
+      "name": "Palmstone Capital",
+      "domain": "palmstone-capital.com",
+      "website": "https://palmstone-capital.com",
+      "pages": [
+        "https://www.palmstone-capital.com/contact",
+        "https://www.palmstone-capital.com/about",
+        "https://www.palmstone-capital.com",
+        "https://www.palmstone-capital.com/engagements",
+        "https://www.palmstone-capital.com/mergers-acquisitions/advisory-services",
+        "https://www.palmstone-capital.com/insights/selling-business-to-private-equity-2026"
+      ],
+      "given_domain": "palmstone-capital.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_unknown_for_size_limit",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Technology",
+        "Business & Professional Services",
+        "Financial Services",
+        "Industrials & Manufacturing",
+        "Distribution & Logistics",
+        "Energy & Infrastructure Services",
+        "Healthcare Services",
+        "Consumer & E-Commerce",
+        "Education"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "secondary share sales",
+        "debt advisory",
+        "recapitalizations",
+        "management buyouts"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Boutique Investment Bank With Institutional Capabilities",
+          "verified": true,
+          "source_url": "https://www.palmstone-capital.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Palmstone Capital is an independent advisory firm serving middle-market companies, founders, family shareholders, boards, private equity sponsors, family offices, and strategic investors.",
+          "verified": true,
+          "source_url": "https://www.palmstone-capital.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Lower Manhattan skyline and One World Trade Center near Palmstone Capital's New York office",
+          "verified": true,
+          "source_url": "https://www.palmstone-capital.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Dedicated sector coverage across the industries where mid-market ownership is changing hands.",
+          "verified": true,
+          "source_url": "https://www.palmstone-capital.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Technology [Business & Professional Services] [Financial Services]",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Industrials & Manufacturing [Distribution & Logistics] [Energy & Infrastructure Services]",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Healthcare Services [Consumer & E-Commerce] [Education]",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "Self-described independent boutique investment bank covering sell-side M&A, buy-side, secondaries and debt advisory for the mid market; a New York office is indicated (image caption, US-focused advisory copy), but no page explicitly labels it the headquarters, and a UK debt-advisory page and predominantly European transaction list add some ambiguity."
+    },
+    {
+      "name": "1858 Capital Partners",
+      "domain": "1858partners.com",
+      "website": "https://1858partners.com",
+      "pages": [
+        "https://1858partners.com/our-team/david-simon",
+        "https://1858partners.com/our-team/michael-skat",
+        "https://1858partners.com/our-team",
+        "https://1858partners.com/mergers-acquisitions",
+        "https://1858partners.com/1858-capital-partners-advises-biodesign-on-acquisition-by-agentis",
+        "https://1858partners.com"
+      ],
+      "given_domain": "1858partners.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_20_over_10",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Winter Park",
+      "hq_state": "FL",
+      "hq_country": "US",
+      "headcount": "14-20",
+      "sectors": [],
+      "services": [
+        "sell-side M&A advisory",
+        "debt financing / capital raising",
+        "principal investing"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "we have solidified our position as a premier boutique investment banking firm dedicated to M&A transactions",
+          "verified": true,
+          "source_url": "https://1858partners.com/mergers-acquisitions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "1858 Capital Partners, a boutique investment bank specializing in middle-market M&A advisory, is pleased to announce the successful acquisition of BioDesign Men’s Clinic",
+          "verified": true,
+          "source_url": "https://1858partners.com/1858-capital-partners-advises-biodesign-on-acquisition-by-agentis"
+        },
+        {
+          "field": "hq",
+          "quote": "Located in Winter Park, Florida, 1858 Capital Partners, LLC (“1858”) specializes in middle-market mergers and acquisitions and debt financing",
+          "verified": true,
+          "source_url": "https://1858partners.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "## the 1858 Team ... Michael Ward CFA Managing Director ... Michael Skat Managing Director ... Jay Chaudhari Executive Director ... David Simon Managing Director ... Adam McKinnon Vice President ... Jim Graf, Director at 1858 Capital Partners in Winter Park, FL ... Max Maniello Investment Banking Analyst in Orlando ... Alexander West Banking Associate",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "Self-described boutique investment bank / M&A advisory firm headquartered in Winter Park, FL, with sell-side M&A, debt financing, and a smaller principal-investing arm (advisory is clearly the main line). Team page shows 14+ members (page appears truncated, so an upper bound of ~20 is estimated); a Tampa, FL office is also listed in the footer."
+    },
+    {
+      "name": "IGC Partners",
+      "domain": "igcp.com",
+      "website": "https://igcp.com",
+      "pages": [
+        "https://www.igcp.com/about-us",
+        "https://www.igcp.com/sectors/consumer-retail",
+        "https://www.igcp.com",
+        "https://www.igcp.com/sectors/it-services",
+        "https://www.igcp.com/sectors/financial-services",
+        "https://www.igcp.com/sectors/industrials"
+      ],
+      "given_domain": "igcp.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_200_over_10",
+      "firm_type": "ma_advisory",
+      "hq_city": "Miami",
+      "hq_state": "FL",
+      "hq_country": "US",
+      "headcount": "200-?",
+      "sectors": [
+        "IT & Professional Services",
+        "Financial Services",
+        "Industrials",
+        "Consumer & Retail"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "transaction structuring and valuation",
+        "buyer targeting and process management"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "we act only on the sell-side, avoiding any conflict of interest",
+          "verified": true,
+          "source_url": "https://www.igcp.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "500+ Transactions concluded. Always on the sell-side.",
+          "verified": true,
+          "source_url": "https://www.igcp.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "1111 Brickell Avenue, 10th floor\nMiami, Fl 33131",
+          "verified": true,
+          "source_url": "https://www.igcp.com/about-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "200+ People, we are one of the largest teams in the market.",
+          "verified": true,
+          "source_url": "https://www.igcp.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "We are leaders in the IT & Professional Services sector",
+          "verified": true,
+          "source_url": "https://www.igcp.com/sectors/it-services"
+        },
+        {
+          "field": "sectors",
+          "quote": "For 29 years we have advised companies in the Cosmetics, Food & Beverages, and Education sectors",
+          "verified": true,
+          "source_url": "https://www.igcp.com/sectors/consumer-retail"
+        },
+        {
+          "field": "sectors",
+          "quote": "As M&A experts in the industrial sector",
+          "verified": true,
+          "source_url": "https://www.igcp.com/sectors/industrials"
+        }
+      ],
+      "reasoning": "Independent sell-side M&A advisory: the site bills it as \"The global trusted M&A advisor\" with 500+ sell-side transactions, so ma_advisory is unambiguous (high on type). No office is explicitly marked headquarters; the first listed office is Miami, USA, though a São Paulo office and Brazil-focused deal content suggest the principal base may be São Paulo — hence medium confidence overall. Stated headcount (200+) exceeds the 2-200 target range."
+    },
+    {
+      "name": "Arbor Ridge Partners",
+      "domain": "arborridgepartners.com",
+      "website": "https://arborridgepartners.com",
+      "pages": [
+        "https://arborridgepartners.com/leadership",
+        "https://arborridgepartners.com/newsletter/arbor-ridge-partners-advises-celerity-discovery-on-its-sale-to-array",
+        "https://arborridgepartners.com",
+        "https://arborridgepartners.com/blog/arbor-ridge-partners-vs-houlihan-lokey",
+        "https://arborridgepartners.com/blog/arbor-ridge-partners-vs-kenyon-group",
+        "https://arborridgepartners.com/blog/arbor-ridge-partners-vs-vra-partners"
+      ],
+      "given_domain": "arborridgepartners.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "ma_advisory",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "2-2",
+      "sectors": [
+        "Legal Technology",
+        "Legal Services"
+      ],
+      "services": [
+        "sell-side M&A"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Arbor Ridge Partners is the M&A advisory firm built exclusively for legal technology and legal services companies.",
+          "verified": true,
+          "source_url": "https://arborridgepartners.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Arbor Ridge Partners, the M&A advisory firm for the Legal Technology and Legal Services industry",
+          "verified": true,
+          "source_url": "https://arborridgepartners.com/newsletter/arbor-ridge-partners-advises-celerity-discovery-on-its-sale-to-array"
+        },
+        {
+          "field": "sectors",
+          "quote": "We work only with legal technology and legal services companies.",
+          "verified": true,
+          "source_url": "https://arborridgepartners.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "Rick Weber is the Managing Partner of Arbor Ridge Partners.",
+          "verified": false,
+          "source_url": "https://arborridgepartners.com/leadership",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Gulam Zade",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "The firm repeatedly self-describes as an M&A advisory firm handling sell-side deals (CIM, buyer outreach, LOI negotiation, exclusive advisor on announced transactions) exclusively for legal technology and legal services companies; the \"business broker\" label in one About blurb is a minor self-description but the business is clearly M&A advisory, not Main Street brokering. No office address or HQ location appears on the provided pages, so all HQ fields are null, which lowers confidence; the leadership page lists exactly two members."
+    },
+    {
+      "name": "Harbor View Advisors",
+      "domain": "harborviewadvisors.com",
+      "website": "https://harborviewadvisors.com",
+      "pages": [
+        "https://www.harborviewadvisors.com/team/michelle-mccullough",
+        "https://www.harborviewadvisors.com/about-hva",
+        "https://www.harborviewadvisors.com/industry/financial-services-technology",
+        "https://www.harborviewadvisors.com/careers/interning-with-us",
+        "https://www.harborviewadvisors.com",
+        "https://harborviewadvisors.com/articles/north-avenue-capital-acquired-by-veritex"
+      ],
+      "given_domain": "harborviewadvisors.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "B2B Technology & Services",
+        "Financial Services & Technology",
+        "Industrials"
+      ],
+      "services": [
+        "Sell-side M&A advisory",
+        "Buy-side M&A advisory",
+        "Corporate development",
+        "Strategic consulting",
+        "CFO services"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Harbor View Advisors is a boutique investment bank providing mergers and acquisitions advisory services",
+          "verified": true,
+          "source_url": "https://www.harborviewadvisors.com/careers/interning-with-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "across the B2B technology and services, financial services, and industrials sectors",
+          "verified": true,
+          "source_url": "https://www.harborviewadvisors.com/careers/interning-with-us"
+        }
+      ],
+      "reasoning": "The firm's own careers page explicitly calls it \"a boutique investment bank providing mergers and acquisitions advisory services,\" with dedicated sell-side and buy-side pages, matching the target profile. However, the provided pages never state the firm's headquarters location or a headcount, so those fields remain null."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 582.1,
+    "model_calls": 30,
+    "tokens_input": 269585,
+    "tokens_output": 30332,
+    "tokens_total": 299917,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 205021,
+        "output": 3635,
+        "calls": 16
+      },
+      "judge": {
+        "input": 64564,
+        "output": 26697,
+        "calls": 14
+      }
+    },
+    "tool_calls": 31,
+    "searches": 9,
+    "page_reads": 7,
+    "qualify_calls": 15,
+    "tavily_credits_estimated": 33
+  },
+  "shortfall": "0 of 2 firms verified; stopped because max_model_calls; 14 checked firms did not pass, 0 checks failed with errors"
+}

@@ -1,0 +1,282 @@
+{
+  "run_id": "20261202-112207-il",
+  "input_id": null,
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "IL"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 2,
+  "firms": [
+    {
+      "name": "Auctus Capital Partners",
+      "domain": "auctuscapitalinc.com",
+      "website": "https://auctuscapitalinc.com",
+      "pages": [
+        "https://auctuscapitalinc.com/professionals",
+        "https://auctuscapitalinc.com/facility-services",
+        "https://auctuscapitalinc.com/professionals/dustin-muscato",
+        "https://auctuscapitalinc.com/transactions/engage-cx",
+        "https://auctuscapitalinc.com/professionals/muhammad-azfar",
+        "https://auctuscapitalinc.com/news"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": "13-13",
+      "sectors": [
+        "lower middle market",
+        "facility services",
+        "healthcare",
+        "life sciences",
+        "technology",
+        "industrials",
+        "business services",
+        "food & beverage",
+        "insurance"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "private placements of debt and equity",
+        "growth capital raises",
+        "financial restructuring",
+        "valuation",
+        "strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Auctus Capital Partners is a leading investment banking and financial advisory firm focused exclusively on serving lower middle-market companies. The firm specializes in mergers and acquisitions, private placements of debt and equity, growth capital raises, financial restructuring, valuation, and strategic advisory services.",
+          "verified": true,
+          "source_url": "https://auctuscapitalinc.com/transactions/engage-cx"
+        },
+        {
+          "field": "firm_type",
+          "quote": "a boutique investment bank serving the lower middle market from offices in Chicago, Pittsburgh, Palm Beach, Boston, and LA/New York.",
+          "verified": true,
+          "source_url": "https://auctuscapitalinc.com/professionals/muhammad-azfar"
+        },
+        {
+          "field": "hq",
+          "quote": "a boutique investment bank serving the lower middle market from offices in Chicago, Pittsburgh, Palm Beach, Boston, and LA/New York.",
+          "verified": true,
+          "source_url": "https://auctuscapitalinc.com/professionals/muhammad-azfar"
+        },
+        {
+          "field": "headcount",
+          "quote": "13 team members shown",
+          "verified": true,
+          "source_url": "https://auctuscapitalinc.com/professionals"
+        },
+        {
+          "field": "sectors",
+          "quote": "We advise founder-owners of lower middle market companies on sell-side M&A, private placements, financial restructuring, and valuation.",
+          "verified": true,
+          "source_url": "https://auctuscapitalinc.com/professionals"
+        },
+        {
+          "field": "sectors",
+          "quote": "technology, healthcare, industrials, business services, and food & beverage",
+          "verified": true,
+          "source_url": "https://auctuscapitalinc.com/professionals/muhammad-azfar"
+        }
+      ],
+      "reasoning": "The firm explicitly describes itself as a boutique investment bank serving the lower middle market and lists M&A, private placements/capital raising, restructuring, and valuation as core services, which matches boutique_investment_bank. It lists multiple US offices with Chicago first and none marked headquarters, so Chicago (IL) is used as HQ. The professionals page states 13 team members shown."
+    },
+    {
+      "name": "Livingstone Partners",
+      "domain": "livingstonepartners.com",
+      "website": "https://livingstonepartners.com",
+      "pages": [
+        "https://livingstonepartners.com/en/team-member/umberto-rossi",
+        "https://livingstonepartners.com/en/team-member/brennan-libbey",
+        "https://livingstonepartners.com/en/team",
+        "https://livingstonepartners.com/en/insights/livingstone-elevates-senior-talent-across-u-s-offices",
+        "https://livingstonepartners.com/en",
+        "https://livingstonepartners.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": "37-37",
+      "sectors": [
+        "Business & Technology Services",
+        "Industrial",
+        "Consumer",
+        "BPO",
+        "Cyber & IT Security",
+        "Digital Commerce",
+        "IT Services"
+      ],
+      "services": [
+        "M&A sell-side",
+        "M&A buy-side",
+        "debt advisory",
+        "special situations"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Livingstone is an independent, global M&A and debt advisory firm with a proven track record of delivering exceptional outcomes for private and public businesses and private equity firms.",
+          "verified": true,
+          "source_url": "https://livingstonepartners.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Partner Chicago",
+          "verified": true,
+          "source_url": "https://livingstonepartners.com/en/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Meet the Livingstone team.",
+          "verified": true,
+          "source_url": "https://livingstonepartners.com/en/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our Business & Technology Services bankers understand the intricacies of advising both service and technology-enabled companies on successful transaction processes.",
+          "verified": true,
+          "source_url": "https://livingstonepartners.com/en"
+        },
+        {
+          "field": "sectors",
+          "quote": "David leads client engagements within Livingstone's Industrial practice.",
+          "verified": true,
+          "source_url": "https://livingstonepartners.com/en/insights/livingstone-elevates-senior-talent-across-u-s-offices"
+        },
+        {
+          "field": "sectors",
+          "quote": "executing M&A transactions across the firm's Consumer and Business & Technology Services practices.",
+          "verified": true,
+          "source_url": "https://livingstonepartners.com/en/insights/livingstone-elevates-senior-talent-across-u-s-offices"
+        }
+      ],
+      "reasoning": "Livingstone describes itself as an independent, global M&A and debt advisory firm offering sell-side/buy-side M&A, debt advisory, and special situations, which fits boutique_investment_bank. No page explicitly marks a headquarters; Chicago is the first-listed and most heavily staffed office on the team page, so it is treated as the principal US office. Headcount is derived by counting the named team members on the team page (37 active, excluding two retired co-founders)."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Colonnade Advisors LLC",
+      "domain": "colonnadeadvisors.com",
+      "website": "https://colonnadeadvisors.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Fort Dearborn Advisors",
+      "domain": "fortdearbornadvisors.com",
+      "website": "https://fortdearbornadvisors.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    }
+  ],
+  "surplus": [],
+  "errors": [
+    {
+      "name": "Harrington Park Advisors",
+      "domain": "harringtonparkadvisors.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    },
+    {
+      "name": "The Peakstone Group",
+      "domain": "peakstone.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    },
+    {
+      "name": "Dresner Partners",
+      "domain": "dresnerpartners.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    },
+    {
+      "name": "Madison Street Capital",
+      "domain": "madisonstreetcapital.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    },
+    {
+      "name": "Harrington Park Advisors",
+      "domain": "harringtonparkadvisors.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    },
+    {
+      "name": "DSI Global M&A",
+      "domain": "dsiglobal.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    },
+    {
+      "name": "Legacy Capital Advisors",
+      "domain": "legacycapitaladvisors.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    },
+    {
+      "name": "Harney Capital",
+      "domain": "harneycapital.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    },
+    {
+      "name": "Balmoral Advisors",
+      "domain": "balmoraladvisors.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    }
+  ],
+  "stats": {
+    "seconds": 128.7,
+    "model_calls": 17,
+    "tokens_input": 71940,
+    "tokens_output": 22810,
+    "tokens_total": 94750,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 20419,
+        "output": 1619,
+        "calls": 6
+      },
+      "judge": {
+        "input": 51521,
+        "output": 21191,
+        "calls": 11
+      }
+    },
+    "tool_calls": 16,
+    "searches": 2,
+    "page_reads": 1,
+    "qualify_calls": 13,
+    "tavily_credits_estimated": 19
+  }
+}

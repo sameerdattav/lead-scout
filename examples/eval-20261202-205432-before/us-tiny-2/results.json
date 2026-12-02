@@ -1,0 +1,175 @@
+{
+  "run_id": "us-tiny-2",
+  "input_id": "us-tiny-2",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 10,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 2,
+  "firms": [
+    {
+      "name": "The Hatteras Group",
+      "domain": "hatterasgroup.com",
+      "website": "https://hatterasgroup.com",
+      "pages": [
+        "https://hatterasgroup.com/contact-us",
+        "https://hatterasgroup.com/our-team",
+        "https://hatterasgroup.com",
+        "https://hatterasgroup.com/nuts-bolts-and-fastener-company-for-sale",
+        "https://hatterasgroup.com/industrial-crane-services-business-for-sale",
+        "https://hatterasgroup.com/whats-the-difference-between-a-merger-and-acquisition"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Morganton",
+      "hq_state": "NC",
+      "hq_country": "US",
+      "headcount": "4-?",
+      "sectors": [],
+      "services": [
+        "sell-side M&A",
+        "buy-side / acquisition search",
+        "capital raising (equity & debt sourcing)",
+        "business valuation"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The Hatteras Group is a collaborative team of professional intermediaries and advisors, leading business owners and entrepreneurs as they navigate the complex and often emotional process of selling or buying a business. We represent owners to sell their businesses, lead proprietary acquisition searches, source equity and debt and provide business valuation services, generally working with companies whose annual revenues are $5MM to $100MM.",
+          "verified": true,
+          "source_url": "https://hatterasgroup.com/nuts-bolts-and-fastener-company-for-sale"
+        },
+        {
+          "field": "hq",
+          "quote": "Drop us a line / Come see us:\n\n300 Burke Drive Morganton NC 28655",
+          "verified": true,
+          "source_url": "https://hatterasgroup.com/contact-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "Alan Clark\n\nFounder / Managing Partner",
+          "verified": true,
+          "source_url": "https://hatterasgroup.com/our-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Jason Pope\n\nManaging Partner",
+          "verified": true,
+          "source_url": "https://hatterasgroup.com/our-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Jeff Pack\n\nManaging Director",
+          "verified": true,
+          "source_url": "https://hatterasgroup.com/our-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Melinda Hubbard",
+          "verified": true,
+          "source_url": "https://hatterasgroup.com/our-team"
+        }
+      ],
+      "reasoning": "The firm's About text states its core business is advising owners on selling/buying businesses, running acquisition searches, and sourcing equity and debt for companies with $5MM–$100MM revenues — a sell-side M&A advisory, not a broker or bank. HQ is clearly Morganton, NC; the team page shows 4 members before truncating, so the full headcount may be slightly higher."
+    },
+    {
+      "name": "Raincatcher",
+      "domain": "raincatcher.com",
+      "website": "https://raincatcher.com",
+      "pages": [
+        "https://raincatcher.com/teammate/jonathan-scott",
+        "https://raincatcher.com/teammate/aaron-linnebach-2",
+        "https://raincatcher.com/contact",
+        "https://raincatcher.com/teammate/marvin-karlow",
+        "https://raincatcher.com/teammate/cam-bishop",
+        "https://raincatcher.com/about-us"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Denver",
+      "hq_state": "CO",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "sell-side M&A / business sale advisory",
+        "exit planning",
+        "valuation",
+        "buyer/investor network"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "At Raincatcher, we are dedicated to connecting small and mid-market businesses with the right buyers.",
+          "verified": true,
+          "source_url": "https://raincatcher.com/contact"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our team includes experienced former business owners, investment bankers, and accountants, with M&A advisors located across the U.S. We provide investment banking-level services tailored for companies typically generating $3M to $50M in revenue.",
+          "verified": true,
+          "source_url": "https://raincatcher.com/contact"
+        },
+        {
+          "field": "firm_type",
+          "quote": "The mission of Raincatcher is to help founder-led and family-owned businesses maximize the value of their life's work through a competitive, transparent, and strategic sale process.",
+          "verified": true,
+          "source_url": "https://raincatcher.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "7900 E. Union Ave.#1100, Denver, CO 80237",
+          "verified": true,
+          "source_url": "https://raincatcher.com/contact"
+        }
+      ],
+      "reasoning": "Raincatcher's main business is advising owners of small and mid-market ($3M-$50M revenue) companies on selling/recapitalizing via an investment-banking-style sale process, which fits M&A advisory rather than Main Street brokering or a full investment bank; its primary address is Denver, CO (Lehi, UT appears as a secondary \"Visit us\" location). Confidence is medium because the firm straddles broker and boutique investment bank positioning and no headcount is stated."
+    }
+  ],
+  "not_returned": [],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 70.4,
+    "model_calls": 6,
+    "tokens_input": 17363,
+    "tokens_output": 5126,
+    "tokens_total": 22489,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 10102,
+        "output": 885,
+        "calls": 4
+      },
+      "judge": {
+        "input": 7261,
+        "output": 4241,
+        "calls": 2
+      }
+    },
+    "tool_calls": 6,
+    "searches": 2,
+    "page_reads": 2,
+    "qualify_calls": 2,
+    "tavily_credits_estimated": 6
+  }
+}

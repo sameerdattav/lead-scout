@@ -1,0 +1,420 @@
+{
+  "run_id": "il-any-3",
+  "input_id": "il-any-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "IL"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "Jordan Knauff & Company",
+      "domain": "jordanknauff.com",
+      "website": "https://jordanknauff.com",
+      "pages": [
+        "https://www.jordanknauff.com/about-us/g-cook-jordan-jr",
+        "https://www.jordanknauff.com/about-us",
+        "https://www.jordanknauff.com",
+        "https://www.jordanknauff.com/videos",
+        "https://www.jordanknauff.com/news/367",
+        "https://www.jordanknauff.com/news/jordan-knauff-company-celebrates-25th-anniversary"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "plastic injection molding",
+        "education/career colleges",
+        "energy logistics & distribution",
+        "building products & services",
+        "warehousing & logistics",
+        "specialty chemicals",
+        "food processing",
+        "telecommunications",
+        "financial services",
+        "software",
+        "manufacturing process control technology"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A / acquisition advisory",
+        "capital raising (debt and equity)",
+        "valuation",
+        "strategic business services"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "middle-market investment bank Jordan Knauff & Company (JKC) announces its 25th anniversary",
+          "verified": true,
+          "source_url": "https://www.jordanknauff.com/news/jordan-knauff-company-celebrates-25th-anniversary"
+        },
+        {
+          "field": "firm_type",
+          "quote": "JKC personnel have delivered successful outcomes to over 100 clients across the full spectrum of our services: sell companies, raise capital, acquisition advisory, and strategic business services.",
+          "verified": true,
+          "source_url": "https://www.jordanknauff.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "Jordan Knauff & Company, an investment bank with offices in Chicago, Illinois, and Kansas City, Missouri",
+          "verified": true,
+          "source_url": "https://www.jordanknauff.com/news/367"
+        },
+        {
+          "field": "sectors",
+          "quote": "plastic injection molding, education/career colleges, energy logistics & distribution, building products & services, warehousing & logistics, specialty chemicals, food processing, telecommunications, financial services, software, and manufacturing process control technology",
+          "verified": true,
+          "source_url": "https://www.jordanknauff.com/about-us/g-cook-jordan-jr"
+        }
+      ],
+      "reasoning": "Independent investment bank founded in 2001, focused exclusively on middle-market M&A and capital raising; Chicago office listed first among its offices. Team page shows only individual members with no stated headcount, so headcount is null."
+    },
+    {
+      "name": "Dresner Partners",
+      "domain": "dresnerpartners.com",
+      "website": "https://dresnerpartners.com",
+      "pages": [
+        "https://www.dresnerpartners.com/contact-dresner-partners",
+        "https://www.dresnerpartners.com/leadership",
+        "https://www.dresnerpartners.com/international",
+        "https://www.dresnerpartners.com/leadership/article.asp?id=3",
+        "https://www.dresnerpartners.com/leadership/steven-dresner",
+        "https://www.dresnerpartners.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Aerospace and Defense",
+        "Agriculture and Construction Equipment",
+        "Automotive",
+        "Energy",
+        "Healthcare",
+        "Industrial Services",
+        "Printing and Packaging",
+        "Technology",
+        "IT Services",
+        "Manufacturing and Metals",
+        "Specialty Chemicals",
+        "Transportation Equipment",
+        "Business Services",
+        "Consumer"
+      ],
+      "services": [
+        "sell-side M&A",
+        "acquisition advisory (buy-side)",
+        "private debt placements",
+        "private equity placements",
+        "financial restructuring and corporate turnaround",
+        "valuation and strategic consulting"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Founded in 1991, Dresner Partners is an award winning investment bank primarily focused on providing sell side mergers and acquisitions (M&A) advisory services to middle market and lower middle market businesses.",
+          "verified": true,
+          "source_url": "https://www.dresnerpartners.com"
+        },
+        {
+          "field": "hq",
+          "quote": "10 S. LaSalle Street\nSuite 2170\nChicago, IL 60603",
+          "verified": true,
+          "source_url": "https://www.dresnerpartners.com/contact-dresner-partners"
+        },
+        {
+          "field": "sectors",
+          "quote": "Dresner maintains global skill sets in several industries, including Aerospace and Defense, Agriculture and Construction Equipment, Automotive, Energy, Healthcare, Industrial Services, Printing and Packaging, Technology, Manufacturing and Metals, Specialty Chemicals, and Transportation Equipment.",
+          "verified": true,
+          "source_url": "https://www.dresnerpartners.com/international"
+        }
+      ],
+      "reasoning": "Independently-owned middle-market investment bank (explicitly states it is an \"independent private advisory firm\" without underwriting or equity positions) whose primary business is sell-side M&A plus debt/equity placements and restructuring; Chicago is the first-listed and principal office. Headcount is not stated anywhere on the pages."
+    },
+    {
+      "name": "Caber Hill Advisors",
+      "domain": "caberhill.com",
+      "website": "https://caberhill.com",
+      "pages": [
+        "https://caberhill.com/team/brian-steffens",
+        "https://caberhill.com/team/craig-castelli",
+        "https://caberhill.com/leadership",
+        "https://caberhill.com/industries/business-services",
+        "https://caberhill.com",
+        "https://caberhill.com/podcast/amir-hadar-a-lifelong-entrepreneur-on-creating-value"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Chicago",
+      "hq_state": "IL",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Healthcare",
+        "Facility Services",
+        "Business Services",
+        "Industrial",
+        "Manufacturing & Distribution",
+        "Transportation & Logistics",
+        "Digital Marketing",
+        "Telecom",
+        "Live Entertainment & Events",
+        "Animal Healthcare",
+        "Fuel Distribution",
+        "Insurance Brokerages"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "business valuation"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "M&A Experts Serving the Middle Market",
+          "verified": true,
+          "source_url": "https://caberhill.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Sell a Business",
+          "verified": true,
+          "source_url": "https://caberhill.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "he launched Caber Hill in 2014 to solve a problem plaguing millions of business owners: a lack of qualified, experienced advisory firms willing to serve small- and middle-market companies",
+          "verified": true,
+          "source_url": "https://caberhill.com/team/craig-castelli"
+        },
+        {
+          "field": "hq",
+          "quote": "He is a licensed Illinois Business Broker and a Certified Transaction Advisor.",
+          "verified": true,
+          "source_url": "https://caberhill.com/team/craig-castelli"
+        },
+        {
+          "field": "hq",
+          "quote": "He resides in Chicago",
+          "verified": true,
+          "source_url": "https://caberhill.com/team/brian-steffens"
+        },
+        {
+          "field": "sectors",
+          "quote": "While his foremost expertise is healthcare services M&A, since founding Caber Hill he has worked with companies in several dozen sectors.",
+          "verified": true,
+          "source_url": "https://caberhill.com/team/craig-castelli"
+        },
+        {
+          "field": "sectors",
+          "quote": "His industry experience includes: Building Services / Facility Management, Business Services, Manufacturing & Distribution, Industrial, Transportation & Logistics, Digital Marketing, Telecom, Healthcare, Live Entertainment & Events, Animal Healthcare, Fuel Distribution, and Insurance Brokerages.",
+          "verified": true,
+          "source_url": "https://caberhill.com/team/brian-steffens"
+        }
+      ],
+      "reasoning": "Independent M&A advisory boutique founded in 2014 serving small- and middle-market business owners with sell-side, buy-side and valuation services; Chicago base is inferred from the founder's Illinois business broker license, University Club of Chicago membership, and residence, since no office address is shown. Headcount is not stated anywhere on the provided pages."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "The Peakstone Group",
+      "domain": "peakstonegroup.com",
+      "website": "https://peakstonegroup.com",
+      "pages": [
+        "https://peakstonegroup.com/about-us/the-team/michael-dockendorf-managing-director",
+        "https://peakstonegroup.com/about-us/the-team/kimia-s-shadrokh-managing-director",
+        "https://peakstonegroup.com/about-us/overview",
+        "https://peakstonegroup.com/contact",
+        "https://peakstonegroup.com/about-us/the-team/christopher-s-saponari-managing-director-2",
+        "https://peakstonegroup.com/news-insights/page/53"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Aerospace and Defense",
+        "Business Services",
+        "Consumer & Retail",
+        "Distribution",
+        "Financial Services",
+        "Mortgage Banking",
+        "Food & Beverage",
+        "Health & Wellness",
+        "Healthcare",
+        "Industrials & Manufacturing",
+        "Metals & Metalforming",
+        "Paper, Plastics & Packaging",
+        "Real Estate",
+        "Software & Data Services",
+        "Transportation & Logistics"
+      ],
+      "services": [
+        "M&A advisory",
+        "Capital raising"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The Peakstone Group is an investment bank that specializes in mergers and acquisitions advisory and capital raising.",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/overview"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Securities offered through Peakstone Securities, LLC member FINRA/SIPC.",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Aerospace and Defense",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Healthcare",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Software & Data Services",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Transportation & Logistics",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/contact"
+        }
+      ],
+      "reasoning": "Self-described independent investment bank focused on middle-market M&A advisory and capital raising, served by a team of senior bankers — a boutique investment bank. The provided pages never state a headquarters location or total headcount, so those fields remain null, which lowers confidence to medium."
+    },
+    {
+      "name": "Ravinia Capital LLC",
+      "domain": "raviniacapitalllc.com",
+      "website": "https://raviniacapitalllc.com",
+      "pages": [
+        "https://www.raviniacapitalllc.com/about",
+        "https://www.raviniacapitalllc.com/reviews",
+        "https://www.raviniacapitalllc.com",
+        "https://www.raviniacapitalllc.com/post/ai-in-restructuring-the-biggest-shift-in-professional-work-since-the-spreadsheet",
+        "https://www.raviniacapitalllc.com/post/selling-the-light-how-ravinia-capital-rescued-the-foundational-patents-of-li-fi",
+        "https://www.raviniacapitalllc.com/services"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "all industries"
+      ],
+      "services": [
+        "sell-side M&A",
+        "debt capital advisory",
+        "equity capital advisory",
+        "refinancing",
+        "distressed/Section 363 transactions"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Here is one framework developed at a boutique investment bank:",
+          "verified": true,
+          "source_url": "https://www.raviniacapitalllc.com/post/ai-in-restructuring-the-biggest-shift-in-professional-work-since-the-spreadsheet"
+        },
+        {
+          "field": "firm_type",
+          "quote": "They went beyond what we've seen from typical investment banks.",
+          "verified": true,
+          "source_url": "https://www.raviniacapitalllc.com/reviews"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Ravinia Capital sells companies not as-is but as-best.",
+          "verified": true,
+          "source_url": "https://www.raviniacapitalllc.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Ravinia Capital Advisory specializes in securing debt and equity for privately owned and sponsor-backed companies",
+          "verified": true,
+          "source_url": "https://www.raviniacapitalllc.com/services"
+        },
+        {
+          "field": "sectors",
+          "quote": "We tackle transactions in all industries.",
+          "verified": true,
+          "source_url": "https://www.raviniacapitalllc.com/about"
+        }
+      ],
+      "reasoning": "Independent advisory firm offering sell-side M&A, debt/equity capital advisory, and distressed/restructuring work (Section 363 sales, distressed M&A awards); its own managing partner's article describes the framework as \"developed at a boutique investment bank.\" HQ and headcount are not stated anywhere on the pages, so those fields are null and confidence is medium despite the clear firm type."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 114.0,
+    "model_calls": 9,
+    "tokens_input": 32723,
+    "tokens_output": 8459,
+    "tokens_total": 41182,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 9774,
+        "output": 825,
+        "calls": 4
+      },
+      "judge": {
+        "input": 22949,
+        "output": 7634,
+        "calls": 5
+      }
+    },
+    "tool_calls": 9,
+    "searches": 2,
+    "page_reads": 2,
+    "qualify_calls": 5,
+    "tavily_credits_estimated": 9
+  }
+}

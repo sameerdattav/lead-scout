@@ -1,0 +1,859 @@
+{
+  "run_id": "tx-ma-only-3",
+  "input_id": "tx-ma-only-3",
+  "status": "partial",
+  "stop_reason": "model_finished",
+  "finish_reason": "Qualify-call budget is exhausted with only 2 of 3 target firms qualified (VERTESS, The Vant Group), so further searching cannot produce additional verified results.",
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "TX"
+    ],
+    "firm_types": [
+      "ma_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 2,
+  "firms": [
+    {
+      "name": "VERTESS",
+      "domain": "vertess.com",
+      "website": "https://vertess.com",
+      "pages": [
+        "https://vertess.com/team/sarah-marks",
+        "https://vertess.com/contact",
+        "https://vertess.com/service/health-it",
+        "https://vertess.com/buy-business",
+        "https://vertess.com/sell-my-business",
+        "https://vertess.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Fort Worth",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "10-15",
+      "sectors": [
+        "Healthcare",
+        "Medical Billing/RCM",
+        "Dental",
+        "Veterinary",
+        "SUD/Behavioral Health",
+        "Health IT"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "valuation and transaction advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Sell side or buy side, we’re on your side. Healthcare mergers and acquisitions done right.",
+          "verified": true,
+          "source_url": "https://vertess.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Healthcare mergers and acquisitions are our specialty.",
+          "verified": true,
+          "source_url": "https://vertess.com/buy-business"
+        },
+        {
+          "field": "sectors",
+          "quote": "Healthcare Sectors We Serve ... Medical Billing/RCM ... Dental ... Veterinary ... SUD/Behavioral Health",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Is it time to sell your health IT business?",
+          "verified": true,
+          "source_url": "https://vertess.com/service/health-it"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquarters **Fort Worth** Texas 1455 W. Magnolia Ave., Suite 301 Fort Worth, TX 76104",
+          "verified": true,
+          "source_url": "https://vertess.com/contact"
+        }
+      ],
+      "reasoning": "The site presents VERTESS as an M&A advisory firm focused exclusively on healthcare, covering both sell-side and buy-side transactions with no capital-markets or investing lines. HQ is explicitly labeled Fort Worth, TX; the contact page lists 13 named professionals, implying a small team (10-15), though it may not be a full team roster."
+    },
+    {
+      "name": "The Vant Group",
+      "domain": "thevantgroup.com",
+      "website": "https://thevantgroup.com",
+      "pages": [
+        "https://www.thevantgroup.com/team/alex-vantarakis",
+        "https://www.thevantgroup.com/team/michael-horn",
+        "https://www.thevantgroup.com/about",
+        "https://www.thevantgroup.com/wp-content/uploads/2025/08/Sample-Business-Valuation-Companion-Guide.pdf",
+        "https://www.thevantgroup.com",
+        "https://www.thevantgroup.com/buyers"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "lower middle market"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "business valuation",
+        "capital raise",
+        "business advisory services"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The Vant Group is a renowned M&A Advisory firm that is highly experienced in Mergers and Acquisitions (M&A) advisory, providing services to businesses with revenues up to $250 Million.",
+          "verified": true,
+          "source_url": "https://www.thevantgroup.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Mergers & Acquisitions Advisory for Entrepreneurs",
+          "verified": true,
+          "source_url": "https://www.thevantgroup.com/team/michael-horn"
+        },
+        {
+          "field": "hq",
+          "quote": "Corporate Office : [17766 Preston Rd,\n Dallas, TX 75252]",
+          "verified": true,
+          "source_url": "https://www.thevantgroup.com/team/michael-horn"
+        },
+        {
+          "field": "hq",
+          "quote": "He founded and continues to shape a uniquely configured company, The Vant Group, based in Dallas, Texas",
+          "verified": true,
+          "source_url": "https://www.thevantgroup.com/team/alex-vantarakis"
+        },
+        {
+          "field": "sectors",
+          "quote": "he advises founders, operators, and investors on acquisitions, exits, and succession transitions in the lower middle market",
+          "verified": true,
+          "source_url": "https://www.thevantgroup.com/team/michael-horn"
+        }
+      ],
+      "reasoning": "An independent business-transfer / M&A advisory firm founded in 1999, headquartered in Dallas, TX with Houston and Fort Worth offices; despite also buying and selling businesses for its own portfolio, advisory is clearly its main line. Headcount not stated or countable from the pages provided."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Focus Strategies Investment Banking",
+      "domain": "focusstrategies.com",
+      "website": "https://focusstrategies.com",
+      "pages": [
+        "https://focusstrategies.com"
+      ],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Elliott Baxter & Company Ltd",
+      "domain": "ebbgroup.com",
+      "website": "https://ebbgroup.com",
+      "pages": [
+        "https://www.ebbgroup.com/corporate-team.html",
+        "http://www.ebbgroup.com/contact-us.html",
+        "https://www.ebbgroup.com/ebb-head-office.html",
+        "https://www.ebbgroup.com/matthew-elliott-appointed-to-the-board-of-directors.html",
+        "https://www.ebbgroup.com",
+        "https://www.ebbgroup.com/ebb-history.html"
+      ],
+      "status": "rejected",
+      "reason": "hq_outside_us:United Kingdom",
+      "firm_type": "other_or_unclear",
+      "hq_city": "Farnborough",
+      "hq_state": "null",
+      "hq_country": "United Kingdom",
+      "headcount": null,
+      "sectors": [
+        "paper and board distribution",
+        "office products"
+      ],
+      "services": [
+        "paper and board supply",
+        "distribution",
+        "guillotine service",
+        "samples/dummy/swatch requests"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Elliott Baxter & Company Ltd is the UK and Ireland's leading independent paper and board supplier.",
+          "verified": true,
+          "source_url": "https://www.ebbgroup.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We are comprised of four divisions stocking and supplying paper, board and office products across the UK and Ireland from eleven state-of-the-art distributions depots using our own fleet of vehicles.",
+          "verified": true,
+          "source_url": "https://www.ebbgroup.com"
+        },
+        {
+          "field": "hq",
+          "quote": "**Head Office** Farnborough",
+          "verified": true,
+          "source_url": "http://www.ebbgroup.com/contact-us.html"
+        },
+        {
+          "field": "hq",
+          "quote": "Elliott Baxter and Company Limited Nexus Park Lysons Avenue Ash Vale Farnborough GU12 5QE",
+          "verified": true,
+          "source_url": "https://www.ebbgroup.com/ebb-head-office.html"
+        }
+      ],
+      "reasoning": "This is a paper and board distribution/merchant company headquartered in the UK, not an investment bank or M&A/capital/restructuring advisory firm, and it is not headquartered in the US, so it does not qualify for the lead list."
+    },
+    {
+      "name": "The Post Oak Group",
+      "domain": "postoakgroup.co",
+      "website": "https://postoakgroup.co",
+      "pages": [
+        "https://postoakgroup.co/team",
+        "https://www.postoakgroup.co/team",
+        "https://postoakgroup.co/careers",
+        "https://www.postoakgroup.co/careers?q=cybersecurity&location=united+kingdom",
+        "https://www.postoakgroup.co/privacy-policy",
+        "https://www.postoakgroup.co/careers"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Houston",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "9-?",
+      "sectors": [],
+      "services": [
+        "M&A advisory",
+        "Capital markets / capital raising"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "As a Houston-based boutique investment bank, we work on transactions that define industries and transform businesses",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/careers"
+        },
+        {
+          "field": "hq",
+          "quote": "As a Houston-based boutique investment bank",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/careers"
+        },
+        {
+          "field": "headcount",
+          "quote": "Managing Partner, Capital Markets Learn More",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Executive Director, Mergers & Acquisitions Learn More",
+          "verified": true,
+          "source_url": "https://postoakgroup.co/team"
+        }
+      ],
+      "reasoning": "The firm explicitly self-describes as a \"Houston-based boutique investment bank,\" and its services span M&A and capital markets transactions. The team page lists nine named leadership members (Managing Partners/Managing Directors across Capital Markets and M&A) before the page text cuts off, so 9 is a floor rather than a full count."
+    },
+    {
+      "name": "Allegiance Capital Corporation",
+      "domain": "allcapcorp.com",
+      "website": "https://allcapcorp.com",
+      "pages": [
+        "https://info.allcapcorp.com/contactus",
+        "https://allcapcorp.com/industries",
+        "https://investors.allcapcorp.com",
+        "https://peg.allcapcorp.com",
+        "https://allcapcorp.com/industries/technology-media-telecommunications-saas/a-z-wireless-2",
+        "https://allcapcorp.com/industries/technology-media-telecommunications-saas/elcom-technologies-provided-debt-financing-frequency-electronics-inc"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Technology, Media & Telecommunications / SaaS",
+        "Consumer & Retail",
+        "Manufacturing"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "debt financing / capital raising"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Selling A Business Buying A Business Get Financing",
+          "verified": true,
+          "source_url": "https://peg.allcapcorp.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Allegiance advises A-Z Wireless in acquisition of 4G Wireless",
+          "verified": true,
+          "source_url": "https://allcapcorp.com/industries/technology-media-telecommunications-saas/a-z-wireless-2"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Securities offered through ACC Securities, LLC, member FINRA / SIPC",
+          "verified": true,
+          "source_url": "https://allcapcorp.com/industries/technology-media-telecommunications-saas/a-z-wireless-2"
+        },
+        {
+          "field": "hq",
+          "quote": "Dallas, Texas. 14180 Dallas Parkway Suite 350",
+          "verified": true,
+          "source_url": "https://info.allcapcorp.com/contactus"
+        },
+        {
+          "field": "sectors",
+          "quote": "Allegiance advises Elcom Technologies on debt financing from Frequency Electronics",
+          "verified": true,
+          "source_url": "https://allcapcorp.com/industries/technology-media-telecommunications-saas/elcom-technologies-provided-debt-financing-frequency-electronics-inc"
+        },
+        {
+          "field": "sectors",
+          "quote": "Explore additional Consumer & Retail M&A Advisors transactions with Allegiance",
+          "verified": true,
+          "source_url": "https://allcapcorp.com/industries/technology-media-telecommunications-saas/a-z-wireless-2"
+        },
+        {
+          "field": "sectors",
+          "quote": "Explore additional Manufacturing M&A Advisors transactions with Allegiance",
+          "verified": true,
+          "source_url": "https://allcapcorp.com/industries/technology-media-telecommunications-saas/elcom-technologies-provided-debt-financing-frequency-electronics-inc"
+        }
+      ],
+      "reasoning": "Allegiance Capital is an independent M&A advisory firm headquartered in Dallas, TX, advising on acquisitions and debt financings through its broker-dealer arm ACC Securities, fitting a boutique investment bank profile. No headcount is stated on the pages."
+    },
+    {
+      "name": "PPHB, LP",
+      "domain": "pphb.com",
+      "website": "https://pphb.com",
+      "pages": [
+        "https://www.pphb.com/meet-the-team",
+        "https://www.pphb.com/joe-buchanan",
+        "https://www.pphb.com/yellowjacket",
+        "https://www.pphb.com/prod_announcement_1",
+        "https://www.pphb.com/our-company",
+        "https://www.pphb.com"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "10-?",
+      "sectors": [
+        "Energy services & equipment",
+        "Oilfield equipment & services",
+        "Upstream",
+        "Midstream",
+        "Downstream",
+        "Industrials",
+        "Aerospace & Defense",
+        "Advanced Manufacturing & Engineered Products",
+        "Building Products",
+        "Chemicals & Advanced Materials",
+        "Engineering & Construction",
+        "Industrial Technology",
+        "Metals & Engineered Materials",
+        "Plastics & Packaging",
+        "Specialty Distribution",
+        "Sustainable Materials & Technologies"
+      ],
+      "services": [
+        "Sell-side M&A",
+        "Buy-side M&A",
+        "Private equity raising",
+        "Debt advisory",
+        "Restructuring advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "PPHB is an independent investment banking firm providing financial advisory services exclusively to clients in the oilfield equipment and service industry.",
+          "verified": true,
+          "source_url": "https://www.pphb.com/prod_announcement_1"
+        },
+        {
+          "field": "firm_type",
+          "quote": "PPHB provides advisory services for mergers & acquisitions (both sell-side and buy-side), raises institutional private equity, offers debt advisory services, and recently formed a restructuring advisory group.",
+          "verified": true,
+          "source_url": "https://www.pphb.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "our focus and passion for the energy services and equipment industry",
+          "verified": true,
+          "source_url": "https://www.pphb.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "We focus on Aerospace & Defense, Advanced Manufacturing & Engineered Products, Building Products, Chemicals & Advanced Materials, Engineering & Construction, Industrial Technology, Metals & Engineered Materials, Plastics & Packaging, Specialty Distribution, Sustainable Materials & Technologies",
+          "verified": true,
+          "source_url": "https://www.pphb.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "Joe\nHoepfl\n\nPartner",
+          "verified": true,
+          "source_url": "https://www.pphb.com/meet-the-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Corey\nCorbit\n\nVice President",
+          "verified": true,
+          "source_url": "https://www.pphb.com/meet-the-team"
+        }
+      ],
+      "reasoning": "Self-described independent investment banking firm doing sell-side/buy-side M&A, private equity raising, debt advisory and restructuring advisory — a boutique, energy/industrials-focused bank. Location is not stated anywhere on the provided pages (Houston references concern clients), and the team page is truncated, so headcount is only countable as the 10 visible members (4 partners/senior advisor, 5 managing directors, 1 VP)."
+    },
+    {
+      "name": "Harney Capital",
+      "domain": "harneycapital.com",
+      "website": "https://harneycapital.com",
+      "pages": [
+        "https://harneycapital.com/managing-director-ben-gonzalez",
+        "https://harneycapital.com/harney-capital-welcomes-carl-esterhuysen",
+        "https://harneycapital.com/avoiding-common-mistakes-in-middle-market-transactions",
+        "https://www.harneycapital.com",
+        "https://harneycapital.com/what-is-the-sell-side-ma-process",
+        "https://harneycapital.com/the-main-street-lending-program-history-looming-maturities-and-the-road-ahead"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "sell-side M&A",
+        "debt and equity capital raising",
+        "refinancings and rescue/bridge financing",
+        "DIP and exit financing",
+        "distressed and event-driven sale processes",
+        "special situations advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Harney Capital is a boutique investment banking firm that specializes in mergers and acquisitions, raising debt or equity capital, and providing strategic options to owners of privately held middle market companies.",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "firm_type",
+          "quote": "Special situations investment banking — Refinancings, rescue capital, and sale processes for overlooked credits and assets — for companies, lenders, and sponsors working against a deadline.",
+          "verified": true,
+          "source_url": "https://www.harneycapital.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Industry agnostic. Underwritten on capital structure, collateral, and liquidity rather than sector.",
+          "verified": true,
+          "source_url": "https://www.harneycapital.com"
+        }
+      ],
+      "reasoning": "The firm's own pages repeatedly describe it as a boutique investment banking firm doing M&A and debt/equity capital raising, with a strong special-situations/restructuring angle via its Harney Partners affiliation. No page shows a headquarters location or team page, so location and headcount are null."
+    },
+    {
+      "name": "Generational Group",
+      "domain": "generational.com",
+      "website": "https://generational.com",
+      "pages": [
+        "https://www.generational.com/people/ryan-binkley",
+        "https://www.generational.com/insights/generational-continues-expansion-with-new-office-in-spokane-washington",
+        "https://www.generational.com/insights/generational-group-continues-strategic-expansion-with-acquisition-of-ma-firm-86-group-2",
+        "https://www.generational.com/insights/generational-continues-expansion-with-denver-colorado-office",
+        "https://www.generational.com/insights/1700-deals-closed",
+        "https://www.generational.com/faqs"
+      ],
+      "status": "review",
+      "reason": "headcount_350_over_200",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "350-?",
+      "sectors": [],
+      "services": [
+        "sell-side M&A advisory",
+        "exit planning education",
+        "business valuation",
+        "value enhancement strategies",
+        "strategic growth consulting",
+        "wealth advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Generational Group, a leading investment bank for middle market businesses is pleased to announce its acquisition of M&A advisory firm The 86 Group.",
+          "verified": true,
+          "source_url": "https://www.generational.com/insights/generational-group-continues-strategic-expansion-with-acquisition-of-ma-firm-86-group-2"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Generational Group, Generational Capital Markets (member FINRA/SIPC), Generational Wealth Advisors, Generational Consulting Group and DealForce are part of Generational Group, which is headquartered in Dallas, Texas and is one of the leading middle market investment banks in North America.",
+          "verified": true,
+          "source_url": "https://www.generational.com/insights/generational-group-continues-strategic-expansion-with-acquisition-of-ma-firm-86-group-2"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquartered in Dallas, Texas, the firm now has 17 offices throughout North America.",
+          "verified": true,
+          "source_url": "https://www.generational.com/insights/generational-continues-expansion-with-denver-colorado-office"
+        },
+        {
+          "field": "hq",
+          "quote": "3400 North Central Expressway #100 Richardson, Texas 75080",
+          "verified": true,
+          "source_url": "https://www.generational.com/people/ryan-binkley"
+        },
+        {
+          "field": "headcount",
+          "quote": "Generational has over 350 professionals across 17 offices in North America.",
+          "verified": true,
+          "source_url": "https://www.generational.com/insights/generational-continues-expansion-with-new-office-in-spokane-washington"
+        }
+      ],
+      "reasoning": "Independently owned middle-market investment bank / M&A advisory with a FINRA-registered broker-dealer arm (Generational Capital Markets), repeatedly self-described as an investment banking firm. HQ is Dallas, TX (office address in Richardson); at 350+ professionals it exceeds the ideal 2-200 headcount band."
+    },
+    {
+      "name": "Corporate Investment",
+      "domain": "corpinvest.com",
+      "website": "https://corpinvest.com",
+      "pages": [
+        "https://corpinvest.com/join-our-team",
+        "https://corpinvest.com/blog/ma-update",
+        "https://corpinvest.com/proven-process-selling-business",
+        "https://corpinvest.com/san-antonio/sell-side-ma-advisors",
+        "https://corpinvest.com/letter-of-intent-loi-m-and-a",
+        "https://corpinvest.com"
+      ],
+      "status": "review",
+      "reason": "type_evidence_unverified",
+      "firm_type": "ma_advisory",
+      "hq_city": "Austin",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "4-4",
+      "sectors": [],
+      "services": [
+        "sell-side M&A advisory",
+        "business brokerage",
+        "exit planning",
+        "business valuation"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Corporate Investment provides sell-side M&A advisory services to successful lower middle-market business owners with values between $2 million and $20 million",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "hq",
+          "quote": "7000 North Mopac Expressway, Suite 200 Austin, TX 78731",
+          "verified": true,
+          "source_url": "https://corpinvest.com/join-our-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Our Team ... Scott Sternstein Rob Smithson Larry Schumann Phillip Wilhite",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "The site centers on sell-side M&A advisory for lower middle-market businesses ($2M–$20M) alongside business brokerage, exit planning and valuation services, with the M&A advisory practice as the headline offering. The Austin address is listed first, with a secondary San Antonio office, and the team page shows four named professionals."
+    },
+    {
+      "name": "Westlake Securities",
+      "domain": "westlakegroup.com",
+      "website": "https://westlakegroup.com",
+      "pages": [
+        "http://www.westlakegroup.com"
+      ],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Isagani Yorke Capital Partners",
+      "domain": "iy-cp.com",
+      "website": "https://iy-cp.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "GulfStar Group",
+      "domain": "gulfstargroup.com",
+      "website": "https://gulfstargroup.com",
+      "pages": [
+        "https://gulfstargroup.com/team/brian-lobo",
+        "https://gulfstargroup.com/about",
+        "https://gulfstargroup.com/abl-management-inc-has-been-acquired-by-elior-north-america",
+        "https://gulfstargroup.com/app/uploads/2026/10/GulfStar-Overview.pdf",
+        "https://gulfstargroup.com",
+        "https://gulfstargroup.com/transactions"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Houston",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Energy, Power & Infrastructure",
+        "Consumer Products & Services",
+        "Industrial Services & Manufacturing",
+        "Specialty Distribution",
+        "Environmental & Sustainability",
+        "Business Services",
+        "Software & Tech-Enabled Services",
+        "Healthcare"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "recapitalizations",
+        "debt private placements",
+        "equity private placements",
+        "financial restructuring",
+        "strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "GulfStar is one of the leading middle market investment banking firms in the United States",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "create a dominant, advisory-only investment banking boutique in the Southwest",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "GulfStar Group | 700 Louisiana Street, Suite 3800, Houston, Texas 77002",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/app/uploads/2026/10/GulfStar-Overview.pdf"
+        },
+        {
+          "field": "hq",
+          "quote": "GulfStar is a leading middle market investment bank headquartered in Houston",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/abl-management-inc-has-been-acquired-by-elior-north-america"
+        },
+        {
+          "field": "sectors",
+          "quote": "Energy, Power & Infrastructure e Consumer Products & Services e Industrial Services & Manufacturing e Specialty Distribution e Environmental & Sustainability e Business Services e Software & Tech-Enabled Services e Healthcare",
+          "verified": true,
+          "source_url": "https://gulfstargroup.com/app/uploads/2026/10/GulfStar-Overview.pdf"
+        }
+      ],
+      "reasoning": "Pages repeatedly describe GulfStar as an independent, advisory-only middle market investment banking boutique headquartered in Houston, offering M&A, private placements and restructuring advisory; type and location are unambiguous. No explicit headcount is stated on the provided pages, and only one team-member page was supplied, so headcount is left null."
+    },
+    {
+      "name": "ScaleView Partners",
+      "domain": "scaleviewpartners.com",
+      "website": "https://scaleviewpartners.com",
+      "pages": [
+        "https://scaleviewpartners.com/team",
+        "https://scaleviewpartners.com/about-us",
+        "https://scaleviewpartners.com/contact",
+        "https://scaleviewpartners.com/why-austin",
+        "https://scaleviewpartners.com/transactions",
+        "https://scaleviewpartners.com"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Austin",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "8-8",
+      "sectors": [
+        "software",
+        "technology-enabled services",
+        "technology"
+      ],
+      "services": [
+        "sell-side M&A",
+        "growth capital raising",
+        "minority/liquidity transactions"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Based in Austin, TX, Scaleview Partners offers dedicated technology investment banking services with a global vision and a local focus.",
+          "verified": true,
+          "source_url": "https://scaleviewpartners.com/why-austin"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We guide tech founders to raise growth capital or achieve an exceptional exit. Don’t leave your outcome to chance—partner with an expert team.",
+          "verified": true,
+          "source_url": "https://scaleviewpartners.com"
+        },
+        {
+          "field": "hq",
+          "quote": "3755 S Capital of Texas Hwy  \n  Suite 105  \n  Austin, TX 78704",
+          "verified": true,
+          "source_url": "https://scaleviewpartners.com/contact"
+        },
+        {
+          "field": "headcount",
+          "quote": "CO-FOUNDER & PARTNER Gabe Wilcox Linkedin CO-FOUNDER & PARTNER Jay Snodgrass Linkedin CO-FOUNDER & PARTNER Jordan Davidson Linkedin DIRECTOR Adam Keesling Linkedin VICE PRESIDENT Ricky Zhao Linkedin ASSOCIATE Peter Mathews Linkedin ASSOCIATE Nick Howe Linkedin ANALYST Logan Lin Linkedin",
+          "verified": true,
+          "source_url": "https://scaleviewpartners.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our focus on software and technology-enabled services makes us an ideal partner to have by your side",
+          "verified": true,
+          "source_url": "https://scaleviewpartners.com/why-austin"
+        }
+      ],
+      "reasoning": "An independent, founder-led boutique investment bank based in Austin, TX that advises tech founders on exits (sell-side M&A) and growth capital raises; the team page lists 8 members."
+    },
+    {
+      "name": "Westlake Securities",
+      "domain": "westlakesecurities.com",
+      "website": "https://westlakesecurities.com",
+      "pages": [
+        "https://westlakesecurities.com/our-team",
+        "https://westlakesecurities.com/partners-transaction-alert",
+        "https://westlakesecurities.com/westlake-advises-sanity-solutions-acquisition-ram-computer-supply",
+        "https://westlakesecurities.com/2025-transaction-1",
+        "https://westlakesecurities.com/matt-andersen-speaker-series",
+        "https://westlakesecurities.com/frequently-asked-questions"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:boutique_investment_bank",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Austin",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "4-?",
+      "sectors": [
+        "Manufacturing & Industrials",
+        "Consumer Packaged Goods",
+        "Food & Beverage",
+        "Business Services",
+        "Infrastructure Services",
+        "Construction Services",
+        "Technology & Fintech",
+        "Clean Energy",
+        "Chemicals",
+        "Commercial Real Estate",
+        "Hospitality"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (growth equity, minority recapitalizations, debt advisory)",
+        "financial restructuring",
+        "strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Westlake Securities is an award-winning, top boutique middle-market investment bank headquartered in Austin, Texas.",
+          "verified": true,
+          "source_url": "https://westlakesecurities.com/frequently-asked-questions"
+        },
+        {
+          "field": "hq",
+          "quote": "headquartered in Austin, Texas",
+          "verified": true,
+          "source_url": "https://westlakesecurities.com/frequently-asked-questions"
+        },
+        {
+          "field": "headcount",
+          "quote": "### Wilson Allen, Managing Director",
+          "verified": true,
+          "source_url": "https://westlakesecurities.com/our-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "### Kevin Brady",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Manufacturing & Industrials, Consumer Packaged Goods, Food & Beverage, Business Services, Infrastructure Services, Construction Services, Technology & Fintech, Clean Energy, Chemicals, Commercial Real Estate, and Hospitality",
+          "verified": true,
+          "source_url": "https://westlakesecurities.com/frequently-asked-questions"
+        }
+      ],
+      "reasoning": "Self-described independent, owner-operated boutique middle-market investment bank headquartered in Austin, TX, providing M&A advisory, capital raising, and financial restructuring — squarely the target profile. Headcount is not explicitly stated; the truncated team page shows at least 4 members (Andersen, D'Andrea, Allen, Brady)."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 458.5,
+    "model_calls": 24,
+    "tokens_input": 125078,
+    "tokens_output": 25114,
+    "tokens_total": 150192,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 66271,
+        "output": 4498,
+        "calls": 12
+      },
+      "judge": {
+        "input": 58807,
+        "output": 20616,
+        "calls": 12
+      }
+    },
+    "tool_calls": 23,
+    "searches": 5,
+    "page_reads": 3,
+    "qualify_calls": 15,
+    "tavily_credits_estimated": 26
+  },
+  "shortfall": "2 of 3 firms verified; stopped because model_finished; 13 checked firms did not pass, 0 checks failed with errors"
+}

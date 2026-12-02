@@ -1,0 +1,371 @@
+{
+  "run_id": "ca-any-3",
+  "input_id": "ca-any-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "CA"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "Exit Strategies Group, Inc.",
+      "domain": "exitstrategiesgroup.com",
+      "website": "https://exitstrategiesgroup.com",
+      "pages": [
+        "https://www.exitstrategiesgroup.com/mark-harter",
+        "https://www.exitstrategiesgroup.com/career-opportunities",
+        "https://www.exitstrategiesgroup.com/blog/exit-planning",
+        "https://www.exitstrategiesgroup.com/california-ma-advisors-valuation-experts",
+        "https://www.exitstrategiesgroup.com/category/exit-planning/page/3",
+        "https://www.exitstrategiesgroup.com/category/business-strategy"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "San Francisco Bay Area",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "manufacturing",
+        "distribution",
+        "specialty contracting",
+        "construction",
+        "staffing and professional services",
+        "craft beverage",
+        "B2B services",
+        "real estate development"
+      ],
+      "services": [
+        "sell-side M&A",
+        "divestitures",
+        "majority recapitalization advisory",
+        "business valuation / appraisal",
+        "exit planning",
+        "business brokerage (main street)"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Exit Strategies Group, Inc. a mid-size business valuation and M&A brokerage firm serving the Western U.S.",
+          "verified": true,
+          "source_url": "https://www.exitstrategiesgroup.com/california-ma-advisors-valuation-experts"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Al provides sale, majority recapitalization, divestment, merger and acquisition services to companies with $5-100 million revenue.",
+          "verified": true,
+          "source_url": "https://www.exitstrategiesgroup.com/california-ma-advisors-valuation-experts"
+        },
+        {
+          "field": "hq",
+          "quote": "Offices: San Francisco Bay Area · Portland",
+          "verified": true,
+          "source_url": "https://www.exitstrategiesgroup.com/career-opportunities"
+        },
+        {
+          "field": "sectors",
+          "quote": "He works primarily with the owners of manufacturing, distribution, specialty contracting and B2B service businesses",
+          "verified": true,
+          "source_url": "https://www.exitstrategiesgroup.com/california-ma-advisors-valuation-experts"
+        },
+        {
+          "field": "sectors",
+          "quote": "with a concentration on staffing and professional services, construction and real estate development",
+          "verified": true,
+          "source_url": "https://www.exitstrategiesgroup.com/mark-harter"
+        },
+        {
+          "field": "sectors",
+          "quote": "working primarily with private companies and owner-operators in all industries with a strong focus on the craft beverage space",
+          "verified": true,
+          "source_url": "https://www.exitstrategiesgroup.com/california-ma-advisors-valuation-experts"
+        }
+      ],
+      "reasoning": "The firm self-describes as a mid-size business valuation and M&A brokerage firm whose main line is sell-side M&A/divestiture advisory for lower middle market companies, fitting ma_advisory. Offices are listed with San Francisco Bay Area first, so it is treated as the principal office; no explicit or countable headcount is available since the team page is truncated."
+    },
+    {
+      "name": "Kinected Advisors",
+      "domain": "kinected.com",
+      "website": "https://kinected.com",
+      "pages": [
+        "https://kinected.com/category/deal-dynamics",
+        "https://kinected.com/feed",
+        "https://kinected.com/clements-environmental",
+        "https://kinected.com/top-5-deal-killers",
+        "https://kinected.com",
+        "https://kinected.com/best-ma-advisors-california-lower-middle-market"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "null",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": "2-2",
+      "sectors": [
+        "business services",
+        "environmental services",
+        "construction & utility services",
+        "IT managed services"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A (selective)",
+        "exit planning / pre-sale value building (ExitBoost)",
+        "opinions of value / valuation"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Helping Founder-Led Businesses ($10M–$100M) Sell for Maximum Value | Sell-Side M&A | Exit Planning | 89% Close Rate",
+          "verified": true,
+          "source_url": "https://kinected.com/feed"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Most of Kinected's work is representing owners who are selling. We take buy-side work when it makes sense, and we don't manage acquisitions or raise capital.",
+          "verified": true,
+          "source_url": "https://kinected.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Six M&A advisory firms with a California office, scored for owners selling a distribution or business services company",
+          "verified": true,
+          "source_url": "https://kinected.com/feed"
+        },
+        {
+          "field": "headcount",
+          "quote": "Two senior partners. One focus. Maximizing your outcome.",
+          "verified": true,
+          "source_url": "https://kinected.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "Kevin Berson and Jim Twerdahl, partners at Kinected Advisors",
+          "verified": true,
+          "source_url": "https://kinected.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "our named closes are in business services",
+          "verified": true,
+          "source_url": "https://kinected.com/feed"
+        },
+        {
+          "field": "sectors",
+          "quote": "Clements Environmental Corporation is an environmental engineering and consulting firm located in Los Angeles, California",
+          "verified": true,
+          "source_url": "https://kinected.com/clements-environmental"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our recent sale of a respected utility-services and construction-management firm",
+          "verified": true,
+          "source_url": "https://kinected.com/category/deal-dynamics"
+        }
+      ],
+      "reasoning": "Independent advisory whose stated main line is sell-side M&A and exit planning for founder-owned $10M–$100M revenue companies, explicitly stating it does not raise capital — fitting ma_advisory. Location rests on the firm placing itself among \"six M&A advisory firms with a California office\" rather than a stated HQ address, so confidence is medium."
+    },
+    {
+      "name": "Salem Partners",
+      "domain": "salempartners.com",
+      "website": "https://salempartners.com",
+      "pages": [
+        "https://www.salempartners.com/contact",
+        "https://www.salempartners.com/team",
+        "https://www.salempartners.com/careers",
+        "https://www.salempartners.com",
+        "https://www.salempartners.com/transactions?8a1e36cc_page=4",
+        "https://www.salempartners.com/sectors/industrials"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Los Angeles",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Media, Entertainment and Technology",
+        "Healthcare & Life Sciences",
+        "Real Estate",
+        "Industrials",
+        "Specialty & Lender Finance"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (equity/private placements)",
+        "real estate capital raising",
+        "valuation services",
+        "wealth management"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "An Independent Los Angeles-Based Boutique Investment Bank and Wealth Management Firm",
+          "verified": true,
+          "source_url": "https://www.salempartners.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "clients choose Salem Partners as a leading advisor across M&A, Capital Raising and strategic transactions",
+          "verified": true,
+          "source_url": "https://www.salempartners.com/transactions?8a1e36cc_page=4"
+        },
+        {
+          "field": "hq",
+          "quote": "Salem Partners Los Angeles Headquarters Office 11111 Santa Monica Blvd, Suite 2250 Los Angeles, CA 90025",
+          "verified": true,
+          "source_url": "https://www.salempartners.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Sectors Media, Entertainment and Technology Healthcare & Life Sciences Real Estate Valuation Services Industrials Specialty & Lender Finance",
+          "verified": true,
+          "source_url": "https://www.salempartners.com/contact"
+        }
+      ],
+      "reasoning": "Self-described as an independent boutique investment bank (with a wealth management division) headquartered in Los Angeles, with a branch office in Southlake, Texas; team page appears truncated so headcount cannot be reliably counted."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Salem Partners",
+      "domain": "salem-partners.com",
+      "website": "https://salem-partners.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Meritage Partners",
+      "domain": "meritagepartners.com",
+      "website": "https://meritagepartners.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Intrepid Investment Bankers (Intrepid)",
+      "domain": "intrepidib.com",
+      "website": "https://intrepidib.com",
+      "pages": [
+        "https://intrepidib.com/wp-content/uploads/2017/04/SoftwareServices_MAReport_Q117FINAL.pdf",
+        "https://intrepidib.com/wp-content/uploads/2016/08/Newletter_ToysGiftware_MAReport_2015-1.pdf",
+        "https://intrepidib.com/wp-content/uploads/2018/10/Newletter_CapitalMarkets_MAReport_Q3_2018.pdf",
+        "https://intrepidib.com/wp-content/uploads/2021/01/Intrepid-Media-Kit-2021.pdf",
+        "https://intrepidib.com/wp-content/uploads/2017/07/Newsletter_Healthcare_MAReport_Q2_2017-1.pdf",
+        "https://intrepidib.com/wp-content/uploads/2020/09/Newletter_InsightsAnalytics_MAReport_H1_20-1.pdf"
+      ],
+      "status": "rejected",
+      "reason": "type:bulge_bracket_or_large_bank",
+      "firm_type": "bulge_bracket_or_large_bank",
+      "hq_city": "Los Angeles",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": "60-60",
+      "sectors": [
+        "Beauty & Personal Care",
+        "Business Services",
+        "Commercial & Consumer Technology",
+        "Digital Media",
+        "Food, Beverage & Agriculture",
+        "Healthcare",
+        "Industrials",
+        "Lifestyle Brands",
+        "Software & Services",
+        "Toys & Giftware",
+        "Insights & Data Analytics",
+        "Consumer"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (debt and equity)",
+        "strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Intrepid is the investment banking arm of MUFG Union Bank, N.A., a member of the Mitsubishi UF J Financial Group (NYSE: MUFG), the largest bank in Japan and the fifth largest banking institution worldwide. In January 2019, Intrepid was acquired by Union Bank",
+          "verified": true,
+          "source_url": "https://intrepidib.com/wp-content/uploads/2021/01/Intrepid-Media-Kit-2021.pdf"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Intrepid provides M&A, capital raising, and strategic advisory services to entrepreneurs and middle-market companies in various industry sectors.",
+          "verified": true,
+          "source_url": "https://intrepidib.com/wp-content/uploads/2021/01/Intrepid-Media-Kit-2021.pdf"
+        },
+        {
+          "field": "hq",
+          "quote": "11755 Wilshire Blvd., 22nd Floor, Los Angeles, CA 90025",
+          "verified": true,
+          "source_url": "https://intrepidib.com/wp-content/uploads/2018/10/Newletter_CapitalMarkets_MAReport_Q3_2018.pdf"
+        },
+        {
+          "field": "headcount",
+          "quote": "Based in Los Angeles with a 60-person team",
+          "verified": true,
+          "source_url": "https://intrepidib.com/wp-content/uploads/2021/01/Intrepid-Media-Kit-2021.pdf"
+        },
+        {
+          "field": "sectors",
+          "quote": "Beauty & Personal Care • Business Services • Commercial & Consumer Technology • Digital Media • Food, Beverage & Agriculture • Healthcare • Industrials • Lifestyle Brands",
+          "verified": true,
+          "source_url": "https://intrepidib.com/wp-content/uploads/2021/01/Intrepid-Media-Kit-2021.pdf"
+        }
+      ],
+      "reasoning": "Intrepid is a ~60-person middle-market investment bank doing M&A, capital raising and strategic advisory, which would otherwise fit the boutique profile — but the pages state it has been the investment banking arm/subsidiary of MUFG Union Bank (Mitsubishi UFJ Financial Group) since January 2019, so it is not independent and classifies as a division of a large bank."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 205.5,
+    "model_calls": 9,
+    "tokens_input": 37749,
+    "tokens_output": 11171,
+    "tokens_total": 48920,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 16819,
+        "output": 1789,
+        "calls": 5
+      },
+      "judge": {
+        "input": 20930,
+        "output": 9382,
+        "calls": 4
+      }
+    },
+    "tool_calls": 12,
+    "searches": 4,
+    "page_reads": 2,
+    "qualify_calls": 6,
+    "tavily_credits_estimated": 14
+  }
+}

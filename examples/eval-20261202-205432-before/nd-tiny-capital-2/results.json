@@ -1,0 +1,461 @@
+{
+  "run_id": "nd-tiny-capital-2",
+  "input_id": "nd-tiny-capital-2",
+  "status": "partial",
+  "stop_reason": "model_finished",
+  "finish_reason": "Search and page-read budgets are exhausted; all checked ND candidates were rejected (wrong firm type, wrong state, or not a firm website), so no qualifying capital-advisory firms could be confirmed.",
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "ND"
+    ],
+    "firm_types": [
+      "capital_advisory"
+    ],
+    "max_headcount": 5,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 0,
+  "firms": [],
+  "not_returned": [
+    {
+      "name": "Amaris Mergers & Acquisitions",
+      "domain": "amaris-usa.com",
+      "website": "https://amaris-usa.com",
+      "pages": [
+        "https://amaris-usa.com/contact-strategic-business-advisory",
+        "https://amaris-usa.com/about-us",
+        "https://amaris-usa.com/business-valuation-services",
+        "https://amaris-usa.com/buy-a-business",
+        "https://amaris-usa.com/enterprise-value-enhancement",
+        "https://amaris-usa.com"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:ma_advisory",
+      "firm_type": "ma_advisory",
+      "hq_city": "Mandan",
+      "hq_state": "ND",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "family-led businesses",
+        "founder-led companies",
+        "middle market (upper Midwest)"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory (full and limited)",
+        "business valuation",
+        "exit planning",
+        "fractional CFO / consulting",
+        "corporate development and interim management"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Boutique Mergers & Acquisitions Firm for Family-Led Companies",
+          "verified": true,
+          "source_url": "https://amaris-usa.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Amaris was created to bring true buy-side and sell-side representation to an underserved region",
+          "verified": true,
+          "source_url": "https://amaris-usa.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "2905 Jude Lane, Suite C Mandan, ND 58554",
+          "verified": true,
+          "source_url": "https://amaris-usa.com/contact-strategic-business-advisory"
+        },
+        {
+          "field": "sectors",
+          "quote": "$5M-$100M+ REVENUE",
+          "verified": true,
+          "source_url": "https://amaris-usa.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "UPPER MIDWEST MARKET",
+          "verified": true,
+          "source_url": "https://amaris-usa.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "FOUNDER-LED",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "Self-described boutique M&A firm whose core business is sell-side and buy-side advisory (plus valuation, exit planning, and consulting) for family-led, founder-led companies in the $5M-$100M+ revenue range; no capital raising or investment-banking services are mentioned, so ma_advisory fits best. The only address shown is Mandan, ND, making it the principal office. Team page is truncated, so headcount cannot be counted from the pages."
+    },
+    {
+      "name": "Morgan & Westfield",
+      "domain": "morganwestfield.com",
+      "website": "https://morganwestfield.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Peterson Acquisitions",
+      "domain": "petersonacquisitions.com",
+      "website": "https://petersonacquisitions.com",
+      "pages": [
+        "https://petersonacquisitions.com/contact",
+        "https://petersonacquisitions.com/about",
+        "https://petersonacquisitions.com/blog",
+        "https://petersonacquisitions.com/podcast",
+        "https://petersonacquisitions.com/wp-content/uploads/2021/05/NDA-Fillable.pdf",
+        "https://petersonacquisitions.com"
+      ],
+      "status": "review",
+      "reason": "type:business_broker",
+      "firm_type": "business_broker",
+      "hq_city": "Lenexa",
+      "hq_state": "KS",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "sell-side business sales (confidential marketing, buyer screening)",
+        "buy-side acquisition representation and deal sourcing",
+        "business valuation",
+        "exit planning",
+        "deal structuring and negotiation",
+        "transaction management",
+        "SBA financing guidance",
+        "due diligence support"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Peterson Acquisitions sells privately held businesses for owners nationwide.",
+          "verified": true,
+          "source_url": "https://petersonacquisitions.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "top business broker award",
+          "verified": true,
+          "source_url": "https://petersonacquisitions.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "SBA Financing Expertise",
+          "verified": true,
+          "source_url": "https://petersonacquisitions.com"
+        },
+        {
+          "field": "hq",
+          "quote": "8700 Monrovia Street, Suite 310 Lenexa, Kansas 66215",
+          "verified": true,
+          "source_url": "https://petersonacquisitions.com/blog"
+        }
+      ],
+      "reasoning": "The firm brokers confidential sales of privately held businesses, carries \"top business broker\" awards, uses a brokerage-style NDA before disclosing businesses for sale, and emphasizes SBA-backed acquisition financing — a Main Street/lower-market brokerage profile rather than an investment bank. Headquarters is explicitly in Lenexa, Kansas; no headcount is stated anywhere on the pages."
+    },
+    {
+      "name": "Morgan & Westfield",
+      "domain": "morganandwestfield.com",
+      "website": "https://morganandwestfield.com",
+      "pages": [
+        "https://morganandwestfield.com/about-jacob-orosz",
+        "https://morganandwestfield.com/sell/team",
+        "https://morganandwestfield.com/about/careers",
+        "https://morganandwestfield.com/offices/new-york-city-business-brokers",
+        "https://morganandwestfield.com",
+        "https://morganandwestfield.com/podcast/the-emotional-rollercoaster-of-selling-your-business"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:type:ma_advisory",
+      "firm_type": "ma_advisory",
+      "hq_city": "New York City",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "cross-industry (100+ industries)"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "business valuation",
+        "selling businesses"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Morgan & Westfield specializes in selling businesses and mergers & acquisitions for companies with revenues up to $100 million in the USA and Canada.",
+          "verified": true,
+          "source_url": "https://morganandwestfield.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "The majority of our practice is focused on sell-side work.",
+          "verified": true,
+          "source_url": "https://morganandwestfield.com/podcast/the-emotional-rollercoaster-of-selling-your-business"
+        },
+        {
+          "field": "hq",
+          "quote": "At Morgan & Westfield, Phone: [phone] ・ 1732 1st Ave. 10128, USA Hours: Monday to Friday | 8am to 5pm",
+          "verified": true,
+          "source_url": "https://morganandwestfield.com/offices/new-york-city-business-brokers"
+        },
+        {
+          "field": "sectors",
+          "quote": "Morgan & Westfield has sold in 100+ industries. Whatever your business, we've got you covered.",
+          "verified": true,
+          "source_url": "https://morganandwestfield.com/podcast/the-emotional-rollercoaster-of-selling-your-business"
+        }
+      ],
+      "reasoning": "The firm's own pages describe it as an M&A firm whose majority practice is sell-side work for companies up to $100M revenue — mid-market M&A advisory rather than a Main Street business broker. Only one office page (New York City) is provided, so it is used as the principal office, though the site mentions a remote team and no page is marked as headquarters, so location is a weaker signal."
+    },
+    {
+      "name": "Haga Kommer",
+      "domain": "hagakommer.com",
+      "website": "https://hagakommer.com",
+      "pages": [
+        "https://www.hagakommer.com/st-joseph-office",
+        "https://www.hagakommer.com/who-we-are",
+        "https://www.hagakommer.com/offices",
+        "https://www.hagakommer.com/business-advisory",
+        "https://www.hagakommer.com/who-we-serve",
+        "https://www.hagakommer.com"
+      ],
+      "status": "rejected",
+      "reason": "type:consulting_or_accounting_or_law",
+      "firm_type": "consulting_or_accounting_or_law",
+      "hq_city": "St. Joseph",
+      "hq_state": "MN",
+      "hq_country": "US",
+      "headcount": "200-?",
+      "sectors": [
+        "small to mid-size businesses",
+        "high-net-worth families",
+        "real estate investors",
+        "non-profits"
+      ],
+      "services": [
+        "tax & accounting",
+        "assurance",
+        "business advisory",
+        "business valuation",
+        "mergers & acquisitions support",
+        "succession planning",
+        "fractional CFO services",
+        "wealth management",
+        "legal",
+        "banking",
+        "insurance",
+        "IT services"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Haga Kommer brings together a truly unique set of services: a CPA firm, a bank, an insurance agency, and a law practice under one brand. With more than 200 professionals across the country",
+          "verified": true,
+          "source_url": "https://www.hagakommer.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Integrated business advisory solutions and proactive strategies across public accounting, business advisory, assurance, legal, banking, and wealth.",
+          "verified": true,
+          "source_url": "https://www.hagakommer.com"
+        },
+        {
+          "field": "hq",
+          "quote": "710 County Road 75 East, Suite 102 PO Box 238 St. Joseph, MN 56374",
+          "verified": true,
+          "source_url": "https://www.hagakommer.com/st-joseph-office"
+        },
+        {
+          "field": "headcount",
+          "quote": "With 200 team members across 15 regional offices, we deliver the scale of a top national firm with the care and accessibility of a local partner.",
+          "verified": true,
+          "source_url": "https://www.hagakommer.com/who-we-are"
+        },
+        {
+          "field": "headcount",
+          "quote": "Our 200+, nationwide-team combines hands-on experience with integrity, authenticity, and genuine care for clients.",
+          "verified": true,
+          "source_url": "https://www.hagakommer.com/who-we-are"
+        },
+        {
+          "field": "sectors",
+          "quote": "This integrated model is built for small to mid-size business owners and high-net-worth families who want proactive strategies and personalized attention.",
+          "verified": true,
+          "source_url": "https://www.hagakommer.com/who-we-are"
+        }
+      ],
+      "reasoning": "An integrated CPA/law/banking/insurance/wealth \"one-stop shop\" whose main business is tax, accounting and advisory — M&A appears only as a minor line item within business advisory, so it is not an independent investment bank or M&A advisory firm. No office is marked headquarters, so HQ rests on the first office page (St. Joseph, MN) and the firm's Minnesota concentration; 200+ staff also exceeds the 2–200 target band."
+    },
+    {
+      "name": "Nassau Street Partners",
+      "domain": "nassaustreetpartners.com",
+      "website": "https://nassaustreetpartners.com",
+      "pages": [
+        "https://www.nassaustreetpartners.com/contacts",
+        "https://www.nassaustreetpartners.com/careers",
+        "https://www.nassaustreetpartners.com",
+        "https://www.nassaustreetpartners.com/privacy-policy",
+        "https://www.nassaustreetpartners.com/transactions",
+        "https://www.nassaustreetpartners.com/who-we-are"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:state:NY",
+      "firm_type": "capital_advisory",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "capital markets advisory",
+        "private capital raising (debt and equity)",
+        "M&A and strategic advisory",
+        "strategic alternatives and capital structure",
+        "corporate advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "An independent capital advisory firm with a global network of family offices and institutional investors, committed to high-quality capital markets consulting.",
+          "verified": true,
+          "source_url": "https://www.nassaustreetpartners.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our advisory services span capital markets advisory, mergers and acquisitions, strategic alternatives and capital structure.",
+          "verified": true,
+          "source_url": "https://www.nassaustreetpartners.com/who-we-are"
+        },
+        {
+          "field": "hq",
+          "quote": "Securities are offered through Nassau Street Securities, LLC (\"Nassau Street Securities\"), an affiliated registered broker-dealer and member FINRA/SIPC located at 40 Wall Street, Suite 2910, New York, NY 10005.",
+          "verified": true,
+          "source_url": "https://www.nassaustreetpartners.com/contacts"
+        },
+        {
+          "field": "hq",
+          "quote": "NORTH AMERICA [New York](#)[San Diego](#)[Chicago](#)[Panama](#)",
+          "verified": true,
+          "source_url": "https://www.nassaustreetpartners.com/who-we-are"
+        }
+      ],
+      "reasoning": "The firm repeatedly self-describes as an \"independent capital advisory firm\" raising debt/equity (bridge loans, factoring, syndicated loans, equity raises) with M&A advisory as a secondary line, and its affiliated FINRA broker-dealer is based at 40 Wall Street, New York, NY — the first-listed and principal US location. No explicit headcount is stated and the team page is truncated, so headcount is left null."
+    },
+    {
+      "name": "Fjell Capital",
+      "domain": "fjellcapital.com",
+      "website": "https://fjellcapital.com",
+      "pages": [
+        "https://www.fjellcapital.com/about",
+        "https://www.fjellcapital.com",
+        "https://www.fjellcapital.com/locations/north-dakota/fargo",
+        "https://www.fjellcapital.com/resources/oil-leads-energy-stocks-higher",
+        "https://www.fjellcapital.com/resources/stocks-one-year-after-fed-started-hiking",
+        "https://www.fjellcapital.com/resources/oracle-s-comeback-and-what-it-means-for-investors"
+      ],
+      "status": "rejected",
+      "reason": "type:hedge_fund_or_asset_manager",
+      "firm_type": "hedge_fund_or_asset_manager",
+      "hq_city": "Fargo",
+      "hq_state": "ND",
+      "hq_country": "US",
+      "headcount": "3-?",
+      "sectors": [],
+      "services": [
+        "wealth management",
+        "financial planning",
+        "portfolio management and trading",
+        "retirement income design",
+        "tax strategy coordination",
+        "estate and beneficiary coordination"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Fjell Capital LLC is an independent, employee-owned registered investment adviser providing wealth management and financial planning to high-net-worth families and business owners from our downtown Fargo office.",
+          "verified": true,
+          "source_url": "https://www.fjellcapital.com/locations/north-dakota/fargo"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Portfolio management and trading",
+          "verified": true,
+          "source_url": "https://www.fjellcapital.com"
+        },
+        {
+          "field": "hq",
+          "quote": "27 10th Street North. Fargo, ND 58102",
+          "verified": true,
+          "source_url": "https://www.fjellcapital.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "Our physical office is in downtown Fargo.",
+          "verified": true,
+          "source_url": "https://www.fjellcapital.com/locations/north-dakota/fargo"
+        },
+        {
+          "field": "headcount",
+          "quote": "Tom Stadum\nFounder · Wealth Advisor",
+          "verified": true,
+          "source_url": "https://www.fjellcapital.com/locations/north-dakota/fargo"
+        },
+        {
+          "field": "headcount",
+          "quote": "Jacob Radke\nPartner · Wealth Advisor",
+          "verified": true,
+          "source_url": "https://www.fjellcapital.com/locations/north-dakota/fargo"
+        },
+        {
+          "field": "headcount",
+          "quote": "Dan Schuster, CFP®, CEPA®, CRPC®\nPartner · Wealth Advisor",
+          "verified": true,
+          "source_url": "https://www.fjellcapital.com/locations/north-dakota/fargo"
+        }
+      ],
+      "reasoning": "Fjell is an independent RIA doing wealth management, financial planning, and portfolio management for high-net-worth households and business owners — not M&A, capital raising, or restructuring advisory — so it does not qualify for the boutique investment bank / advisory target; the nearest bucket is asset manager. HQ is clearly downtown Fargo, ND; only three team members are countable on the Fargo team page."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 1495.5,
+    "model_calls": 27,
+    "tokens_input": 321094,
+    "tokens_output": 32091,
+    "tokens_total": 353185,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 293486,
+        "output": 17524,
+        "calls": 21
+      },
+      "judge": {
+        "input": 27608,
+        "output": 14567,
+        "calls": 6
+      }
+    },
+    "tool_calls": 35,
+    "searches": 15,
+    "page_reads": 12,
+    "qualify_calls": 8,
+    "tavily_credits_estimated": 33
+  },
+  "shortfall": "0 of 2 firms verified; stopped because model_finished; 7 checked firms did not pass, 0 checks failed with errors"
+}

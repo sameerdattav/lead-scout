@@ -1,0 +1,503 @@
+{
+  "run_id": "ny-any-3",
+  "input_id": "ny-any-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "MidCap Advisors",
+      "domain": "midcapadvisors.com",
+      "website": "https://midcapadvisors.com",
+      "pages": [
+        "https://midcapadvisors.com/contact-us",
+        "https://midcapadvisors.com/about-us",
+        "https://midcapadvisors.com/our-team",
+        "https://midcapadvisors.com/transactions",
+        "https://midcapadvisors.com/industrie/education",
+        "https://midcapadvisors.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "25-25",
+      "sectors": [
+        "Insurance",
+        "Retirement & Wealth Advisory",
+        "Healthcare",
+        "Industrials & Services",
+        "Education"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "M&A advisory",
+        "diligence and consulting",
+        "direct investing"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "MidCap Advisors is a boutique investment banking firm built on the principle that true guidance comes from experience.",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "### New York\n\n675 Third Avenue, 28th Floor New York, NY 10017",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/contact-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "### 25\n\n[Team members](https://midcapadvisors.com/our-team/)",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "industries including insurance, retirement and wealth advisory, healthcare, industrials and services, and education",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        }
+      ],
+      "reasoning": "The firm explicitly describes itself as a boutique investment banking firm doing M&A advisory, diligence/consulting, and direct investing for lower middle-market clients. Two offices listed; first listed (New York, NY) used as principal office, and \"25 Team members\" is stated on the About page."
+    },
+    {
+      "name": "Oberon Securities, LLC",
+      "domain": "oberonsecurities.com",
+      "website": "https://oberonsecurities.com",
+      "pages": [
+        "https://oberonsecurities.com/about-us",
+        "https://oberonsecurities.com/team",
+        "https://oberonsecurities.com",
+        "http://oberonsecurities.com/wp-content/uploads/2020/07/OberonNewsletter-December2017.pdf",
+        "https://oberonsecurities.com/industries",
+        "https://oberonsecurities.com/wp-content/uploads/2020/07/OberonNewsletter-April2018.pdf"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "70-?",
+      "sectors": [
+        "Aerospace, Defense, Government & Security",
+        "Business Services",
+        "Consumer & Retail",
+        "Financial Services",
+        "FinTech",
+        "Technology",
+        "Healthcare",
+        "Industrials"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "equity financing (capital raising)",
+        "debt financing (capital raising)",
+        "restructuring / distressed advisory",
+        "valuation, fairness opinions, expert testimony"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "to become the “go to” investment bank for middle market businesses – capable of closing exceptional M&A and financing transactions",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Oberon provides (i) sell-side advisory services to middle market business owners seeking a sale transaction or other liquidity event; and (ii) buy-side advisory services to businesses seeking growth through acquisition.",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "bringing together approximately 70 seasoned professionals in our offices in the heart of New York City",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "With 70+ senior people (and growing rapidly), Oberon is based in NYC",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Oberon Securities, LLC\n445 Park Avenue\nSuite 4B\nNew York, NY 10022",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Aerospace, Defense, Government & Security",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "Business Services",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Consumer & Retail",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "advising financial institutions, fintech companies, asset managers, and specialty finance platforms",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "extensive experience across technology, business services, healthcare, and industrials",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/team"
+        }
+      ],
+      "reasoning": "Independent, FINRA/SIPC-member middle-market investment bank founded in 2001, headquartered at 445 Park Avenue in New York City, providing sell-side and buy-side M&A, equity and debt capital raising, and restructuring/valuation advisory with approximately 70 professionals."
+    },
+    {
+      "name": "Bradley Woods & Co.",
+      "domain": "bradleywoods.com",
+      "website": "https://bradleywoods.com",
+      "pages": [
+        "https://bradleywoods.com/about-us-1",
+        "https://bradleywoods.com/management-team-1",
+        "https://bradleywoods.com/team-1",
+        "https://bradleywoods.com/middle-market-m-and-a-advisory-firms",
+        "https://bradleywoods.com/middle-market-investment-bank",
+        "https://bradleywoods.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "5-5",
+      "sectors": [
+        "Healthcare",
+        "Technology",
+        "Cannabis",
+        "Energy",
+        "Retail & Consumer",
+        "Media & Entertainment",
+        "Financial Services"
+      ],
+      "services": [
+        "Middle market M&A advisory",
+        "Capital raising (public and private)",
+        "Equity research"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Bradley Woods & Co. is a boutique investment banking firm founded in 1970, proudly one of the oldest firms on Wall Street today.",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/about-us-1"
+        },
+        {
+          "field": "hq",
+          "quote": "BRADLEY WOODS & CO. LTD.\n711 3rd Avenue, Suite 1802\nNew York, NY 10017",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/middle-market-m-and-a-advisory-firms"
+        },
+        {
+          "field": "headcount",
+          "quote": "Daniel RippPresident",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/management-team-1"
+        },
+        {
+          "field": "headcount",
+          "quote": "Brian YeeChief Operating Officer",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/management-team-1"
+        },
+        {
+          "field": "headcount",
+          "quote": "Howard Fischer",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/team-1"
+        },
+        {
+          "field": "headcount",
+          "quote": "Dana Levy-Germain",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/team-1"
+        },
+        {
+          "field": "headcount",
+          "quote": "Peter Rosenberg",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/team-1"
+        },
+        {
+          "field": "sectors",
+          "quote": "serves as one of Bradley Woods' lead healthcare investment bankers",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/team-1"
+        },
+        {
+          "field": "sectors",
+          "quote": "middle market technology investment bank",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/middle-market-m-and-a-advisory-firms"
+        },
+        {
+          "field": "sectors",
+          "quote": "advises companies in the cannabis industry",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/team-1"
+        },
+        {
+          "field": "sectors",
+          "quote": "expertise in the energy sector",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/management-team-1"
+        },
+        {
+          "field": "sectors",
+          "quote": "retail, media and entertainment, financial services, and energy",
+          "verified": true,
+          "source_url": "https://bradleywoods.com/team-1"
+        }
+      ],
+      "reasoning": "The site repeatedly describes the firm as a boutique investment banking firm founded in 1970, focused on middle market M&A and capital raising, with offices shown in New York, NY (first listed address: 711 3rd Avenue). Headcount is derived by counting the five named members on the management/team pages; the team page appears truncated, so the true team may be slightly larger."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Stifel (torreya.com – Healthcare Investment Banking Group)",
+      "domain": "torreya.com",
+      "website": "https://torreya.com",
+      "pages": [
+        "https://torreya.com/team/bio.php?person=opler",
+        "https://torreya.com/publications/publications.php",
+        "https://torreya.com/publications/pharma-1000-report-update-torreya-2021-11-18.pdf",
+        "https://torreya.com/publications/pharma1000-intro-presentation-sep2020.pdf",
+        "https://torreya.com/publications/torreya-creating-value-through-china-partnering-oct2018.pdf",
+        "https://torreya.com"
+      ],
+      "status": "rejected",
+      "reason": "large_bank_denylist:stifel",
+      "firm_type": "bulge_bracket_or_large_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "healthcare",
+        "biopharma",
+        "healthcare services",
+        "healthcare technology",
+        "medtech",
+        "life science tools & diagnostics"
+      ],
+      "services": [
+        "M&A advisory",
+        "equity capital markets (IPOs, follow-ons, convertibles)",
+        "debt capital markets",
+        "private capital markets (SPACs, 144A)",
+        "activism defense",
+        "restructuring"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We offer equity and debt capital markets services, including book running leading IPOs, follow-ons, and convertible note issuances.",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Stifel’s Global Healthcare Investment Banking Group is comprised of 47 professionals covering all segments of the healthcare industry.",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        },
+        {
+          "field": "hq",
+          "quote": "The team, located in New York, San Francisco, London, Toronto, and Montreal",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        },
+        {
+          "field": "sectors",
+          "quote": "A full-service healthcare investment banking practice offering a best-in-class combination of deep sector knowledge, strong industry relationships, and broad product expertise.",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        }
+      ],
+      "reasoning": "torreya.com now serves content entirely describing Stifel's Global Healthcare Investment Banking Group (cookie/disclosure links to stifel.com, logo STF), a full-service investment banking division of a large national bank — not an independent boutique. No firm-wide HQ or total headcount is stated; New York is taken as the first-listed office of the group, and the stated '47 professionals' refers only to the healthcare group, not the whole firm. Does not qualify for the boutique advisory lead list."
+    },
+    {
+      "name": "EC Mergers & Acquisitions",
+      "domain": "ecm-ma.com",
+      "website": "https://ecm-ma.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Messier Partners",
+      "domain": "messierpartners.com",
+      "website": "https://messierpartners.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    }
+  ],
+  "surplus": [
+    {
+      "name": "Edgemont Partners",
+      "domain": "edgemont.com",
+      "website": "https://edgemont.com",
+      "pages": [
+        "https://www.edgemont.com/contact",
+        "https://www.edgemont.com/team/taylor-gillan",
+        "https://www.edgemont.com/team/david-blume",
+        "https://www.edgemont.com/team",
+        "https://www.edgemont.com/news/edgemont-partners-advises-ridgemont-equity-partners-on-its-acquisition-of-agape-care-group",
+        "https://www.edgemont.com/news/edgemont-partners-advises-blue-sea-capital-on-its-partnership-with-simko-specialty-dental"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "22-?",
+      "sectors": [
+        "Healthcare",
+        "Healthcare Technology",
+        "Healthcare Services",
+        "Post-acute Care",
+        "Pharmaceutical Services & Technology",
+        "Diagnostics & Life Science Tools",
+        "Specialty Dental / Clinical Services"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising",
+        "financial advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "a premier healthcare investment bank and a leading M&A and capital raising advisor exclusively serving healthcare companies",
+          "verified": true,
+          "source_url": "https://www.edgemont.com/news/edgemont-partners-advises-ridgemont-equity-partners-on-its-acquisition-of-agape-care-group"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Edgemont ranks among the most active and best-performing independent healthcare M&A and financial advisors in the U.S.",
+          "verified": true,
+          "source_url": "https://www.edgemont.com/news/edgemont-partners-advises-ridgemont-equity-partners-on-its-acquisition-of-agape-care-group"
+        },
+        {
+          "field": "hq",
+          "quote": "787 Seventh Avenue",
+          "verified": true,
+          "source_url": "https://www.edgemont.com/contact"
+        },
+        {
+          "field": "hq",
+          "quote": "New York, NY 10019",
+          "verified": true,
+          "source_url": "https://www.edgemont.com/contact"
+        },
+        {
+          "field": "headcount",
+          "quote": "#### Matthew Amendola\n\nAnalyst",
+          "verified": true,
+          "source_url": "https://www.edgemont.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "#### Aubrey Lair\n\nExecutive Assistant",
+          "verified": true,
+          "source_url": "https://www.edgemont.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "exclusively serving healthcare companies",
+          "verified": true,
+          "source_url": "https://www.edgemont.com/news/edgemont-partners-advises-ridgemont-equity-partners-on-its-acquisition-of-agape-care-group"
+        },
+        {
+          "field": "sectors",
+          "quote": "Pharmaceutical Services & Technology, Diagnostics & Life Science Tools",
+          "verified": true,
+          "source_url": "https://www.edgemont.com/team/david-blume"
+        },
+        {
+          "field": "sectors",
+          "quote": "lead its Healthcare Technology coverage",
+          "verified": true,
+          "source_url": "https://www.edgemont.com/team/taylor-gillan"
+        }
+      ],
+      "reasoning": "Pages describe Edgemont as an independent healthcare investment bank and M&A/capital raising advisor, headquartered in New York, NY; the team page shows 22+ members (listing truncated), fitting the boutique IB profile with high confidence."
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "seconds": 339.1,
+    "model_calls": 9,
+    "tokens_input": 34956,
+    "tokens_output": 11654,
+    "tokens_total": 46610,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 8689,
+        "output": 1229,
+        "calls": 4
+      },
+      "judge": {
+        "input": 26267,
+        "output": 10425,
+        "calls": 5
+      }
+    },
+    "tool_calls": 10,
+    "searches": 2,
+    "page_reads": 1,
+    "qualify_calls": 7,
+    "tavily_credits_estimated": 12
+  }
+}

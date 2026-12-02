@@ -1,0 +1,918 @@
+{
+  "run_id": "ny-small-3",
+  "input_id": "ny-small-3",
+  "status": "partial",
+  "stop_reason": "model_finished",
+  "finish_reason": "Only one firm reached \"qualified\" status (Bentley Associates, NY boutique investment bank, 21-24 headcount) and the qualify_firm budget (15 calls) is fully used, so further searching cannot add firms.",
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 25,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 1,
+  "firms": [
+    {
+      "name": "Bentley Associates L.P.",
+      "domain": "bentleylp.com",
+      "website": "https://bentleylp.com",
+      "pages": [
+        "https://www.bentleylp.com/team/managing-directors",
+        "https://www.bentleylp.com",
+        "https://www.bentleylp.com/careers/managing-directors",
+        "http://www.bentleylp.com/wp-content/uploads/2023/10/Summary-of-Selected-Consumer-Sector-Credentials-and-Bio-for-John-B.-Phillips.pdf",
+        "http://www.bentleylp.com/whyhirebentley",
+        "http://www.bentleylp.com/wp-content/uploads/2017/07/Speakers-_Institutional-_Sources.pdf"
+      ],
+      "given_domain": "bentleylp.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "21-24",
+      "sectors": [
+        "building materials & services",
+        "business services",
+        "consumer/retail",
+        "financial services",
+        "gaming/casinos",
+        "health care",
+        "industrial/distribution",
+        "media/communications",
+        "power/energy",
+        "real estate/lodging",
+        "technology/internet/software",
+        "travel/leisure",
+        "pet food & products",
+        "food & beverage"
+      ],
+      "services": [
+        "M&A advisory (mergers, acquisitions, divestitures)",
+        "private placements",
+        "capital raising (debt and equity)",
+        "fund raising for funds"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Bentley Associates L.P. is comprised of Managing Director investment bankers providing a full array of services to middle market and growth companies. Founded in 1990",
+          "verified": true,
+          "source_url": "https://www.bentleylp.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "The M&A Advisor has selected Bentley as the winner for “Boutique Investment Banking Firm of the Year”",
+          "verified": true,
+          "source_url": "http://www.bentleylp.com/whyhirebentley"
+        },
+        {
+          "field": "hq",
+          "quote": "437 Madison Avenue, 24th Floor\n New York, NY 10022",
+          "verified": true,
+          "source_url": "https://www.bentleylp.com/careers/managing-directors"
+        },
+        {
+          "field": "headcount",
+          "quote": "With 24 senior level investment bankers, Bentley has assembled the “critical mass” of experienced professionals to meet the needs of our clients.",
+          "verified": true,
+          "source_url": "https://www.bentleylp.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "With specialists in building materials & services, business services, consumer/retail, financial services, gaming/casinos, health care, industrial/distribution, media/communications, power/energy, real estate/lodging, technology/internet/software, and travel/leisure",
+          "verified": true,
+          "source_url": "http://www.bentleylp.com/whyhirebentley"
+        }
+      ],
+      "reasoning": "Independent middle-market investment bank founded in 1990 (explicitly called a boutique investment bank, winner of \"Boutique Investment Banking Firm of the Year\"), offering M&A, private placements and capital raising; headquartered in New York City with 21 MDs listed on the team page and the site stating 23-24 senior professionals."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Oaklins DeSilva+Phillips",
+      "domain": "desilvaphillips.com",
+      "website": "https://desilvaphillips.com",
+      "pages": [
+        "https://www.desilvaphillips.com",
+        "http://www.desilvaphillips.com"
+      ],
+      "given_domain": "desilvaphillips.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_unknown_for_size_limit",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "technology",
+        "media",
+        "marketing"
+      ],
+      "services": [
+        "M&A advisory",
+        "corporate finance"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We are investment bankers for technology, media and marketing companies. For nearly three decades we have helped our clients unlock billions of dollars in value through M&A.",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our TMT team in New York provides M&A and corporate finance services to technology, media and marketing companies.",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Our TMT team in New York provides M&A and corporate finance services to technology, media and marketing companies.",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "technology, media and marketing companies",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        }
+      ],
+      "reasoning": "An independent TMT-focused investment bank in New York providing M&A and corporate finance services; it is the New York member of the Oaklins mid-market network rather than a large bank division, fitting the boutique investment bank profile. Headcount is not stated on the pages."
+    },
+    {
+      "name": "Oberon Securities",
+      "domain": "oberonsecurities.com",
+      "website": "https://oberonsecurities.com",
+      "pages": [
+        "https://oberonsecurities.com/about-us",
+        "https://oberonsecurities.com/team",
+        "https://oberonsecurities.com/careers",
+        "https://oberonsecurities.com/services",
+        "https://oberonsecurities.com/industries",
+        "http://oberonsecurities.com/wp-content/uploads/2020/07/OberonNewsletter-May2019.pdf"
+      ],
+      "given_domain": "oberonsecurities.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_70_over_25",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "70-70",
+      "sectors": [
+        "Aerospace, Defense & Government",
+        "Business Services",
+        "Consumer & Retail",
+        "Technology",
+        "Healthcare",
+        "Industrials",
+        "Financial Services"
+      ],
+      "services": [
+        "Sell-side M&A advisory",
+        "Buy-side M&A advisory",
+        "Equity financing / private placements",
+        "Debt financing",
+        "Strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "to become the “go to” investment bank for middle market businesses – capable of closing exceptional M&A and financing transactions",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Oberon is one of the largest New York City based mid-market investment banking firms",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "approximately 70 seasoned professionals in our offices in the heart of New York City",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "New York City based mid-market investment banking firms",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "bringing together approximately 70 seasoned professionals in our offices",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "stimulates our 70+ person staff to work collaboratively",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/careers"
+        },
+        {
+          "field": "sectors",
+          "quote": "Aerospace, Defense, Government & Security",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "Business Services",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Consumer & Retail",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "With extensive experience across technology, business services, healthcare, and industrials",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "advising financial institutions, fintech companies, asset managers, and specialty finance platforms",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/team"
+        }
+      ],
+      "reasoning": "Independent, NYC-based middle market investment bank founded in 2001 offering sell-side/buy-side M&A plus equity and debt financing; ~70 professionals fits the boutique definition (up to a few hundred staff). Type and location are stated unambiguously on its own pages."
+    },
+    {
+      "name": "Akin Bay",
+      "domain": "akinbay.com",
+      "website": "https://akinbay.com",
+      "pages": [
+        "https://www.akinbay.com/contact-us",
+        "https://www.akinbay.com/our-team",
+        "https://akinbay.com/history",
+        "https://www.akinbay.com/historic-transactions?page=5",
+        "https://akinbay.com/transactions",
+        "https://akinbay.com/news"
+      ],
+      "given_domain": "akinbay.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_unknown_for_size_limit",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "2-2",
+      "sectors": [],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "debt financing / placement agent",
+        "financial advisory and strategic review"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "with the goal of providing superior, customized, client specific investment banking services to publicly held, private and family owned middle market companies",
+          "verified": true,
+          "source_url": "https://akinbay.com/history"
+        },
+        {
+          "field": "firm_type",
+          "quote": "INVESTMENT BANKING - CORPORATE FINANCE - M&A",
+          "verified": true,
+          "source_url": "https://akinbay.com/transactions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Member: FINRA & SIPC",
+          "verified": false,
+          "source_url": "https://akinbay.com/transactions",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "hq",
+          "quote": "New York Office 780 Third Ave, 32nd Floor New York, NY 10017 USA",
+          "verified": true,
+          "source_url": "https://www.akinbay.com/contact-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "James B. RybakoffPresident and CEO",
+          "verified": false,
+          "source_url": "https://www.akinbay.com/our-team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Mr. Moore is an Associate at Akin Bay and is primarily focused on financial analysis, modeling, and new deal origination",
+          "verified": false,
+          "source_url": "https://www.akinbay.com/our-team",
+          "guard": "gives no number"
+        }
+      ],
+      "reasoning": "Independent FINRA/SIPC-member investment bank providing M&A and corporate finance services to middle market companies, with sell-side/buy-side advisory and placement agent deals shown in its transaction pages. Only one office is listed (New York, NY), and the team page shows just two members."
+    },
+    {
+      "name": "MidCap Advisors",
+      "domain": "midcapadvisors.com",
+      "website": "https://midcapadvisors.com",
+      "pages": [
+        "https://midcapadvisors.com/our-team/michael-j-fitzgerald",
+        "https://midcapadvisors.com/about-us",
+        "https://midcapadvisors.com/service/sell-side-advisory",
+        "https://midcapadvisors.com/industrie/education",
+        "https://midcapadvisors.com/industrie/industrials-services",
+        "https://midcapadvisors.com"
+      ],
+      "given_domain": "midcapadvisors.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "25-25",
+      "sectors": [
+        "Insurance",
+        "Retirement & Wealth Advisory",
+        "Healthcare",
+        "Industrials & Services",
+        "Education"
+      ],
+      "services": [
+        "Sell-side M&A advisory",
+        "M&A advisory",
+        "Diligence and consulting",
+        "Direct investing"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "MidCap Advisors is a boutique investment banking firm built on the principle that true guidance comes from experience.",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We are one of the few firms that unite three disciplines under one roof-M&A advisory, diligence and consulting, and direct investing.",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "* New York, NY",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "headcount",
+          "quote": "### 25",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "headcount",
+          "quote": "Team members",
+          "verified": false,
+          "source_url": "https://midcapadvisors.com/about-us",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "industries including insurance, retirement and wealth advisory, healthcare, industrials and services, and education",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        }
+      ],
+      "reasoning": "The About Us page explicitly calls MidCap Advisors \"a boutique investment banking firm\" with M&A advisory, diligence/consulting and direct investing under one roof, and advisory is clearly the main line. Headcount of 25 is stated in the Fast facts. No explicit headquarters page; New York is taken from a Managing Director's listed office, so location confidence is medium."
+    },
+    {
+      "name": "Pickwick Capital Partners",
+      "domain": "pickwickcapitalpartners.com",
+      "website": "https://pickwickcapitalpartners.com",
+      "pages": [
+        "https://www.pickwickcapitalpartners.com/chaperoning",
+        "https://www.pickwickcapitalpartners.com/richard-vinci.html",
+        "https://www.pickwickcapitalpartners.com/capabilities",
+        "https://www.pickwickcapitalpartners.com/overview.html",
+        "https://www.pickwickcapitalpartners.com/join-us",
+        "https://pickwickcapitalpartners.com/join-us.html"
+      ],
+      "given_domain": "pickwickcapitalpartners.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Life Sciences",
+        "Consumer & Industrial",
+        "Private Markets"
+      ],
+      "services": [
+        "M&A advisory (sell-side focused)",
+        "private placements / capital raising",
+        "fund placement (fundraising for institutions)",
+        "chaperoning services for foreign broker-dealers under SEC Rule 15a-6",
+        "board and shareholder advisory (restructuring, change in control)"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "join a regional investment banking and fund placement boutique or build your own practice with our platform's support",
+          "verified": true,
+          "source_url": "https://www.pickwickcapitalpartners.com/join-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Pickwick advises corporate clients through the multiple stages of an M&A transaction",
+          "verified": true,
+          "source_url": "https://www.pickwickcapitalpartners.com/capabilities"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our professionals are capable of connecting our clients with the appropriate capital sources within the firm's network of family offices, hedge funds, venture capital funds and other institutional investors",
+          "verified": true,
+          "source_url": "https://www.pickwickcapitalpartners.com/capabilities"
+        },
+        {
+          "field": "hq",
+          "quote": "He has been a FINRA-registered representative with Pickwick Capital Partners since 2013",
+          "verified": false,
+          "source_url": "https://www.pickwickcapitalpartners.com/richard-vinci.html",
+          "guard": "describes a person, not the firm's office"
+        },
+        {
+          "field": "sectors",
+          "quote": "including the Life Sciences and Consumer & Industrial sectors",
+          "verified": true,
+          "source_url": "https://www.pickwickcapitalpartners.com/richard-vinci.html"
+        }
+      ],
+      "reasoning": "Independent FINRA-registered investment banking and fund placement boutique (est. 2007) offering M&A, private placements, fund placement, Rule 15a-6 chaperoning and board advisory; the pages clearly establish the type and a US regulatory nexus, but no office address is shown, so city/state and headcount are null and confidence is medium."
+    },
+    {
+      "name": "Blackcomb Advisors LLC",
+      "domain": "blackcombadvisors.com",
+      "website": "https://blackcombadvisors.com",
+      "pages": [
+        "http://www.blackcombadvisors.com/people.html"
+      ],
+      "given_domain": "blackcombadvisors.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "type:other_or_unclear",
+      "firm_type": "other_or_unclear",
+      "hq_city": null,
+      "hq_state": null,
+      "hq_country": null,
+      "headcount": null,
+      "sectors": [
+        "biotech",
+        "pharma",
+        "med tech",
+        "drug delivery",
+        "HCIT"
+      ],
+      "services": [],
+      "confidence": "low",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Stonebanks, Founder and Managing Partner**  Twenty-five years of executive operational and investment experience in biotech, pharma, med tech, drug delivery & HCIT, including executive management, fund and deal structuring, negotiating, domestic & global marketing, L&A, finance, sales, venture capital investing & senior advisory.",
+          "verified": true,
+          "source_url": "http://www.blackcombadvisors.com/people.html"
+        },
+        {
+          "field": "sectors",
+          "quote": "biotech, pharma, med tech, drug delivery & HCIT",
+          "verified": true,
+          "source_url": "http://www.blackcombadvisors.com/people.html"
+        }
+      ],
+      "reasoning": "The only page provided is a people page with the founder's bio; the firm's services, headquarters, and headcount are never stated. The founder's life-sciences deal-making and venture background suggests a life-sciences advisory or investing shop, but the firm's actual business line is not explicit on the page."
+    },
+    {
+      "name": "Brocair Partners LLC",
+      "domain": "brocair.com",
+      "website": "https://brocair.com",
+      "pages": [
+        "https://www.brocair.com",
+        "https://www.brocair.com/pdfs/Brocair_Partners_CaseStudies_UDG_KnowledgePoint360.pdf",
+        "http://www.brocair.com?p=cheap-sumycin-250mg-tetracycline-over-the-counter",
+        "https://www.brocair.com?p=1118",
+        "https://www.brocair.com?cat=8",
+        "https://www.brocair.com?page_id=178",
+        "https://brocair.com"
+      ],
+      "given_domain": "brocair.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_unknown_for_size_limit",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "healthcare",
+        "wellness",
+        "pharmaceuticals"
+      ],
+      "services": [
+        "mergers & acquisitions",
+        "corporate finance",
+        "strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Brocair Partners LLC. Healthcare Investment",
+          "verified": true,
+          "source_url": "https://www.brocair.com/pdfs/Brocair_Partners_CaseStudies_UDG_KnowledgePoint360.pdf"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We provide mergers & acquisitions, corporate finance, and strategic advisory services to companies worldwide.",
+          "verified": true,
+          "source_url": "https://www.brocair.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Building & Lower Manhattan, New York.",
+          "verified": true,
+          "source_url": "https://www.brocair.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Brocair Partners provides financial advice to businesses serving the healthcare, wellness, and pharmaceutical industries.",
+          "verified": true,
+          "source_url": "https://brocair.com"
+        }
+      ],
+      "reasoning": "Independent advisory firm (\"Brocair Partners LLC. Healthcare Investment\") offering M&A, corporate finance and strategic advisory for healthcare businesses since 2004; located in Lower Manhattan, New York. No headcount information on the provided pages."
+    },
+    {
+      "name": "Allomet Partners",
+      "domain": "allomet.com",
+      "website": "https://allomet.com",
+      "pages": [
+        "https://allomet.com"
+      ],
+      "given_domain": "allomet.com",
+      "domain_source": "given_no_content_lookup_failed",
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Brock Capital Group",
+      "domain": "brockcapital.com",
+      "website": "https://brockcapital.com",
+      "pages": [
+        "https://brockcapital.com/about-brock",
+        "https://brockcapital.com/category/our-team/practices/investment-banking",
+        "https://brockcapital.com/category/our-team/industries/health-care",
+        "https://brockcapital.com/news",
+        "https://brockcapital.com/category/news",
+        "https://brockcapital.com/meet-our-experts"
+      ],
+      "given_domain": "brockcapital.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Real Estate",
+        "Health Care"
+      ],
+      "services": [
+        "investment banking",
+        "capital markets",
+        "mergers & acquisitions",
+        "corporate advisory",
+        "M&A consulting",
+        "fiduciary services"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Brock Capital Group* offers investment banking, advisory and fiduciary services on a broad variety of matters at the most senior level.",
+          "verified": true,
+          "source_url": "https://brockcapital.com/about-brock"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Investment banker, head of Mergers and Acquisitions and private equity.",
+          "verified": true,
+          "source_url": "https://brockcapital.com/category/our-team/practices/investment-banking"
+        },
+        {
+          "field": "sectors",
+          "quote": "###### Real Estate",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "###### Health Care",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "firm_type",
+          "quote": "We believe middle market businesses rarely have direct access to the level of knowledge and experience we provide.",
+          "verified": false,
+          "source_url": "https://brockcapital.com/about-brock",
+          "guard": "has no banking or advisory term"
+        }
+      ],
+      "reasoning": "The pages describe an independent firm offering investment banking (capital markets, M&A, real estate), corporate advisory and fiduciary services to middle-market clients, with a small senior-partner structure — a boutique investment bank. However, the provided pages do not state a headquarters location or an explicit headcount, so those fields are null and overall confidence is medium."
+    },
+    {
+      "name": "Daroth Capital LLC",
+      "domain": "daroth.com",
+      "website": "https://daroth.com",
+      "pages": [
+        "https://www.daroth.com/team",
+        "https://www.daroth.com/blank-3",
+        "https://www.daroth.com",
+        "https://www.daroth.com/blank-1",
+        "https://www.daroth.com/blank-2",
+        "https://www.daroth.com/legal-disclosures-privacy-policy"
+      ],
+      "given_domain": "daroth.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_unknown_for_size_limit",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "1-1",
+      "sectors": [
+        "Business Services",
+        "Building Products",
+        "Consumer Products and Retail",
+        "Education",
+        "Energy",
+        "Financial Services",
+        "Healthcare",
+        "Manufacturing",
+        "Media and Entertainment",
+        "Metals & Mining",
+        "Paper and Packaging",
+        "Real Estate",
+        "Restaurants / Franchising",
+        "Security",
+        "Software",
+        "Staffing",
+        "Technology",
+        "Telecom / Communications"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising",
+        "restructuring advisory",
+        "fairness opinions",
+        "leveraged/management buyouts",
+        "ESOP advisory",
+        "cross-border advisory",
+        "takeover defense and proxy contests",
+        "strategic consulting"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Daroth Capital LLC, a New York-based firm, provides consulting and investment performance monitoring services for our clients",
+          "verified": true,
+          "source_url": "https://www.daroth.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "East Wind advisory services include mergers and acquisitions, restructurings, leveraged buyouts (LBOs) and fairness opinions in addition to strategic financial advice.",
+          "verified": true,
+          "source_url": "https://www.daroth.com/blank-1"
+        },
+        {
+          "field": "hq",
+          "quote": "810 Seventh Avenue, 35th Floor New York, New York 10019",
+          "verified": true,
+          "source_url": "https://www.daroth.com/blank-3"
+        },
+        {
+          "field": "headcount",
+          "quote": "Peter Rothschild\n\n###### CEO and Managing Member",
+          "verified": false,
+          "source_url": "https://www.daroth.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "East Wind target clients are middle market companies in a range of industries including:",
+          "verified": true,
+          "source_url": "https://www.daroth.com/blank-1"
+        }
+      ],
+      "reasoning": "Independent New York advisory boutique whose deal work (M&A, capital raising, restructurings, fairness opinions) is executed through its affiliated broker-dealer East Wind Securities; the site calls Daroth's own line \"consulting and investment performance monitoring,\" and the team page lists only CEO Peter Rothschild, so type is medium confidence."
+    },
+    {
+      "name": "Ashir Capital",
+      "domain": "ashircapital.com",
+      "website": "https://ashircapital.com",
+      "pages": [],
+      "given_domain": "ashircapital.com",
+      "domain_source": "given_no_content_lookup_failed",
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Coady Diemar Partners",
+      "domain": "coadydiemar.com",
+      "website": "https://coadydiemar.com",
+      "pages": [
+        "https://www.coadydiemar.com/about",
+        "https://www.coadydiemar.com/news",
+        "https://www.coadydiemar.com/services",
+        "https://www.coadydiemar.com/copy-of-news-1",
+        "https://www.coadydiemar.com/leadership",
+        "https://www.coadydiemar.com"
+      ],
+      "given_domain": "coadydiemar.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "power",
+        "renewables",
+        "healthcare",
+        "industrials",
+        "business services",
+        "software"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "divestitures",
+        "capital raising (private equity, debt and hybrid securities)",
+        "strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Coady Diemar Partners is a boutique investment bank that provides M&A, strategic and financial advisory, and private capital market services",
+          "verified": true,
+          "source_url": "https://www.coadydiemar.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We are wholly owned by our partners and employees",
+          "verified": false,
+          "source_url": "https://www.coadydiemar.com/about",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "sectors",
+          "quote": "Coady Diemar serves clients in select industries and sectors including power, renewables, health care, industrials, and business services and software",
+          "verified": true,
+          "source_url": "https://www.coadydiemar.com"
+        }
+      ],
+      "reasoning": "The firm explicitly describes itself as a boutique investment bank doing M&A, strategic/financial advisory and private capital raising, and is independent (wholly owned by partners and employees). The pages do not state a headquarters location or any headcount, so those fields are null."
+    },
+    {
+      "name": "Chiron Financial LLC",
+      "domain": "chironfinance.com",
+      "website": "https://chironfinance.com",
+      "pages": [
+        "https://www.chironfinance.com/team/greg-bouille",
+        "https://www.chironfinance.com/team",
+        "https://www.chironfinance.com/team/michael-miller",
+        "https://www.chironfinance.com/articles/chiron-financial-announced-as-winner-of-m-a-advisor-turnaround-awards",
+        "https://www.chironfinance.com/services/mergers-and-acquisitions",
+        "https://www.chironfinance.com/industries/manufacturing-industrials"
+      ],
+      "given_domain": "chironpartners.com",
+      "domain_source": "name_lookup",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Houston",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Agriculture",
+        "Building and Construction Products",
+        "Chemicals",
+        "Consumer/Retail",
+        "Energy (incl. oil and gas)",
+        "Healthcare",
+        "Manufacturing and Industrial",
+        "Mining & Materials",
+        "Real Estate"
+      ],
+      "services": [
+        "Raising Capital (growth or distressed businesses)",
+        "Mergers and Acquisitions advisory",
+        "Financial Advisory (incl. restructuring and refinancing)"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Chi­ron Finan­cial is a FIN­RA-reg­is­tered, mid­dle-mar­ket, glob­al invest­ment bank­ing firm",
+          "verified": true,
+          "source_url": "https://www.chironfinance.com/articles/chiron-financial-announced-as-winner-of-m-a-advisor-turnaround-awards"
+        },
+        {
+          "field": "hq",
+          "quote": "head­quar­tered in Hous­ton with offices in Dal­las, New York and Europe",
+          "verified": false,
+          "source_url": "https://www.chironfinance.com/articles/chiron-financial-announced-as-winner-of-m-a-advisor-turnaround-awards",
+          "guard": "does not name the claimed city, state or an address"
+        },
+        {
+          "field": "sectors",
+          "quote": "indus­try agnos­tic and serves a wide breadth of indus­tries includ­ing oil and gas, chem­i­cals, health­care, man­u­fac­tur­ing, agri­cul­ture, retail, build­ing prod­ucts, and real estate",
+          "verified": true,
+          "source_url": "https://www.chironfinance.com/articles/chiron-financial-announced-as-winner-of-m-a-advisor-turnaround-awards"
+        }
+      ],
+      "reasoning": "Self-described FINRA-registered, middle-market, independent investment banking firm headquartered in Houston offering capital raising, M&A and financial/restructuring advisory; no explicit headcount is stated or countable on the provided pages."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 765.6,
+    "model_calls": 25,
+    "tokens_input": 147846,
+    "tokens_output": 31531,
+    "tokens_total": 179377,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 93905,
+        "output": 8067,
+        "calls": 11
+      },
+      "judge": {
+        "input": 53941,
+        "output": 23464,
+        "calls": 14
+      }
+    },
+    "tool_calls": 26,
+    "searches": 6,
+    "page_reads": 5,
+    "qualify_calls": 15,
+    "tavily_credits_estimated": 33
+  },
+  "shortfall": "1 of 3 firms verified; stopped because model_finished; 13 checked firms did not pass, 0 checks failed with errors"
+}

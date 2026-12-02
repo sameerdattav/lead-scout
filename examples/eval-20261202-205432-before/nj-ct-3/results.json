@@ -1,0 +1,460 @@
+{
+  "run_id": "nj-ct-3",
+  "input_id": "nj-ct-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "CT",
+      "NJ"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "Chatsworth Securities LLC",
+      "domain": "chatsworthgroup.com",
+      "website": "https://chatsworthgroup.com",
+      "pages": [
+        "https://www.chatsworthgroup.com/our-team/thomas-lovell",
+        "https://www.chatsworthgroup.com/our-team/marcus-magarian",
+        "https://www.chatsworthgroup.com/our-team",
+        "https://www.chatsworthgroup.com/cds",
+        "https://www.chatsworthgroup.com/mergers-and-acquisitions",
+        "https://www.chatsworthgroup.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Greenwich",
+      "hq_state": "CT",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "technology",
+        "software/SaaS/AI",
+        "fintech",
+        "energy transition",
+        "real assets",
+        "financial services",
+        "infrastructure",
+        "cybersecurity"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "cross-border M&A",
+        "private placements",
+        "private funds advisory",
+        "rights offerings",
+        "capital raising",
+        "external corporate development / strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Chatsworth Securities is a FINRA-member, SEC-registered boutique investment bank, founded in 1996 and headquartered in Greenwich, Connecticut, advising companies, boards, sponsors, and institutional investors on mergers and acquisitions, rights offerings, private placements, and cross-border strategic transactions",
+          "verified": true,
+          "source_url": "https://www.chatsworthgroup.com"
+        },
+        {
+          "field": "hq",
+          "quote": "SEC Registered Broker-Dealer · Greenwich, CT · Est. 1996",
+          "verified": true,
+          "source_url": "https://www.chatsworthgroup.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Team members bring experience across technology, applied AI, energy transition, real assets, financial services, and institutional sectors",
+          "verified": true,
+          "source_url": "https://www.chatsworthgroup.com/our-team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Focused on software, SaaS, AI, fintech, infrastructure, cybersecurity, and technology-enabled businesses",
+          "verified": true,
+          "source_url": "https://www.chatsworthgroup.com"
+        }
+      ],
+      "reasoning": "The homepage explicitly describes the firm as a FINRA-member, SEC-registered boutique investment bank headquartered in Greenwich, Connecticut, doing M&A, private placements, and cross-border strategic transactions — squarely on target. Headcount is not stated and the team page is truncated, so no count is given."
+    },
+    {
+      "name": "Carter Morse & Goodrich",
+      "domain": "cartermorse.com",
+      "website": "https://cartermorse.com",
+      "pages": [
+        "https://www.cartermorse.com/about-us",
+        "https://www.cartermorse.com/our-team/jon-michaels",
+        "https://www.cartermorse.com/our-team/christopher-reenock",
+        "https://www.cartermorse.com/our-team",
+        "https://www.cartermorse.com/careers/vice-president-investment-banking",
+        "https://www.cartermorse.com/careers"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Southport",
+      "hq_state": "CT",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Manufacturing",
+        "Consumer",
+        "Food & Beverage",
+        "Specialized Services",
+        "HVAC"
+      ],
+      "services": [
+        "Sell-side M&A",
+        "Pre-transaction advisory",
+        "Capital raises",
+        "Acquisition services (buy-side)"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Our core focus is providing M&A advisory for founders & families pursuing their once-in-a-lifetime transaction.",
+          "verified": true,
+          "source_url": "https://www.cartermorse.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Carter Morse & Goodrich is expanding its investment banking team with the addition of a Vice President in our Southport, Connecticut office.",
+          "verified": true,
+          "source_url": "https://www.cartermorse.com/careers/vice-president-investment-banking"
+        },
+        {
+          "field": "hq",
+          "quote": "expanding its investment banking team with the addition of a Vice President in our Southport, Connecticut office",
+          "verified": true,
+          "source_url": "https://www.cartermorse.com/careers/vice-president-investment-banking"
+        },
+        {
+          "field": "sectors",
+          "quote": "Manufacturing",
+          "verified": true,
+          "source_url": "https://www.cartermorse.com/our-team/jon-michaels"
+        },
+        {
+          "field": "sectors",
+          "quote": "Consumer",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Food & Beverage",
+          "verified": true,
+          "source_url": "https://www.cartermorse.com/our-team/jon-michaels"
+        },
+        {
+          "field": "sectors",
+          "quote": "Specialized Services",
+          "verified": true,
+          "source_url": "https://www.cartermorse.com/our-team/jon-michaels"
+        },
+        {
+          "field": "sectors",
+          "quote": "HVAC",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "Independent investment banking firm whose stated core focus is sell-side M&A advisory (plus capital raises and acquisition services) for founders and family-held businesses; the only office referenced is Southport, Connecticut. No headcount is stated and team members are not countable from the provided pages."
+    },
+    {
+      "name": "M.M. Dillon & Co.",
+      "domain": "mmdillon.com",
+      "website": "https://mmdillon.com",
+      "pages": [
+        "https://www.mmdillon.com/m-m-dillon-co-serves-as-financial-advisor-to-support-a-litigation-team-representing-morgan-stanley-j-p-morgan-bear-sterns-and-credit-suisse-first-boston",
+        "https://www.mmdillon.com/team",
+        "https://www.mmdillon.com/m-m-dillon-co-serves-as-sole-financial-advisor-to-quantasol-in-its-acquisition-by-jdsu",
+        "https://www.mmdillon.com/m-m-dillon-co-serves-as-sole-financial-advisor-and-placement-agent-for-recapitalization-of-ndc-by-ami",
+        "https://www.mmdillon.com/m-m-dillon-co-serves-as-placement-agent-to-pathcentral-for-series-b-convertible-preferred-stock",
+        "https://www.mmdillon.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Greenwich",
+      "hq_state": "CT",
+      "hq_country": "US",
+      "headcount": "3-?",
+      "sectors": [
+        "Healthcare",
+        "Technology",
+        "Biotech",
+        "Biopharma",
+        "Specialty Pharma",
+        "Devices",
+        "Software",
+        "Security",
+        "Equipment"
+      ],
+      "services": [
+        "Sell-side M&A advisory",
+        "Buy-side M&A advisory",
+        "Public and private financing / capital raising",
+        "Placement agent (equity and debt)",
+        "Restructuring advisory",
+        "Litigation support / forensic financial advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "M.M. Dillon is a Leading Healthcare and Technology Focused Boutique Investment Bank",
+          "verified": true,
+          "source_url": "https://www.mmdillon.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "M.M. Dillon & Co. (formerly CRT Investment Banking LLC) is an employee owned partnership where industry and product specialists collaborate closely to provide creative, idea-driven advice and solutions to its institutional and corporate clients.",
+          "verified": true,
+          "source_url": "https://www.mmdillon.com/m-m-dillon-co-serves-as-financial-advisor-to-support-a-litigation-team-representing-morgan-stanley-j-p-morgan-bear-sterns-and-credit-suisse-first-boston"
+        },
+        {
+          "field": "hq",
+          "quote": "Founded in 2004, headquartered in Greenwich Connecticut in the heart of the majority of hedge fund investors",
+          "verified": true,
+          "source_url": "https://www.mmdillon.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "#### Michiel McCarty",
+          "verified": true,
+          "source_url": "https://www.mmdillon.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "#### George Bickerstaff",
+          "verified": true,
+          "source_url": "https://www.mmdillon.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "with a primary focus on Biotech, Biopharma, Specialty Pharma, Devices, Software, Security and Equipment",
+          "verified": true,
+          "source_url": "https://www.mmdillon.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "M.M. Dillon is a Leading Healthcare and Technology Focused Boutique Investment Bank",
+          "verified": true,
+          "source_url": "https://www.mmdillon.com"
+        }
+      ],
+      "reasoning": "Self-described employee-owned boutique investment bank headquartered in Greenwich, CT, offering M&A, financing and restructuring advisory with a healthcare/technology focus. Team page shows at least three senior members, but the page is truncated so no reliable upper bound."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "MidCap Advisors",
+      "domain": "midcapadvisors.com",
+      "website": "https://midcapadvisors.com",
+      "pages": [
+        "https://midcapadvisors.com/contact-us",
+        "https://midcapadvisors.com/about-us",
+        "https://midcapadvisors.com/our-team",
+        "https://midcapadvisors.com/transactions",
+        "https://midcapadvisors.com/industrie/education",
+        "https://midcapadvisors.com"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:state:NY",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "25-25",
+      "sectors": [
+        "insurance",
+        "retirement and wealth advisory",
+        "healthcare",
+        "industrials and services",
+        "education"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "capital raising",
+        "diligence and consulting",
+        "direct investing"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "MidCap Advisors is a boutique investment banking firm built on the principle that true guidance comes from experience.",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We are one of the few firms that unite three disciplines under one roof-M&A advisory, diligence and consulting, and direct investing.",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "675 Third Avenue, 28th Floor New York, NY 10017",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/contact-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "### 25\n\n[Team members](https://midcapadvisors.com/our-team/)",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "MidCap has advised entrepreneurs and management teams across industries including insurance, retirement and wealth advisory, healthcare, industrials and services, and education.",
+          "verified": true,
+          "source_url": "https://midcapadvisors.com/about-us"
+        }
+      ],
+      "reasoning": "The firm self-describes as a boutique investment banking firm doing M&A advisory, diligence/consulting, and some direct investing, with advisory clearly the main line. New York is the first-listed location on the contact page, and the About page states 25 team members."
+    }
+  ],
+  "surplus": [
+    {
+      "name": "The DAK Group",
+      "domain": "dakgroup.com",
+      "website": "https://dakgroup.com",
+      "pages": [
+        "https://dakgroup.com/about-us/our-team/stephen-raymond",
+        "https://dakgroup.com/about-us/our-team/alan-scharfstein",
+        "https://dakgroup.com/about-us/our-team",
+        "https://dakgroup.com/dak-opportunities/investment-banking-analyst",
+        "https://dakgroup.com/the-dak-group-adds-two-new-hires-to-meet-mid-market-ma-growth",
+        "https://dakgroup.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Ridgewood",
+      "hq_state": "NJ",
+      "hq_country": "US",
+      "headcount": "11-?",
+      "sectors": [
+        "manufacturing",
+        "distribution",
+        "health care",
+        "technology",
+        "consumer",
+        "industrials",
+        "integrated systems & live experiences"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "business succession planning",
+        "capital raising / financings",
+        "valuations and fairness opinions",
+        "restructuring advisory",
+        "strategic leadership advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The DAK Group, a boutique investment bank specializing in mergers, acquisitions and business succession planning for middle-market companies",
+          "verified": true,
+          "source_url": "https://dakgroup.com/the-dak-group-adds-two-new-hires-to-meet-mid-market-ma-growth"
+        },
+        {
+          "field": "hq",
+          "quote": "The DAK Group is headquartered in Ridgewood, NJ.",
+          "verified": true,
+          "source_url": "https://dakgroup.com/the-dak-group-adds-two-new-hires-to-meet-mid-market-ma-growth"
+        },
+        {
+          "field": "headcount",
+          "quote": "Alan Scharfstein  \nCEO",
+          "verified": true,
+          "source_url": "https://dakgroup.com/about-us/our-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Stephen Raymond  \nManaging Director",
+          "verified": true,
+          "source_url": "https://dakgroup.com/about-us/our-team/stephen-raymond"
+        },
+        {
+          "field": "headcount",
+          "quote": "Nikita Trusov  \nDir",
+          "verified": true,
+          "source_url": "https://dakgroup.com/about-us/our-team"
+        },
+        {
+          "field": "sectors",
+          "quote": "His experience spans a wide spectrum of industries such as: manufacturing, distribution, health care, and technology",
+          "verified": true,
+          "source_url": "https://dakgroup.com/about-us/our-team/stephen-raymond"
+        },
+        {
+          "field": "sectors",
+          "quote": "##### Consumer",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "##### Industrials, Manufacturing & Distribution",
+          "verified": true,
+          "source_url": "https://dakgroup.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "##### Integrated Systems & Live Experiences",
+          "verified": true,
+          "source_url": "https://dakgroup.com"
+        }
+      ],
+      "reasoning": "The firm's own press release explicitly describes it as \"a boutique investment bank\" headquartered in Ridgewood, NJ, making type and location unambiguous. The team page is truncated but shows at least 11 named professionals (CEO, five Managing Directors, five Directors), plus analysts/VPs/associates referenced in a job posting; sectors and services indicate middle-market M&A, capital raising, valuations, and restructuring work."
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "seconds": 296.6,
+    "model_calls": 9,
+    "tokens_input": 36650,
+    "tokens_output": 10109,
+    "tokens_total": 46759,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 8519,
+        "output": 843,
+        "calls": 4
+      },
+      "judge": {
+        "input": 28131,
+        "output": 9266,
+        "calls": 5
+      }
+    },
+    "tool_calls": 9,
+    "searches": 2,
+    "page_reads": 2,
+    "qualify_calls": 5,
+    "tavily_credits_estimated": 9
+  }
+}

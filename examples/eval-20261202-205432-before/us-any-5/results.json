@@ -1,0 +1,768 @@
+{
+  "run_id": "us-any-5",
+  "input_id": "us-any-5",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 5
+  },
+  "n": 5,
+  "returned": 5,
+  "firms": [
+    {
+      "name": "FOCUS Investment Banking",
+      "domain": "focusbankers.com",
+      "website": "https://focusbankers.com",
+      "pages": [
+        "https://focusbankers.com/wp-content/uploads/2021/08/FOCUS-Healthcare-and-Life-Sciences-Overview-full.pdf",
+        "https://focusbankers.com/wp-content/uploads/2024/10/Cloud-Solutions-Overview.pdf",
+        "https://focusbankers.com/wp-content/uploads/2024/10/Auto-Overview.pdf",
+        "https://focusbankers.com/wp-content/uploads/2025/06/Agribusiness-Food-Overview-1.pdf",
+        "https://focusbankers.com/wp-content/uploads/2024/10/Precision-Metalworking-Overview-1.pdf",
+        "https://focusbankers.com/wp-content/uploads/2025/04/Business-Services-Quarterly-Report-Q1-2025.pdf"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Atlanta",
+      "hq_state": "GA",
+      "hq_country": "US",
+      "headcount": "45-100",
+      "sectors": [
+        "Advanced Manufacturing",
+        "Automotive Aftermarket",
+        "Agribusiness & Food",
+        "Business Services",
+        "Consumer",
+        "Government & Defense",
+        "Industrials & Energy",
+        "Healthcare & Life Sciences",
+        "Manufacturing / Precision Metalworking",
+        "Supply Chain",
+        "Technology Services / Cloud Solutions",
+        "Telecom"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (debt and/or equity)",
+        "restructuring / distressed situations (practice-area level)"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Middle market investment bank since 1982; serving clients from $10-$300M in transaction size",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2024/10/Cloud-Solutions-Overview.pdf"
+        },
+        {
+          "field": "firm_type",
+          "quote": "FOCUS arranges debt and/or equity financing to help fuel client growth.",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2021/08/FOCUS-Healthcare-and-Life-Sciences-Overview-full.pdf"
+        },
+        {
+          "field": "hq",
+          "quote": "www.focusbankers.com | Atlanta | Los Angeles Metro | Washington, DC Metro",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2021/08/FOCUS-Healthcare-and-Life-Sciences-Overview-full.pdf"
+        },
+        {
+          "field": "headcount",
+          "quote": "With a team of over 100 banking professionals supported by senior advisors and specialists in operations, research, compliance, and marketing",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2024/10/Auto-Overview.pdf"
+        },
+        {
+          "field": "headcount",
+          "quote": "Nationwide presence with 30+ bankers and 15+ staff and advisors",
+          "verified": true,
+          "source_url": "https://focusbankers.com/wp-content/uploads/2024/10/Cloud-Solutions-Overview.pdf"
+        },
+        {
+          "field": "sectors",
+          "quote": "Industry Practice Areas Advanced Manufacturing Automotive Aftermarket Business Services Consumer Food & Beverage Government & Defense Industrials & Energy Healthcare Manufacturing Supply Chain Technology Services Telecom",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "Independent middle-market investment bank (with FINRA broker-dealer affiliate FOCUS Securities LLC) doing sell-side, buy-side, capital raising and some restructuring work — a boutique investment bank. HQ is taken as Atlanta (first-listed office; no office is explicitly marked headquarters), and headcount statements conflict across pages (45+ to 100+), hence medium confidence."
+    },
+    {
+      "name": "AGC Partners",
+      "domain": "agcpartners.com",
+      "website": "https://agcpartners.com",
+      "pages": [
+        "https://www.agcpartners.com/team",
+        "https://www.agcpartners.com/about",
+        "https://www.agcpartners.com/team/jguido?ae21dbb7_page=6&c4553fae_page=3",
+        "https://www.agcpartners.com/team/jonathan-weibrecht",
+        "https://www.agcpartners.com/transactions/agc-partners-advises-riviera-partners-on-its-investment-from-insight-partners",
+        "https://www.agcpartners.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Boston",
+      "hq_state": "MA",
+      "hq_country": "US",
+      "headcount": "70-70",
+      "sectors": [
+        "AI",
+        "SaaS",
+        "Vertical SaaS",
+        "Cybersecurity",
+        "Infrastructure & Cloud",
+        "DevOps",
+        "Financial Technology",
+        "Healthcare IT & Life Sciences",
+        "Digital Media & Marketing Technology",
+        "Gaming",
+        "Hospitality & Travel Tech",
+        "Restaurant Tech",
+        "Energy & Industrial Tech",
+        "LegalTech",
+        "EdTech",
+        "Defense Technology",
+        "HR Tech",
+        "Supply Chain",
+        "Internet of Things",
+        "Big Data",
+        "AR/VR",
+        "Built Ecosystem",
+        "Tech-Enabled Services"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "growth equity / capital raising advisory",
+        "acquisition advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The Leading Investment Bank for AI & SaaS Companies",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Over 585 transactions completed since inception in 2003; AGC consistently ranks as the leading tech boutique",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "AGC Partners advises AI and SaaS companies on M&A and growth equity transactions",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "Experienced 70 member team with offices in Boston, NYC, London, Silicon Valley, LA, Minneapolis, Denver, and Chicago.",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "With offices across the US and Europe, AGC’s team brings global coverage across the tech landscape.",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Deep sector knowledge across AI and every important tech sector and sub-sector. AGC focuses exclusively on technology",
+          "verified": true,
+          "source_url": "https://www.agcpartners.com/about"
+        }
+      ],
+      "reasoning": "AGC self-identifies as a leading tech boutique investment bank advising on M&A and growth equity; Boston is the first-listed office and home of the co-founder/CEO. Pages explicitly state a 70-member team, within the boutique target range."
+    },
+    {
+      "name": "Berkery Noyes",
+      "domain": "berkerynoyes.com",
+      "website": "https://berkerynoyes.com",
+      "pages": [
+        "https://berkerynoyes.com/team",
+        "https://berkerynoyes.com/about-berkery-noyes",
+        "https://berkerynoyes.com",
+        "https://berkerynoyes.com/services",
+        "https://berkerynoyes.com/pr_officemove",
+        "https://berkerynoyes.com/pr_89"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "31-?",
+      "sectors": [
+        "Software",
+        "Online & Mobile",
+        "Media & Marketing",
+        "Education",
+        "Financial Technology",
+        "Healthcare",
+        "Human Capital",
+        "Consumer & Retail"
+      ],
+      "services": [
+        "Sell-side M&A advisory",
+        "Buy-side M&A advisory",
+        "Debt and equity financing / capital raising",
+        "Valuation & fairness opinions",
+        "Financial consulting"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "As an independent, privately held investment bank, Berkery Noyes is free to focus on delivering superior service to clients seeking M&A, debt and equity financing, and financial consulting services",
+          "verified": true,
+          "source_url": "https://berkerynoyes.com/about-berkery-noyes"
+        },
+        {
+          "field": "hq",
+          "quote": "Berkery, Noyes & Co., LLC, the New York-based investment bank, is relocating its headquarters to 245 Park Avenue.",
+          "verified": true,
+          "source_url": "https://berkerynoyes.com/pr_officemove"
+        },
+        {
+          "field": "headcount",
+          "quote": "supported by a staff of more than 30 transaction management professionals",
+          "verified": true,
+          "source_url": "https://berkerynoyes.com/pr_officemove"
+        },
+        {
+          "field": "sectors",
+          "quote": "eight core industries: software, online & mobile, media & marketing, education, financial technology, healthcare, human capital, and consumer & retail",
+          "verified": true,
+          "source_url": "https://berkerynoyes.com/about-berkery-noyes"
+        }
+      ],
+      "reasoning": "The site explicitly describes Berkery Noyes as an \"independent, privately held investment bank\" focused on M&A, debt/equity financing and financial consulting, and a press release confirms its New York headquarters. Headcount is only partially explicit (\"more than 30 transaction management professionals\" plus MDs), so no firm upper bound is shown."
+    },
+    {
+      "name": "DeSilva+Phillips (Oaklins DeSilva+Phillips)",
+      "domain": "desilvaphillips.com",
+      "website": "https://desilvaphillips.com",
+      "pages": [
+        "https://www.desilvaphillips.com",
+        "http://www.desilvaphillips.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "technology",
+        "media",
+        "marketing",
+        "telecoms"
+      ],
+      "services": [
+        "M&A advisory",
+        "corporate finance"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We are investment bankers for technology, media and marketing companies.",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our TMT team in New York provides M&A and corporate finance services to technology, media and marketing companies.",
+          "verified": true,
+          "source_url": "http://www.desilvaphillips.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Our TMT team in New York provides M&A and corporate finance services to technology, media and marketing companies.",
+          "verified": true,
+          "source_url": "http://www.desilvaphillips.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "technology, media and marketing companies",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        }
+      ],
+      "reasoning": "The pages clearly describe an independent investment bank (part of the Oaklins mid-market network) providing M&A and corporate finance advisory, based in New York, qualifying it as a boutique investment bank. Headcount is not stated and no team page is provided to count."
+    },
+    {
+      "name": "Versailles Group, Ltd.",
+      "domain": "versaillesgroup.com",
+      "website": "https://versaillesgroup.com",
+      "pages": [
+        "https://www.versaillesgroup.com/about/overview",
+        "https://www.versaillesgroup.com/about/our-team",
+        "https://www.versaillesgroup.com/m-and-a-blog/versailles-group-successful-transaction",
+        "https://www.versaillesgroup.com/successful-mergers-and-acquisitions/overview",
+        "https://www.versaillesgroup.com/m-and-a-blog/author/brigitte-grava",
+        "https://www.versaillesgroup.com/m-and-a-blog/cross-border-ma-advisory-navigating-strategic-complexity-in-global-markets"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Boston",
+      "hq_state": "MA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "Sell-Side M&A",
+        "Buy-Side M&A",
+        "Private Placement",
+        "M&A Expert Witness"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Versailles Group, Ltd. is a Boston-based investment bank that specializes in international mergers, acquisitions, and divestitures.",
+          "verified": true,
+          "source_url": "https://www.versaillesgroup.com/m-and-a-blog/versailles-group-successful-transaction"
+        },
+        {
+          "field": "hq",
+          "quote": "Versailles Group, a 26-year-old Boston-based investment bank that specializes in international mergers, acquisitions, and divestitures",
+          "verified": true,
+          "source_url": "https://www.versaillesgroup.com/m-and-a-blog/versailles-group-successful-transaction"
+        },
+        {
+          "field": "sectors",
+          "quote": "Global M&A for the Middle Market Results Focused",
+          "verified": true,
+          "source_url": "https://www.versaillesgroup.com/about/our-team"
+        }
+      ],
+      "reasoning": "The firm repeatedly self-describes as a Boston-based, independent investment bank specializing in M&A (sell-side, buy-side, private placement) for the middle market since 1987, fitting the boutique investment bank profile. Headcount is not explicitly stated on the pages."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Marlin & Associates",
+      "domain": "marlinllc.com",
+      "website": "https://marlinllc.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Software Equity Group (SEG)",
+      "domain": "softwareequity.com",
+      "website": "https://softwareequity.com",
+      "pages": [
+        "https://softwareequity.com/team",
+        "https://softwareequity.com/team/austin-hammer",
+        "https://softwareequity.com/about-us",
+        "https://softwareequity.com/transactions/princeton-tmx-strategic-transaction-the-stephens-group",
+        "https://softwareequity.com/transactions",
+        "https://softwareequity.com/research"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "ma_advisory",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "14-14",
+      "sectors": [
+        "software",
+        "education software",
+        "energy software",
+        "healthcare software",
+        "government software",
+        "manufacturing software",
+        "real estate software (proptech)",
+        "supply chain management software"
+      ],
+      "services": [
+        "sell-side M&A"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Our Services\n\nAn overview of our sell-side M&A services",
+          "verified": true,
+          "source_url": "https://softwareequity.com/team/austin-hammer"
+        },
+        {
+          "field": "firm_type",
+          "quote": "SEG served as exclusive advisor to Insequence",
+          "verified": true,
+          "source_url": "https://softwareequity.com/transactions/princeton-tmx-strategic-transaction-the-stephens-group"
+        },
+        {
+          "field": "headcount",
+          "quote": "Managing Partner/Owner",
+          "verified": true,
+          "source_url": "https://softwareequity.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Office Assistant",
+          "verified": true,
+          "source_url": "https://softwareequity.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "The latest activity in education software",
+          "verified": true,
+          "source_url": "https://softwareequity.com/team/austin-hammer"
+        },
+        {
+          "field": "sectors",
+          "quote": "Stay ahead with insights in healthcare software",
+          "verified": true,
+          "source_url": "https://softwareequity.com/team/austin-hammer"
+        },
+        {
+          "field": "sectors",
+          "quote": "SUPPLY CHAIN MANAGEMENT",
+          "verified": true,
+          "source_url": "https://softwareequity.com/transactions/princeton-tmx-strategic-transaction-the-stephens-group"
+        }
+      ],
+      "reasoning": "The pages consistently present SEG as an independent sell-side M&A advisor to software companies (\"SEG served as exclusive advisor to...\", \"overview of our sell-side M&A services\"), with no mention of investment-bank status or capital raising, so ma_advisory fits best. The team page lists 14 named roles (Managing Partner through Office Assistant), but no headquarters location appears anywhere on the provided pages, hence medium confidence."
+    },
+    {
+      "name": "Capstone Partners",
+      "domain": "capstonepartners.com",
+      "website": "https://capstonepartners.com",
+      "pages": [
+        "https://www.capstonepartners.com/contact",
+        "https://www.capstonepartners.com/insights/capstone-partners-adds-to-firms-corporate-leadership-team",
+        "https://www.capstonepartners.com/about/careers",
+        "https://www.capstonepartners.com/about",
+        "https://www.capstonepartners.com/advisors/eric-williams",
+        "https://www.capstonepartners.com/wp-content/uploads/2021/07/Capstone-Partners-Capital-Markets-Update-Q1-2021.pdf"
+      ],
+      "status": "rejected",
+      "reason": "type:bulge_bracket_or_large_bank",
+      "firm_type": "bulge_bracket_or_large_bank",
+      "hq_city": "Boston",
+      "hq_state": "MA",
+      "hq_country": "US",
+      "headcount": "175-?",
+      "sectors": [
+        "Healthcare",
+        "Energy & Power",
+        "Energy Services",
+        "Natural Resources",
+        "Behavioral Health & Rehabilitation"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "debt and equity capital raising",
+        "leveraged recapitalizations",
+        "turnaround / restructuring advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Capstone Partners, a leading middle market investment banking firm",
+          "verified": true,
+          "source_url": "https://www.capstonepartners.com/insights/capstone-partners-adds-to-firms-corporate-leadership-team"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Capstone is a subsidiary of Huntington Bancshares Incorporated (NASDAQ: HBAN).",
+          "verified": true,
+          "source_url": "https://www.capstonepartners.com/about/careers"
+        },
+        {
+          "field": "headcount",
+          "quote": "a platform of over 175 professionals in multiple offices across the U.S. With 12 dedicated industry groups, Capstone delivers sector-specific expertise",
+          "verified": true,
+          "source_url": "https://www.capstonepartners.com/about/careers"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquarters ### Boston 10 Post Office Square, Suite 800N Boston, MA 02109",
+          "verified": true,
+          "source_url": "https://www.capstonepartners.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "currently serves as Managing Director in Capstone’s Energy & Power group",
+          "verified": true,
+          "source_url": "https://www.capstonepartners.com/insights/capstone-partners-adds-to-firms-corporate-leadership-team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Kinsman joined Capstone in 2005 and helped establish the firm’s Energy and Natural Resources Group.",
+          "verified": true,
+          "source_url": "https://www.capstonepartners.com/insights/capstone-partners-adds-to-firms-corporate-leadership-team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Eric serves as a Managing Director and Head of Capstone’s Healthcare Group. Eric has successfully completed more than 100 transactions in sectors including contract manufacturing, pharmaceutical outsourcing, medical devices, and life sciences, and health care services",
+          "verified": true,
+          "source_url": "https://www.capstonepartners.com/advisors/eric-williams"
+        }
+      ],
+      "reasoning": "An active middle-market investment bank doing M&A, capital raising and turnaround advisory, but it is explicitly a subsidiary of Huntington Bancshares Incorporated (a NASDAQ-listed bank holding company), so it is not an independent boutique and is best classified as a bank-owned investment banking division. HQ is Boston per the contact page's \"Headquarters\" section; Denver is a second corporate office."
+    },
+    {
+      "name": "Union Square Advisors",
+      "domain": "unionsq.com",
+      "website": "https://unionsq.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "iMerge Advisors",
+      "domain": "imergeadvisors.com",
+      "website": "https://imergeadvisors.com",
+      "pages": [
+        "https://imergeadvisors.com/team",
+        "https://imergeadvisors.com/who-we-serve",
+        "https://imergeadvisors.com",
+        "https://imergeadvisors.com/ma-advisor-vs-business-broker",
+        "https://imergeadvisors.com/dealmaker-insights/who-are-the-best-ma-advisors-for-tech-companies",
+        "https://imergeadvisors.com/ai-native-ma-advisor"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "ma_advisory",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "2-2",
+      "sectors": [
+        "Software",
+        "SaaS",
+        "AI",
+        "Technology-enabled businesses"
+      ],
+      "services": [
+        "Sell-side M&A advisory",
+        "Buy-side M&A",
+        "Valuation & market readiness",
+        "Negotiation & transaction support"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Boutique M&A advisors forsoftware, SaaS & AI companies.",
+          "verified": true,
+          "source_url": "https://imergeadvisors.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "For a founder-led software company in the $3M–$50M range, a specialized M&A advisor is almost always the right model.",
+          "verified": true,
+          "source_url": "https://imergeadvisors.com/ma-advisor-vs-business-broker"
+        },
+        {
+          "field": "headcount",
+          "quote": "Two partners. Every engagement.",
+          "verified": true,
+          "source_url": "https://imergeadvisors.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "When you engage iMerge, you work directly with the people below — not a deal team of associates.",
+          "verified": true,
+          "source_url": "https://imergeadvisors.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "iMerge represents software, SaaS, and AI companies from $3M to $50M in ARR.",
+          "verified": true,
+          "source_url": "https://imergeadvisors.com/team"
+        }
+      ],
+      "reasoning": "Independent two-partner boutique whose entire practice is sell-side (and some buy-side) M&A advisory for software/SaaS/AAI founders at $3M–$50M ARR; it explicitly self-positions as an M&A advisor rather than an investment bank. No headquarters location appears on the provided pages, so HQ fields are null."
+    },
+    {
+      "name": "Auctus Capital Partners",
+      "domain": "auctuscapitalpartners.com",
+      "website": "https://auctuscapitalpartners.com",
+      "pages": [
+        "https://auctuscapitalpartners.com/contact-us",
+        "https://auctuscapitalpartners.com/asset-class/commercial",
+        "https://auctuscapitalpartners.com/properties",
+        "https://auctuscapitalpartners.com/asset-class/multifamily",
+        "https://auctuscapitalpartners.com/asset-class/senior-housing",
+        "https://auctuscapitalpartners.com"
+      ],
+      "status": "rejected",
+      "reason": "type:private_equity_or_vc",
+      "firm_type": "private_equity_or_vc",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Multifamily",
+        "Senior Housing",
+        "Commercial real estate"
+      ],
+      "services": [
+        "Acquisition and development of real estate properties for own account"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Auctus Capital Partners is a privately held real estate investment company engaged in the acquisition and development of Multifamily, Senior Housing, and Commercial properties across the Western United States.",
+          "verified": true,
+          "source_url": "https://auctuscapitalpartners.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Multifamily, Senior Housing, and Commercial",
+          "verified": true,
+          "source_url": "https://auctuscapitalpartners.com"
+        }
+      ],
+      "reasoning": "The site describes a principal real estate investor that acquires and develops its own properties, not an M&A/capital/restructuring advisory firm — it does not qualify for the target list. No headquarters location or headcount is stated on the pages (only a 'Western United States' operating region), hence medium confidence."
+    }
+  ],
+  "surplus": [
+    {
+      "name": "Young America Capital (YAC)",
+      "domain": "yacapital.com",
+      "website": "https://yacapital.com",
+      "pages": [
+        "https://www.yacapital.com/team/samuel-diaz",
+        "https://www.yacapital.com/team/david-bunzel",
+        "https://www.yacapital.com/team",
+        "https://www.yacapital.com/human-capital-management",
+        "https://www.yacapital.com/completed-transactions",
+        "https://www.yacapital.com/telecom-media-and-technology"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Mamaroneck",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "16-?",
+      "sectors": [
+        "Human Capital Management",
+        "Technology, Media & Telecom",
+        "Real Estate",
+        "Industrials, Chemicals & Manufacturing",
+        "Power & Renewables",
+        "FinTech",
+        "Consumer & Retail"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (public and private equity/debt placements)",
+        "restructuring",
+        "fairness opinions",
+        "public market advisory (IPO/secondary offerings)",
+        "placement agent & third-party marketing"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Our bankers advise lower-middle-market companies on mergers & acquisitions, capital raising and strategic transactions.",
+          "verified": true,
+          "source_url": "https://www.yacapital.com/team"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Member FINRA / SIPC",
+          "verified": true,
+          "source_url": "https://www.yacapital.com/team/samuel-diaz"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Related services: Mergers & Acquisitions · Private Placements · Restructuring · Fairness Opinions",
+          "verified": true,
+          "source_url": "https://www.yacapital.com/human-capital-management"
+        },
+        {
+          "field": "hq",
+          "quote": "Young America Capital · Mamaroneck, New York",
+          "verified": true,
+          "source_url": "https://www.yacapital.com/human-capital-management"
+        },
+        {
+          "field": "hq",
+          "quote": "141 E Boston Post Rd Mamaroneck, NY 10543",
+          "verified": true,
+          "source_url": "https://www.yacapital.com/team/david-bunzel"
+        },
+        {
+          "field": "headcount",
+          "quote": "Founder & Managing Partner Ryan Bailey Senior Director Placement Agent & Third-Party Marketing Dawn Wilson Barnes Investment Banker",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "ICM: Industrials, Chemicals & Manufacturing · Real Estate · Technology, Media & Telecom · Power & Renewables · FinTech · Consumer & Retail",
+          "verified": true,
+          "source_url": "https://www.yacapital.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "M&A and capital raising for staffing, payroll, benefits and HR technology companies.",
+          "verified": true,
+          "source_url": "https://www.yacapital.com/human-capital-management"
+        }
+      ],
+      "reasoning": "Independent FINRA/SIPC-member boutique investment bank advising lower-middle-market companies on M&A, capital raising, restructuring and fairness opinions; headquartered in Mamaroneck, NY with 16+ named bankers across the team pages (team list appears truncated, so the max is unknown)."
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "seconds": 593.8,
+    "model_calls": 16,
+    "tokens_input": 69581,
+    "tokens_output": 20562,
+    "tokens_total": 90143,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 23804,
+        "output": 2476,
+        "calls": 6
+      },
+      "judge": {
+        "input": 45777,
+        "output": 18086,
+        "calls": 10
+      }
+    },
+    "tool_calls": 18,
+    "searches": 3,
+    "page_reads": 2,
+    "qualify_calls": 13,
+    "tavily_credits_estimated": 20
+  }
+}

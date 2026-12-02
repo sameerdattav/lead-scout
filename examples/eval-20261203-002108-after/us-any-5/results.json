@@ -1,0 +1,785 @@
+{
+  "run_id": "us-any-5",
+  "input_id": "us-any-5",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 5
+  },
+  "n": 5,
+  "returned": 5,
+  "firms": [
+    {
+      "name": "BMI Mergers & Acquisitions",
+      "domain": "bmimergers.com",
+      "website": "https://bmimergers.com",
+      "pages": [
+        "https://www.bmimergers.com/bmi-mergers-acquisitions-announces-the-addition-of-matt-tortora-to-its-team-and-the-opening-of-an-office-in-chicago",
+        "https://www.bmimergers.com/team",
+        "https://www.bmimergers.com?p=3",
+        "https://www.bmimergers.com/privacy-policy",
+        "https://www.bmimergers.com/bmi-accelerates-growth-with-new-york-office",
+        "https://www.bmimergers.com/wp-content/uploads/2023/03/2023-Q1-Technology-Services-MA-Market-Report.pdf"
+      ],
+      "given_domain": "bmimergers.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "null",
+      "hq_state": "PA",
+      "hq_country": "US",
+      "headcount": "4-?",
+      "sectors": [
+        "Technology Services",
+        "Software"
+      ],
+      "services": [
+        "Sell-side M&A (Selling a Business)",
+        "Buy-side M&A (Buying a Business / Targeted Acquisition Service)",
+        "Business valuations",
+        "Sale preparation (Preparing to Sell)"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "BMI Mergers & Acquisitions, a leading M&A firm, announces the addition of Jane Marlowe to its team and the opening of an office in New York to serve small to medium-sized companies",
+          "verified": true,
+          "source_url": "https://www.bmimergers.com/bmi-accelerates-growth-with-new-york-office"
+        },
+        {
+          "field": "firm_type",
+          "quote": "lead deal teams servicing companies in the lower middle market",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "hq",
+          "quote": "With offices in Pennsylvania, New Jersey, New York, and North Carolina, we proudly serve clients nationwide.",
+          "verified": true,
+          "source_url": "https://www.bmimergers.com/team"
+        },
+        {
+          "field": "headcount",
+          "quote": "Tom Kerchner",
+          "verified": false,
+          "source_url": "https://www.bmimergers.com/bmi-mergers-acquisitions-announces-the-addition-of-matt-tortora-to-its-team-and-the-opening-of-an-office-in-chicago",
+          "guard": "gives no number"
+        },
+        {
+          "field": "headcount",
+          "quote": "Charles Fay",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "headcount",
+          "quote": "Paul Cocco",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "headcount",
+          "quote": "Jane Marlowe",
+          "verified": false,
+          "source_url": "https://www.bmimergers.com/team",
+          "guard": "gives no number"
+        },
+        {
+          "field": "sectors",
+          "quote": "M&A MARKET REPORT | SOFTWARE | Q1 2023",
+          "verified": true,
+          "source_url": "https://www.bmimergers.com/wp-content/uploads/2023/03/2023-Q1-Technology-Services-MA-Market-Report.pdf"
+        }
+      ],
+      "reasoning": "Independent firm whose main business is advising lower middle market owners on selling and buying businesses (plus valuations), fitting ma_advisory. No office is marked as headquarters, so the first-listed region (Pennsylvania) is used; team page lists at least 4 named advisors but is truncated, so exact size is unknown."
+    },
+    {
+      "name": "Woodbridge International LLC (rebranded as Mariner)",
+      "domain": "woodbridgegrp.com",
+      "website": "https://woodbridgegrp.com",
+      "pages": [
+        "https://woodbridgegrp.com/about-us",
+        "https://woodbridgegrp.com/join-the-team",
+        "https://woodbridgegrp.com/2013/04/15/woodbridge-international-opens-office-in-india",
+        "https://woodbridgegrp.com/deals-done",
+        "https://woodbridgegrp.com",
+        "https://woodbridgegrp.com/company"
+      ],
+      "given_domain": "woodbridgeinternational.com",
+      "domain_source": "name_lookup",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "New Haven",
+      "hq_state": "CT",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "middle-market privately-held companies (generalist across 30+ industries)"
+      ],
+      "services": [
+        "sell-side M&A",
+        "competitive auction marketing of companies for sale",
+        "joint venture / capital transaction advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Mariner is a marketing name utilized by Woodbridge International LLC (“Woodbridge”), a subsidiary of Mariner Wealth Advisors, LLC (“MWA”). Woodbridge provides investment banking services, including mergers & acquisitions advisory.",
+          "verified": true,
+          "source_url": "https://woodbridgegrp.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Founded in 1993 as Woodbridge International, we built a reputation for innovation and results in sell-side M&A.",
+          "verified": true,
+          "source_url": "https://woodbridgegrp.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "With offices in New Haven, Connecticut, and Cape Town, South Africa, we continue to provide global reach and local service.",
+          "verified": true,
+          "source_url": "https://woodbridgegrp.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "Woodbridge International is an M&A firm focused on selling privately-held, middle-market companies with transactional values ranging from₹25 Crore to over ₹500 Crore ($5 million-$100 million).",
+          "verified": true,
+          "source_url": "https://woodbridgegrp.com/2013/04/15/woodbridge-international-opens-office-in-india"
+        },
+        {
+          "field": "sectors",
+          "quote": "Since 1993, Woodbridge has closed hundreds of transactions in over 30 industries for both private and publicly traded companies",
+          "verified": true,
+          "source_url": "https://woodbridgegrp.com/deals-done"
+        }
+      ],
+      "reasoning": "A long-established middle-market M&A firm whose stated business is sell-side M&A advisory; since 2024 it is a subsidiary of Mariner Wealth Advisors rather than independent, which fits ma_advisory better than boutique investment bank. Principal US office is New Haven, Connecticut (listed first; Cape Town is a second office). No headcount figure is stated and the team page is truncated, so headcount is null."
+    },
+    {
+      "name": "FOCUS Investment Banking",
+      "domain": "focusbankers.com",
+      "website": "https://focusbankers.com",
+      "pages": [
+        "https://focusbankers.com/focus-investment-banking-team",
+        "https://focusbankers.com/focus-investment-banking-and-focus-capital-partners-strengthen-ties-alongside-ownership-transition",
+        "https://focusbankers.com/conor-miller-joins-focus-investment-banking-as-managing-director",
+        "https://focusbankers.com?p=15011",
+        "https://focusbankers.com",
+        "https://focusbankers.com/human-capital-management"
+      ],
+      "given_domain": "focusbankers.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Washington, DC",
+      "hq_state": "DC",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Agribusiness & Food",
+        "Franchise & Restaurant Concepts",
+        "Automotive",
+        "Building & Infrastructure Services",
+        "Business Services",
+        "Consumer",
+        "Energy",
+        "Fintech",
+        "Government & Defense",
+        "Healthcare",
+        "Manufacturing",
+        "Technology Services"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (debt & equity)",
+        "sale preparation",
+        "strategic advisory",
+        "tax advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "As a premier global middle market investment bank, FOCUS partners with owners to deliver results through expert M&A, capital raising, and strategic advisory.",
+          "verified": true,
+          "source_url": "https://focusbankers.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "FOCUS is a global international corporate finance advisory firm specialising in M&A, debt advisory, equity raising and tax advisory services for SMEs.",
+          "verified": true,
+          "source_url": "https://focusbankers.com?p=15011"
+        },
+        {
+          "field": "hq",
+          "quote": "Washington, DC, (November 21, 2024) – FOCUS Investment Banking is pleased to announce the addition of Conor Miller as a Managing Director.",
+          "verified": true,
+          "source_url": "https://focusbankers.com/conor-miller-joins-focus-investment-banking-as-managing-director"
+        },
+        {
+          "field": "sectors",
+          "quote": "Agribusiness & Food ... Automotive ... Building & Infrastructure Services ... Business Services ... Consumer ... Energy ... Fintech ... Government & Defense ... Healthcare ... Manufacturing ... Technology Services",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "The firm self-describes as a global middle market investment bank delivering M&A, capital raising and strategic advisory, fitting the independent boutique investment bank profile; its press releases carry a Washington, DC dateline, indicating its principal US office. No headcount figure is stated anywhere on the pages, so headcount is left null."
+    },
+    {
+      "name": "Hill View Partners, LLC",
+      "domain": "hillviewps.com",
+      "website": "https://hillviewps.com",
+      "pages": [
+        "https://www.hillviewps.com/contact",
+        "https://www.hillviewps.com/our-clients",
+        "https://www.hillviewps.com/services",
+        "https://www.hillviewps.com/leadership",
+        "https://www.hillviewps.com/two-things-we-never-do",
+        "https://www.hillviewps.com"
+      ],
+      "given_domain": "hillviewpartners.com",
+      "domain_source": "name_lookup",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Providence",
+      "hq_state": "RI",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Agriculture, Natural Resources & Energy",
+        "Construction & Manufacturing",
+        "Retail & Distribution",
+        "Technology & Media",
+        "Business, Financial & Professional Services",
+        "Education & Health Services",
+        "Hospitality, Entertainment & Personal Services"
+      ],
+      "services": [
+        "sell-side M&A / business sales and exits",
+        "dispositions, joint ventures, strategic partnerships",
+        "distressed, pre-bankruptcy, bankruptcy sales",
+        "capital sourcing and structuring (bank debt, private credit, non-control equity, DIP/special situations)",
+        "valuation"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Hill View Partners specializes in business sales/exits, mergers & acquisitions, and capital advisory services for middle⁠-⁠market and lower middle⁠-⁠market companies.",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We work only with companies seeking to exit or secure capital (we are exclusively “sell-side” focused)",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com/services"
+        },
+        {
+          "field": "hq",
+          "quote": "Hill View Partners, LLC [phone] 220 South Main Street, Providence, RI 02903",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Agriculture, Natural Resources & Energy",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Construction & Manufacturing",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Retail & Distribution",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Technology & Media",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Business, Financial & Professional Services",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Education & Health Services",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Hospitality, Entertainment & Personal Services",
+          "verified": true,
+          "source_url": "https://www.hillviewps.com/contact"
+        }
+      ],
+      "reasoning": "Independent, founder-led firm (founded 2016, single Providence office) whose core business is exclusively sell-side M&A/business exits plus capital sourcing and structuring for lower middle-market and middle-market companies — i.e., boutique investment banking services. No headcount is stated anywhere on the pages (leadership page shows only the founder), so headcount is null."
+    },
+    {
+      "name": "Hyde Park Capital",
+      "domain": "hydeparkcapital.com",
+      "website": "https://hydeparkcapital.com",
+      "pages": [
+        "https://www.hydeparkcapital.com/about/our-team/t-j-wallace",
+        "https://www.hydeparkcapital.com/about/our-team/craig-lawson",
+        "https://www.hydeparkcapital.com/about/our-team/luke-horanski",
+        "https://www.hydeparkcapital.com/about/our-team/michael-johnson",
+        "https://www.hydeparkcapital.com/about/our-team",
+        "https://www.hydeparkcapital.com/about"
+      ],
+      "given_domain": "hydeparkcapital.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Tampa",
+      "hq_state": "FL",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Healthcare",
+        "Technology",
+        "Industrials",
+        "Business Services",
+        "Financial Services",
+        "Consumer"
+      ],
+      "services": [
+        "Sell-side M&A advisory",
+        "Buy-side M&A",
+        "Capital raising (debt and equity)",
+        "Infrastructure finance",
+        "Fairness opinions",
+        "Financial advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Hyde Park Capital is one of the most active boutique investment banking firms in the United States. We advise middle-market public and private companies across industries, offering deep expertise in mergers and acquisitions, capital raising, infrastructure finance, fairness opinions, and financial advisory services.",
+          "verified": true,
+          "source_url": "https://www.hydeparkcapital.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "having transitioned from the firm’s headquarters in Tampa, Florida to a leadership role in Nashville, Tennessee",
+          "verified": true,
+          "source_url": "https://www.hydeparkcapital.com/about/our-team/luke-horanski"
+        },
+        {
+          "field": "sectors",
+          "quote": "With industry expertise across healthcare, technology, industrials, business services, financial services, and consumer markets, we deliver tailored solutions that drive long-term value.",
+          "verified": true,
+          "source_url": "https://www.hydeparkcapital.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our senior bankers bring decades of experience advising public, private, and founder- and family-owned businesses.",
+          "verified": true,
+          "source_url": "https://www.hydeparkcapital.com/about"
+        }
+      ],
+      "reasoning": "The firm explicitly describes itself as a boutique investment bank focused on middle-market M&A, capital raising, and financial advisory; its headquarters is stated on an employee bio as Tampa, Florida. The team page shown is truncated (at least 7 bankers visible), so no reliable headcount can be given."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Sica | Fletcher",
+      "domain": "sicafletcher.com",
+      "website": "https://sicafletcher.com",
+      "pages": [
+        "https://sicafletcher.com",
+        "https://www.sicafletcher.com/gallagher-assured-deal-podcast",
+        "https://www.sicafletcher.com/pegasus",
+        "https://www.sicafletcher.com",
+        "https://www.sicafletcher.com/post/ria-valuation-multiples-scf",
+        "https://www.sicafletcher.com/post/insurance-m-a-transaction-scf"
+      ],
+      "given_domain": "sicafletcher.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "ma_advisory",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "insurance",
+        "wealth management / RIAs"
+      ],
+      "services": [
+        "sell-side M&A",
+        "succession planning",
+        "valuation",
+        "growth strategy"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Sica | Fletcher is a strategic and financial advisory firm dedicated exclusively to the insurance industry. The firm advises insurance agencies, brokerages, MGAs, wholesalers, and specialty insurance organizations on mergers, acquisitions, succession planning, valuation, and growth strategy.",
+          "verified": true,
+          "source_url": "https://sicafletcher.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "completed 383 sell-side transactions over the past decade",
+          "verified": true,
+          "source_url": "https://sicafletcher.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Sica | Fletcher LLC does not underwrite securities, nor advise on, nor effect transactions in securities for the account of others.",
+          "verified": true,
+          "source_url": "https://www.sicafletcher.com/gallagher-assured-deal-podcast"
+        },
+        {
+          "field": "sectors",
+          "quote": "dedicated exclusively to the insurance industry",
+          "verified": true,
+          "source_url": "https://sicafletcher.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "For more information about RIA M&A opportunities available in today's market, please contact Al Sica",
+          "verified": true,
+          "source_url": "https://www.sicafletcher.com/post/ria-valuation-multiples-scf"
+        }
+      ],
+      "reasoning": "Independent advisory firm whose entire business is sell-side M&A and related advisory for insurance companies (383 sell-side deals, $20.5B+ closed volume), self-described as a strategic and financial advisory firm that explicitly does not effect securities transactions — so M&A advisory fits better than boutique investment bank. The pages contain no headquarters address and no headcount statement or team page, so location/headcount are null; confidence is medium because type is clear but location is absent."
+    },
+    {
+      "name": "Peakstone Group",
+      "domain": "peakstonegroup.com",
+      "website": "https://peakstonegroup.com",
+      "pages": [
+        "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner",
+        "https://peakstonegroup.com/about-us/the-team/robert-meyer-managing-director",
+        "https://peakstonegroup.com/about-us/the-team",
+        "https://peakstonegroup.com",
+        "https://peakstonegroup.com/news-insights/page/53",
+        "https://peakstonegroup.com/news-insights/page/7"
+      ],
+      "given_domain": "peakstonegroup.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Aerospace and Defense",
+        "Business Services",
+        "Consumer & Retail",
+        "Distribution",
+        "Financial Services",
+        "Mortgage Banking",
+        "Food & Beverage",
+        "Health & Wellness",
+        "Healthcare",
+        "Industrials & Manufacturing",
+        "Metals & Metalforming",
+        "Paper, Plastics & Packaging",
+        "Real Estate",
+        "Software & Data Services",
+        "Transportation & Logistics"
+      ],
+      "services": [
+        "M&A advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Middle Market Investment Banking",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Peakstone Group – M&A Advisory",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner"
+        },
+        {
+          "field": "sectors",
+          "quote": "Aerospace and Defense",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner"
+        },
+        {
+          "field": "sectors",
+          "quote": "Business Services",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner"
+        },
+        {
+          "field": "sectors",
+          "quote": "Healthcare",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Software & Data Services",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner"
+        },
+        {
+          "field": "sectors",
+          "quote": "Transportation & Logistics",
+          "verified": true,
+          "source_url": "https://peakstonegroup.com/about-us/the-team/jeff-temple-managing-partner"
+        }
+      ],
+      "reasoning": "The site's own tagline \"Middle Market Investment Banking\" and logo text \"M&A Advisory\" identify an independent middle-market investment banking / M&A advisory firm. The provided pages contain no address or team listing, so headquarters and headcount are unknown and confidence is medium."
+    },
+    {
+      "name": "ACT Capital Advisors",
+      "domain": "actcapitaladvisors.com",
+      "website": "https://actcapitaladvisors.com",
+      "pages": [
+        "https://www.actcapitaladvisors.com/act-capital-advisors-expands-to-miami-juan-ortega-to-lead-new-office-as-gateway-for-cross-border-ma-between-north-and-latin-america",
+        "https://www.actcapitaladvisors.com/top-10-us-middle-market-ma-firm-act-capital-advisors-opens-chicago-office",
+        "https://www.actcapitaladvisors.com/bio/paul-humphreys",
+        "https://www.actcapitaladvisors.com/work-with-us",
+        "https://www.actcapitaladvisors.com/location/nashville",
+        "https://www.actcapitaladvisors.com/bio/curt-jacey",
+        "https://actcapitaladvisors.com"
+      ],
+      "given_domain": "actcapitaladvisors.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Consumer Products & Services",
+        "Business Services",
+        "Cryptocurrency",
+        "Construction"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "exit preparation",
+        "debt placement advisory",
+        "capital formation advisory (equity raising)"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "ACT Capital Advisors is a premier investment bank representing founder-led and privately held companies across all industries.",
+          "verified": true,
+          "source_url": "https://actcapitaladvisors.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "ACT Capital, through its affiliate, ACT Capital Markets, is a FINRA-registered broker-dealer.",
+          "verified": true,
+          "source_url": "https://actcapitaladvisors.com"
+        },
+        {
+          "field": "hq",
+          "quote": "ACT Capital Advisors, a nationwide mergers & acquisitions firm, is pleased to announce its new office opening in Chicago, Illinois.",
+          "verified": false,
+          "source_url": "https://www.actcapitaladvisors.com/top-10-us-middle-market-ma-firm-act-capital-advisors-opens-chicago-office",
+          "guard": "does not name the claimed city, state or an address"
+        },
+        {
+          "field": "hq",
+          "quote": "is pleased to announce its expansion to Miami, Florida.",
+          "verified": false,
+          "source_url": "https://www.actcapitaladvisors.com/act-capital-advisors-expands-to-miami-juan-ortega-to-lead-new-office-as-gateway-for-cross-border-ma-between-north-and-latin-america",
+          "guard": "does not name the claimed city, state or an address"
+        },
+        {
+          "field": "sectors",
+          "quote": "Below are some of the key industries in which we have deep experience and contacts.",
+          "verified": true,
+          "source_url": "https://actcapitaladvisors.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Consumer Products & Services ... Business Services ... Cryptocurrency ... Construction",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "The site repeatedly describes ACT Capital Advisors as an independent investment bank doing sell-side M&A, buy-side M&A, exit preparation, and debt/equity capital advisory, which fits boutique_investment_bank. Offices in Miami, Chicago, and Nashville confirm US operations, but no page marks a headquarters city, and no headcount is stated."
+    },
+    {
+      "name": "Four Bridges Country Club",
+      "domain": "fourbridges.com",
+      "website": "https://fourbridges.com",
+      "pages": [
+        "https://www.fourbridges.com",
+        "https://www.fourbridges.com/golf/course",
+        "https://www.fourbridges.com/spectacular-golf-oasis",
+        "https://www.fourbridges.com/event/2025-ladies-inferno-cup",
+        "https://www.fourbridges.com/employment",
+        "https://www.fourbridges.com/special-events/corporate"
+      ],
+      "given_domain": "fourbridges.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "type:other_or_unclear",
+      "firm_type": "other_or_unclear",
+      "hq_city": "Liberty Township",
+      "hq_state": "OH",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Four Bridges Country Club blends championship golf, a robust sports complex, and an elegantly updated clubhouse into a single, vibrant private-club experience in Liberty Township.",
+          "verified": false,
+          "source_url": "https://www.fourbridges.com/golf/course",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "hq",
+          "quote": "8300 Four Bridges Drive Liberty Township, OH 45044",
+          "verified": true,
+          "source_url": "https://www.fourbridges.com/golf/course"
+        }
+      ],
+      "reasoning": "The website is a private country club (golf, racquet sports, pools, dining) operated under Arcis Golf, with no M&A, capital raising, or restructuring advisory services of any kind, so it does not qualify for the target lead list. Location is explicitly stated, giving high confidence in the classification."
+    },
+    {
+      "name": "Capstone Advisors",
+      "domain": "capstoneadvisors.com",
+      "website": "https://capstoneadvisors.com",
+      "pages": [
+        "https://capstoneadvisors.com/team_category/executive-leadership",
+        "https://capstoneadvisors.com/senior-leadership",
+        "http://capstoneadvisors.com/wp-content/uploads/2014/05/Capstone-Advisors-Names-Marc-Stanworth-Vice-President_Aug-20-2012.pdf",
+        "https://capstoneadvisors.com/new-coo-brings-extensive-senior-management-experience-to-capstone-advisors",
+        "https://capstoneadvisors.com/our-culture",
+        "https://capstoneadvisors.com/who-we-are"
+      ],
+      "given_domain": "capstoneadvisors.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "type:other_or_unclear",
+      "firm_type": "other_or_unclear",
+      "hq_city": "Carlsbad",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": "7-?",
+      "sectors": [
+        "Commercial real estate",
+        "Retail",
+        "Office",
+        "Industrial",
+        "Multifamily / residential development",
+        "Hotel / hospitality",
+        "Land entitlement and development"
+      ],
+      "services": [
+        "Real estate acquisitions",
+        "Property development",
+        "Land entitlement",
+        "Third-party asset management",
+        "Receivership services",
+        "Property management",
+        "Leasing"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Capstone Advisors is a diversified real estate investment, development and asset management company. Capstone invests for its own account and is also an active joint venture operator",
+          "verified": true,
+          "source_url": "https://capstoneadvisors.com/who-we-are"
+        },
+        {
+          "field": "hq",
+          "quote": "Capstone Advisors is headquartered in Carlsbad, Calif. at 1545 Faraday Avenue.",
+          "verified": true,
+          "source_url": "http://capstoneadvisors.com/wp-content/uploads/2014/05/Capstone-Advisors-Names-Marc-Stanworth-Vice-President_Aug-20-2012.pdf"
+        },
+        {
+          "field": "headcount",
+          "quote": "Senior Leadership Alex Zikakis President & CEO Jay Matthes Chief Operating Officer Jamas Gwilliam Executive Vice President Mark Hayden SVP of Development Paul Kneisel VP of Finance and Accounting Gabi Davis VP of Property Management Nick Kolbe Director of Acquisitions",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "led both operational and financial aspects of retail, office, industrial, multifamily and hotel investments and developments throughout the U.S.",
+          "verified": true,
+          "source_url": "https://capstoneadvisors.com/new-coo-brings-extensive-senior-management-experience-to-capstone-advisors"
+        }
+      ],
+      "reasoning": "A commercial real estate investment, development and asset management firm that invests for its own account, not an M&A/capital/restructuring advisory or boutique investment bank, so it does not fit the target profile. Headcount reflects the 7 named senior leaders only; total staff is not stated."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 618.8,
+    "model_calls": 17,
+    "tokens_input": 74284,
+    "tokens_output": 21037,
+    "tokens_total": 95321,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 23377,
+        "output": 2169,
+        "calls": 6
+      },
+      "judge": {
+        "input": 50907,
+        "output": 18868,
+        "calls": 11
+      }
+    },
+    "tool_calls": 16,
+    "searches": 2,
+    "page_reads": 3,
+    "qualify_calls": 11,
+    "tavily_credits_estimated": 22
+  }
+}

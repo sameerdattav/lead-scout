@@ -106,7 +106,7 @@ def test_criteria_headcount_narrows_the_rules():
 
 
 def test_size_limit_needs_a_known_and_quoted_headcount():
-    # Bug 1 (eval-20261202-205432): in ny-small-3 (<= 25) and us-tiny-2 (<= 10) all 5 returned firms had no known size.
+    # Bug 2 (eval-20261202-205432): in ny-small-3 (<= 25) and us-tiny-2 (<= 10) all 5 returned firms had no known size.
     cfg = criteria_cfg(CFG, Criteria(max_headcount=25))
     assert _decide(_profile(headcount_min=None, headcount_max=None), cfg=cfg) == ("review", "headcount_unknown_for_size_limit")
     unquoted = decide(_profile(headcount_max=12), {"firm_type", "hq"}, "", cfg)

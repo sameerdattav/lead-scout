@@ -1,0 +1,458 @@
+{
+  "run_id": "oh-industrials-3",
+  "input_id": "oh-industrials-3",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "OH"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [
+      "industrial manufacturing"
+    ],
+    "n": 3
+  },
+  "n": 3,
+  "returned": 3,
+  "firms": [
+    {
+      "name": "Carleton McKenna & Co",
+      "domain": "carletonmckenna.com",
+      "website": "https://carletonmckenna.com",
+      "pages": [
+        "https://www.carletonmckenna.com/team/andrew-s-gelfand.html",
+        "https://www.carletonmckenna.com/team/paul-h-carleton.html",
+        "https://www.carletonmckenna.com/team/alexis-m-becker.html",
+        "https://www.carletonmckenna.com/team/christopher-j-mckenna.html",
+        "https://www.carletonmckenna.com/team.html",
+        "https://www.carletonmckenna.com/about.html"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Cleveland",
+      "hq_state": "OH",
+      "hq_country": "US",
+      "headcount": "6-7",
+      "sectors": [
+        "Business-to-Business Services",
+        "Construction",
+        "Specialty Manufacturing & Industrials",
+        "Consumer",
+        "Food & Beverage",
+        "Technology-Enabled Services"
+      ],
+      "services": [
+        "sell-side M&A",
+        "capital raising",
+        "pre-transition / exit planning advisory",
+        "strategic alternatives advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Founded in 2001, Carleton McKenna & Co is a Cleveland-based independent investment bank.",
+          "verified": true,
+          "source_url": "https://www.carletonmckenna.com/about.html"
+        },
+        {
+          "field": "hq",
+          "quote": "Cleveland-based independent investment bank",
+          "verified": true,
+          "source_url": "https://www.carletonmckenna.com/about.html"
+        },
+        {
+          "field": "headcount",
+          "quote": "### Paul H. Carleton ### Christopher J. McKenna ### Nora T. Mahoney ### Chuck G. Fenske ### Alexis M. Becker ### E.M. (Mike) de Windt, Jr.",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Four core sectors: Business-to-Business Services, Construction, Specialty Manufacturing & Industrials, and Consumer.",
+          "verified": true,
+          "source_url": "https://www.carletonmckenna.com/about.html"
+        }
+      ],
+      "reasoning": "The about page explicitly describes the firm as a Cleveland-based independent investment bank advising middle market owners on M&A and capital raising, making the boutique type unambiguous. Headcount is not stated numerically, but the team page lists six members plus a seventh profile page (Andrew S. Gelfand), giving a 6-7 range."
+    },
+    {
+      "name": "MelCap Partners, LLC",
+      "domain": "melcap.com",
+      "website": "https://melcap.com",
+      "pages": [
+        "https://melcap.com/who-we-are/team/domenick-f-cristino",
+        "https://melcap.com/who-we-are/team/karen-r-pacholewski",
+        "https://melcap.com/who-we-are/team/daniel-m-bowman",
+        "https://melcap.com/careers/investment-banking-associate-senior-associate",
+        "https://melcap.com/news-and-insight/articles/relationships-first-reflecting-on-the-first-25-years-of-melcap-partners",
+        "https://melcap.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Wadsworth",
+      "hq_state": "OH",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "M&A advisory services",
+        "sell-side M&A advisory (offering memorandums, buyer processes)",
+        "financial advisory to middle market businesses"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "MelCap Partners is a leading middle market investment bank with a proud history of exceeding our clients’ goals and objectives. Explore our exceptional M&A advisory services",
+          "verified": true,
+          "source_url": "https://melcap.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "M&A Atlas Awards, 2026 USA Boutique Investment Banking Firm of the Year",
+          "verified": true,
+          "source_url": "https://melcap.com/who-we-are/team/daniel-m-bowman"
+        },
+        {
+          "field": "firm_type",
+          "quote": "he began to write the business plan for MelCap Partners",
+          "verified": true,
+          "source_url": "https://melcap.com/news-and-insight/articles/relationships-first-reflecting-on-the-first-25-years-of-melcap-partners"
+        },
+        {
+          "field": "hq",
+          "quote": "President Location: 5021 Ridge Road, Wadsworth, OH 44281",
+          "verified": true,
+          "source_url": "https://melcap.com/careers/investment-banking-associate-senior-associate"
+        },
+        {
+          "field": "hq",
+          "quote": "Cleveland M&A Middle Market Investment Bank - MelCap Partners",
+          "verified": true,
+          "source_url": "https://melcap.com/who-we-are/team/karen-r-pacholewski"
+        }
+      ],
+      "reasoning": "Pages show an independent middle-market M&A investment bank (self-described as an investment bank offering M&A advisory services and recognized as a boutique investment banking firm). The only explicit office address is in Wadsworth, OH, though branding labels it a Cleveland firm; no headcount is stated on the pages."
+    },
+    {
+      "name": "Copper Run",
+      "domain": "copperruncap.com",
+      "website": "https://copperruncap.com",
+      "pages": [
+        "https://copperruncap.com/transactions",
+        "https://copperruncap.com/industries",
+        "https://copperruncap.com/services",
+        "https://copperruncap.com/careers",
+        "https://copperruncap.com",
+        "https://copperruncap.com/category/bios"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Columbus",
+      "hq_state": "OH",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Business Services",
+        "Consumer",
+        "Healthcare",
+        "Industrials",
+        "Natural Resources",
+        "Technology"
+      ],
+      "services": [
+        "buy-side M&A",
+        "sell-side M&A",
+        "strategic advisory",
+        "recapitalization / capital raising (debt & equity)",
+        "proprietary deal sourcing for PE and family offices"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Middle Market Investment Banking | Buy-Side | Sell-Side | Strategic Advisory Services",
+          "verified": true,
+          "source_url": "https://copperruncap.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Copper Run offers trusted merger and acquisition advisory services to private equity firms, sponsor-backed companies, and middle market businesses. Our specialization lies in middle market transactions, offering comprehensive buy-side and sell-side M&A advisory services for deals ranging from $10M to $250M.",
+          "verified": true,
+          "source_url": "https://copperruncap.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Copper Run currently has offices in Columbus, Cincinnati, and Cleveland, Ohio, serving clients throughout the United States.",
+          "verified": true,
+          "source_url": "https://copperruncap.com/careers"
+        },
+        {
+          "field": "sectors",
+          "quote": "Business Services Consumer Healthcare Industrials Natural Resources Technology",
+          "verified": true,
+          "source_url": "https://copperruncap.com/industries"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our merger and acquisition advisors seamlessly deliver buy-side, sell-side, and strategic advisory services to multiple industries.",
+          "verified": true,
+          "source_url": "https://copperruncap.com/industries"
+        }
+      ],
+      "reasoning": "An independent middle-market investment bank offering buy-side, sell-side, and strategic M&A advisory (plus recapitalization/capital support), with Ohio offices (Columbus listed first) serving clients nationwide. Headcount not stated and the team/bios page excerpt is truncated, so no reliable count; visible bios alone show at least 11 staff."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "BellMark Partners, LLC",
+      "domain": "bellmarkpartners.com",
+      "website": "https://bellmarkpartners.com",
+      "pages": [
+        "https://www.bellmarkpartners.com/about/team/jason-anderson",
+        "https://www.bellmarkpartners.com/about/team/andy-vollmer",
+        "https://www.bellmarkpartners.com/about/team/david-evatz",
+        "https://www.bellmarkpartners.com/transaction/pebco-inc",
+        "https://www.bellmarkpartners.com/transaction/t3-advisors-deal-announcement",
+        "https://www.bellmarkpartners.com/careers/managing-director-investment-banking"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:state:MA",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Boston",
+      "hq_state": "MA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "services",
+        "consumer",
+        "industrials",
+        "healthcare",
+        "business services",
+        "consumer & retail",
+        "technology",
+        "industrial equipment manufacturing"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising",
+        "strategic advisory",
+        "recapitalizations and divestitures"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "BellMark Partners, LLC is an independent investment bank that provides M&A advisory and investment banking services to middle market companies in the services, consumer, industrials and healthcare industries",
+          "verified": true,
+          "source_url": "https://www.bellmarkpartners.com/transaction/t3-advisors-deal-announcement"
+        },
+        {
+          "field": "hq",
+          "quote": "75 Central Street, 2nd Floor, Boston, MA 02109",
+          "verified": true,
+          "source_url": "https://www.bellmarkpartners.com/about/team/david-evatz"
+        },
+        {
+          "field": "sectors",
+          "quote": "services, consumer, industrials and healthcare industries",
+          "verified": true,
+          "source_url": "https://www.bellmarkpartners.com/transaction/t3-advisors-deal-announcement"
+        }
+      ],
+      "reasoning": "The firm describes itself as \"an independent investment bank\" providing M&A advisory and investment banking services to middle market companies, with Boston listed first among its two offices (Boston and Cleveland/Beachwood, OH); no headcount is stated on the pages."
+    },
+    {
+      "name": "Parkland Capital Partners",
+      "domain": "parklandcp.com",
+      "website": "https://parklandcp.com",
+      "pages": [
+        "https://parklandcp.com/contact",
+        "https://parklandcp.com/team/leadership",
+        "https://parklandcp.com/about-us",
+        "https://parklandcp.com/team",
+        "https://parklandcp.com/locations",
+        "https://parklandcp.com/company/mission-values"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:state:TX",
+      "firm_type": "ma_advisory",
+      "hq_city": "Dallas",
+      "hq_state": "TX",
+      "hq_country": "US",
+      "headcount": "2-?",
+      "sectors": [
+        "property management",
+        "real estate services",
+        "home services",
+        "infrastructure",
+        "business services",
+        "energy",
+        "industrials"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "recapitalizations / growth equity",
+        "business valuation",
+        "exit planning"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Parkland Capital Partners is a lower middle market M&A advisory firm headquartered in Dallas, Texas.",
+          "verified": true,
+          "source_url": "https://parklandcp.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquartered in Dallas, Parkland Capital Partners delivers institutional-quality M&A advisory to founder-owned and privately held businesses across the United States.",
+          "verified": true,
+          "source_url": "https://parklandcp.com/locations"
+        },
+        {
+          "field": "sectors",
+          "quote": "with deep specialization in property management, real estate services, home services, and infrastructure",
+          "verified": true,
+          "source_url": "https://parklandcp.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "We concentrate our practice in sectors we know deeply: property management, business services, energy, infrastructure, and industrials.",
+          "verified": true,
+          "source_url": "https://parklandcp.com/company/mission-values"
+        }
+      ],
+      "reasoning": "The firm explicitly self-describes as \"a lower middle market M&A advisory firm headquartered in Dallas, Texas,\" with sell-side/buy-side M&A, recapitalization, and valuation services for founder-owned businesses. Team page shows at least two named senior professionals (Managing Partner and Managing Director), but no explicit headcount statement, so only a floor of 2 is verifiable."
+    }
+  ],
+  "surplus": [
+    {
+      "name": "ArkMalibu",
+      "domain": "arkmalibu.com",
+      "website": "https://arkmalibu.com",
+      "pages": [
+        "https://arkmalibu.com/contact",
+        "https://arkmalibu.com/team-member/chris-robichaud",
+        "https://arkmalibu.com/team-member/page/3",
+        "https://arkmalibu.com/team-member",
+        "https://arkmalibu.com/team-member/michael-mcclellan",
+        "https://arkmalibu.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Cincinnati",
+      "hq_state": "OH",
+      "hq_country": "US",
+      "headcount": "21-?",
+      "sectors": [
+        "electrical distribution",
+        "industrial services",
+        "defense",
+        "staffing",
+        "technology",
+        "SaaS"
+      ],
+      "services": [
+        "sell-side M&A",
+        "sell-readiness and value positioning advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Sell-Side M&A Advisors for Business Owners",
+          "verified": true,
+          "source_url": "https://arkmalibu.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "working exclusively for sellers to minimize conflicts of interest and ensure our advice aligns with your interests alone",
+          "verified": true,
+          "source_url": "https://arkmalibu.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Serving clients nationwide from our headquarters in Cincinnati and additional locations in New England.",
+          "verified": true,
+          "source_url": "https://arkmalibu.com/contact"
+        },
+        {
+          "field": "hq",
+          "quote": "Luke Kubasek is a Business Development professional at ArkMalibu, headquartered in Cincinnati.",
+          "verified": true,
+          "source_url": "https://arkmalibu.com/team-member"
+        },
+        {
+          "field": "headcount",
+          "quote": "Michael Linger is a Partner and Managing Director at ArkMalibu, where he focuses on leading middle market company owners through the sell-side M&A transaction process.",
+          "verified": true,
+          "source_url": "https://arkmalibu.com/team-member/page/3"
+        },
+        {
+          "field": "headcount",
+          "quote": "Josh Newman is an Associate at ArkMalibu whose variety of experiences drive him to support senior bankers and clients throughout the M&A transaction process.",
+          "verified": true,
+          "source_url": "https://arkmalibu.com/team-member/page/3"
+        },
+        {
+          "field": "sectors",
+          "quote": "advised on transactions representing more than $1.4 billion in enterprise value across electrical distribution, industrial services, defense, staffing, technology, and a range of other sectors",
+          "verified": true,
+          "source_url": "https://arkmalibu.com/team-member/chris-robichaud"
+        }
+      ],
+      "reasoning": "The site positions the firm as sell-side M&A advisors working exclusively for sellers of founder- and family-owned businesses, headquartered in Cincinnati with a New England practice. At least 21 team members (partners, directors, associates, advisors) are countable across the paginated team pages, so the firm fits the independent advisory profile."
+    }
+  ],
+  "errors": [
+    {
+      "name": "MelCap Partners",
+      "domain": "melcap.com",
+      "status": "error",
+      "reason": "ValueError: the classifier's output did not match the schema"
+    }
+  ],
+  "stats": {
+    "seconds": 874.0,
+    "model_calls": 11,
+    "tokens_input": 39652,
+    "tokens_output": 14012,
+    "tokens_total": 53664,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 7759,
+        "output": 727,
+        "calls": 4
+      },
+      "judge": {
+        "input": 31893,
+        "output": 13285,
+        "calls": 7
+      }
+    },
+    "tool_calls": 10,
+    "searches": 3,
+    "page_reads": 0,
+    "qualify_calls": 7,
+    "tavily_credits_estimated": 10
+  }
+}

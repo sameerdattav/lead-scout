@@ -1,0 +1,704 @@
+{
+  "run_id": "ny-8",
+  "input_id": "ny-8",
+  "status": "partial",
+  "stop_reason": "model_finished",
+  "finish_reason": "The qualify_firm budget is exhausted with 7 firms qualified (Oberon Securities, CSG Partners, Oaklins DeSilva+Phillips, Protegrity Advisors, Bentley Associates, Berenson, Brock Capital Group — all NY, ≤200 headcount), so further searching cannot add an 8th qualified firm.",
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 8
+  },
+  "n": 8,
+  "returned": 7,
+  "firms": [
+    {
+      "name": "Oaklins DeSilva+Phillips",
+      "domain": "desilvaphillips.com",
+      "website": "https://desilvaphillips.com",
+      "pages": [
+        "https://www.desilvaphillips.com",
+        "http://www.desilvaphillips.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Technology",
+        "Media",
+        "Marketing",
+        "Telecoms"
+      ],
+      "services": [
+        "Sell-side M&A",
+        "Buy-side M&A",
+        "Corporate finance"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We are investment bankers for technology, media and marketing companies. For nearly three decades we have helped our clients unlock billions of dollars in value through M&A.",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our TMT team in New York provides M&A and corporate finance services to technology, media and marketing companies.",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Our TMT team in New York provides M&A and corporate finance services",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "investment bankers for technology, media and marketing companies",
+          "verified": true,
+          "source_url": "https://www.desilvaphillips.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "what is changing in technology, media and telecoms",
+          "verified": true,
+          "source_url": "http://www.desilvaphillips.com"
+        }
+      ],
+      "reasoning": "Independent investment bank focused on TMT, offering M&A and corporate finance services; New York is the only office referenced on the site. Headcount not stated for the firm itself — the \"900 Oaklins investment bankers\" figure refers to the broader Oaklins network, not this firm."
+    },
+    {
+      "name": "CSG Partners",
+      "domain": "csgpartners.com",
+      "website": "https://csgpartners.com",
+      "pages": [
+        "https://www.csgpartners.com/esop-advisory-team/michael-bannon",
+        "https://www.csgpartners.com/esop-advisory-team/david-blauzvern",
+        "https://www.csgpartners.com/esop-advisory-team/nate-grow",
+        "https://www.csgpartners.com/esop-advisory-team/richard-harmon",
+        "https://www.csgpartners.com/esop-resources-news/csg-partners-at-25",
+        "https://www.csgpartners.com"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Healthcare",
+        "Consumer Goods",
+        "Construction",
+        "Manufacturing",
+        "Staffing",
+        "Media & Telecommunications",
+        "Government Contracting",
+        "Transportation & Logistics",
+        "Building Materials",
+        "Energy",
+        "Agriculture",
+        "Retail",
+        "Technology",
+        "Professional Services",
+        "Financial Services"
+      ],
+      "services": [
+        "ESOP advisory (leveraged ESOP transactions, plan formation)",
+        "ESOP M&A / shareholder liquidity",
+        "capital raising / transaction financing",
+        "valuation",
+        "succession planning",
+        "recapitalizations"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "became an independent, boutique investment bank",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com/esop-resources-news/csg-partners-at-25"
+        },
+        {
+          "field": "firm_type",
+          "quote": "we've earned our reputation as the nation's leading ESOP investment bank",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Michael is based out of CSG's New York headquarters.",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com/esop-advisory-team/michael-bannon"
+        },
+        {
+          "field": "sectors",
+          "quote": "closely-held healthcare, consumer goods, and industrial firms",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com/esop-advisory-team/michael-bannon"
+        },
+        {
+          "field": "sectors",
+          "quote": "middle-market construction, staffing, media, and government contracting firms",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com/esop-advisory-team/david-blauzvern"
+        },
+        {
+          "field": "sectors",
+          "quote": "transportation, logistics, building products, value-added distribution, professional services, and healthcare",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com/esop-advisory-team/nate-grow"
+        }
+      ],
+      "reasoning": "The firm's own history page states it became an independent boutique investment bank, and the homepage calls it the nation's leading ESOP investment bank; its main business is ESOP/M&A advisory with financing for middle-market companies. HQ is New York per the team bio, and no headcount is stated anywhere on the pages."
+    },
+    {
+      "name": "Oberon Securities, LLC",
+      "domain": "oberonsecurities.com",
+      "website": "https://oberonsecurities.com",
+      "pages": [
+        "https://oberonsecurities.com/about-us",
+        "https://oberonsecurities.com/team",
+        "https://oberonsecurities.com",
+        "https://oberonsecurities.com/services",
+        "https://oberonsecurities.com/industries",
+        "http://oberonsecurities.com/wp-content/uploads/2020/07/OberonNewsletter-May2019.pdf"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "70-70",
+      "sectors": [
+        "Aerospace, Defense, Government & Security",
+        "Business Services",
+        "Consumer & Retail",
+        "Technology / Fintech",
+        "Financial Institutions",
+        "Healthcare",
+        "Industrials"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A advisory",
+        "equity capital raising (private placements)",
+        "debt capital raising",
+        "restructuring / distressed advisory",
+        "valuation and fairness opinions"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "to become the “go to” investment bank for middle market businesses – capable of closing exceptional M&A and financing transactions",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Oberon is one of the largest New York City based mid-market investment banking firms",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "bringing together approximately 70 seasoned professionals in our offices in the heart of New York City",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/about-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "With 70+ senior people (and growing rapidly), Oberon is based in NYC",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Oberon Securities, LLC 445 Park Avenue Suite 4B New York, NY 10022",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Aerospace, Defense, Government & Security",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "Oberon works with a variety of business to business service models and outsourced solutions companies",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "our Consumer and Retail industry team works closely with our clients",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "advising financial institutions, fintech companies, asset managers, and specialty finance platforms",
+          "verified": true,
+          "source_url": "https://oberonsecurities.com/team"
+        }
+      ],
+      "reasoning": "Independent middle-market investment bank founded in 2001, headquartered at 445 Park Avenue in NYC, with ~70 professionals — squarely in the target profile. Services span sell-side/buy-side M&A, equity and debt financing, and restructuring/valuation advisory."
+    },
+    {
+      "name": "Protegrity Advisors",
+      "domain": "protegrityadvisors.com",
+      "website": "https://protegrityadvisors.com",
+      "pages": [
+        "https://www.protegrityadvisors.com/about-us",
+        "https://www.protegrityadvisors.com/contact",
+        "https://www.protegrityadvisors.com/blog/2023-09-14-protegrity-advisors-attracts-growth-capital-and-adds-to-leadership-and-advisory-teams-as-part-of-expansion-plans",
+        "https://www.protegrityadvisors.com",
+        "https://www.protegrityadvisors.com/blog/2019-12-09-protegrity-advisors-names-eric-langmack-vice-president",
+        "https://protegrityadvisors.com/blog/2024-11-20-protegrity-advisors-usa-and-iris-corporate-finance-netherlands-lead-srba-groups-cross-border-acquisition-of-majority-stake-in-us-based-corporate-construction-inc"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Melville",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "business valuation",
+        "pre-transaction / exit planning consultation"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Protegrity Advisors is a leading M&A advisory and business valuation firm serving businesses with revenue from $10 million to $100 million across a wide range of industries.",
+          "verified": true,
+          "source_url": "https://www.protegrityadvisors.com/about-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Protegrity Advisors specializes in mergers, acquisitions and valuations of mid-sized businesses across Long Island and abroad.",
+          "verified": true,
+          "source_url": "https://www.protegrityadvisors.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Corporate Headquarters Protegrity Advisors 225 Broadhollow Road Suite 110 Melville, New York 11747",
+          "verified": true,
+          "source_url": "https://www.protegrityadvisors.com/contact"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquartered on Long Island, we work with companies and family-owned businesses in New York, New Jersey, Connecticut, across the United States, and internationally.",
+          "verified": true,
+          "source_url": "https://www.protegrityadvisors.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "across a wide range of industries",
+          "verified": true,
+          "source_url": "https://www.protegrityadvisors.com/about-us"
+        }
+      ],
+      "reasoning": "The firm self-describes as an M&A advisory and business valuation firm (sell-side and buy-side M&A, valuations) for mid-sized companies, and explicitly differentiates itself from business brokers and investment banks, making ma_advisory the best fit. The contact page explicitly labels Melville, New York as the Corporate Headquarters (a 2023 blog post mentions Ronkonkoma, NY, also on Long Island). No explicit or countable headcount appears on the pages."
+    },
+    {
+      "name": "Bentley Associates L.P.",
+      "domain": "bentleylp.com",
+      "website": "https://bentleylp.com",
+      "pages": [
+        "https://www.bentleylp.com/team/managing-directors",
+        "https://www.bentleylp.com",
+        "https://www.bentleylp.com/careers/managing-directors",
+        "http://www.bentleylp.com/assignments",
+        "https://www.bentleylp.com/services/mergers-and-acquisitions",
+        "http://www.bentleylp.com/whyhirebentley"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "23-24",
+      "sectors": [
+        "building materials & services",
+        "business services",
+        "consumer/retail",
+        "financial services",
+        "gaming/casinos",
+        "health care",
+        "industrial/distribution",
+        "media/communications",
+        "power/energy",
+        "real estate/lodging",
+        "technology/internet/software",
+        "travel/leisure"
+      ],
+      "services": [
+        "sell-side M&A (exclusive company sales)",
+        "buy-side / acquisition advisory",
+        "private placements (equity, mezzanine, debt)",
+        "fund raising for funds (PE/VC/real estate/hedge funds)",
+        "financial advisory (valuations, M&A alternative studies, expert witness)"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Founded in 1990, our senior level investment bankers joined Bentley over the years from major Wall Street firms and boutique investment banks.",
+          "verified": true,
+          "source_url": "https://www.bentleylp.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "The M&A Advisor nominated Bentley as \"Boutique Investment Banking Firm of the Year.\"",
+          "verified": true,
+          "source_url": "https://www.bentleylp.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Bentley serves its client companies and sponsors solely as a financial advisor, and not as a principal.",
+          "verified": true,
+          "source_url": "https://www.bentleylp.com/services/mergers-and-acquisitions"
+        },
+        {
+          "field": "hq",
+          "quote": "437 Madison Avenue, 24th Floor New York, NY 10022",
+          "verified": true,
+          "source_url": "https://www.bentleylp.com/careers/managing-directors"
+        },
+        {
+          "field": "headcount",
+          "quote": "With 24 senior level investment bankers, Bentley has assembled the “critical mass” of experienced professionals to meet the needs of our clients.",
+          "verified": true,
+          "source_url": "https://www.bentleylp.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "Bentley is committed to having its 23 senior people actually execute the transaction",
+          "verified": true,
+          "source_url": "http://www.bentleylp.com/whyhirebentley"
+        },
+        {
+          "field": "sectors",
+          "quote": "With specialists in building materials & services, business services, consumer/retail, financial services, gaming/casinos, health care, industrial/distribution, media/communications, power/energy, real estate/lodging, technology/internet/software, and travel/leisure",
+          "verified": true,
+          "source_url": "http://www.bentleylp.com/whyhirebentley"
+        }
+      ],
+      "reasoning": "An independent, senior-led middle-market investment bank founded in 1990 (with affiliated broker-dealer Bentley Securities Corporation), offering M&A, private placements and fund raising — squarely a boutique investment bank, and externally recognized as such (\"Boutique Investment Banking Firm of the Year\"). Headquarters is explicitly 437 Madison Avenue, New York, NY, and the site states 23-24 senior level investment bankers."
+    },
+    {
+      "name": "Brock Capital Group",
+      "domain": "brockcapital.com",
+      "website": "https://brockcapital.com",
+      "pages": [
+        "https://brockcapital.com/contact-us",
+        "https://brockcapital.com/category/our-team",
+        "https://brockcapital.com/category/our-team/practices",
+        "https://brockcapital.com/category/our-team/industries",
+        "https://brockcapital.com/private-equity-vc",
+        "https://brockcapital.com/category/news"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "25-?",
+      "sectors": [
+        "Energy",
+        "Real Estate"
+      ],
+      "services": [
+        "Mergers & Acquisitions",
+        "Capital Markets / capital raising",
+        "Real Estate advisory",
+        "Corporate Advisory",
+        "M&A Consulting",
+        "Private Equity & VC advisory",
+        "Family Offices advisory",
+        "Independent Fiduciary services"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Investment Banking Capital Markets Mergers & Acquisitions Real Estate Advisory Services Corporate Advisory M&A Consulting Private Equity & VC",
+          "verified": true,
+          "source_url": "https://brockcapital.com/contact-us"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Co-head, Energy investment banking group",
+          "verified": true,
+          "source_url": "https://brockcapital.com/category/our-team/industries"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Providing M&A advisory services to existing shareholders/stakeholders to help in liquidity events and execute post-closing growth strategies",
+          "verified": true,
+          "source_url": "https://brockcapital.com/private-equity-vc"
+        },
+        {
+          "field": "hq",
+          "quote": "505 Park Avenue, 14th Floor, New York, NY 10022 Brock Capital Group",
+          "verified": true,
+          "source_url": "https://brockcapital.com/contact-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "* [Charles L. Brock](https://brockcapital.com/meet-our-experts/#Charles-L-Brock)",
+          "verified": true,
+          "source_url": "https://brockcapital.com/category/our-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "* [Alain Lebec](https://brockcapital.com/meet-our-experts/#Alain-Lebec)",
+          "verified": true,
+          "source_url": "https://brockcapital.com/category/our-team"
+        },
+        {
+          "field": "headcount",
+          "quote": "* [Jongsoo James Lee](https://brockcapital.co",
+          "verified": true,
+          "source_url": "https://brockcapital.com/category/our-team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Co-head, Energy investment banking group",
+          "verified": true,
+          "source_url": "https://brockcapital.com/category/our-team/industries"
+        },
+        {
+          "field": "sectors",
+          "quote": "* [Investment Banking](https://brockcapital.com/investment-banking/)\n  + [Capital Markets](https://brockcapital.com/capital-markets/)\n  + [Mergers & Acquisitions](https://brockcapital.com/mergers-acquisitions/)\n  + [Real Estate](https://brockcapital.com/real-estate/)",
+          "verified": true,
+          "source_url": "https://brockcapital.com/category/our-team"
+        }
+      ],
+      "reasoning": "Independent investment bank offering capital markets, M&A and advisory services from a single New York office; the team page lists 25 named members (list truncated, so likely more), fitting the boutique profile."
+    },
+    {
+      "name": "Berenson",
+      "domain": "berensonco.com",
+      "website": "https://berensonco.com",
+      "pages": [
+        "https://berensonco.com/contact",
+        "https://berensonco.com/our-team",
+        "https://berensonco.com/select-transactions",
+        "https://berensonco.com/capital-portfolio",
+        "https://berensonco.com/news/chris-dubyak-joins-berenson-as-vice-president",
+        "https://berensonco.com/news/sagewind-capital-and-berenson-lead-acquisition-of-the-athene-group"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "8-10",
+      "sectors": [
+        "technology",
+        "financial services / wealth management software"
+      ],
+      "services": [
+        "M&A / transaction advisory",
+        "capital raising",
+        "principal investments"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "hq",
+          "quote": "667 Madison Avenue New York, NY 10065",
+          "verified": true,
+          "source_url": "https://berensonco.com/contact"
+        },
+        {
+          "field": "headcount",
+          "quote": "Jeffrey L. Berenson\n\nFounder & Senior Managing Partner\n\nBrendan Ryan\n\nSenior Managing Partner\n\nJon Steele\n\nSenior Managing Partner\n\nIslam Zughayer\n\nSenior Managing Partner",
+          "verified": true,
+          "source_url": "https://berensonco.com/our-team"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Overview of Services Select Transactions Team Contact Us",
+          "verified": true,
+          "source_url": "https://berensonco.com/contact"
+        },
+        {
+          "field": "firm_type",
+          "quote": "announced today that they led the acquisition of The Athene Group",
+          "verified": true,
+          "source_url": "https://berensonco.com/news/sagewind-capital-and-berenson-lead-acquisition-of-the-athene-group"
+        },
+        {
+          "field": "firm_type",
+          "quote": "An investing heritage since 1990.",
+          "verified": true,
+          "source_url": "https://berensonco.com/capital-portfolio"
+        },
+        {
+          "field": "sectors",
+          "quote": "a software and services company serving the wealth management industry",
+          "verified": true,
+          "source_url": "https://berensonco.com/news/sagewind-capital-and-berenson-lead-acquisition-of-the-athene-group"
+        }
+      ],
+      "reasoning": "Site structure (Overview of Services, Select Transactions) and senior banker hires indicate an independent, small deal-advisory/investment banking firm based at 667 Madison Avenue, New York; it also maintains a principal-investing heritage, and no page explicitly states its type, so confidence is medium. Headcount: 8 members counted on the team page plus two professionals mentioned in news (a VP and an MD), i.e. roughly 8-10."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Loughlin Meghji + Company",
+      "domain": "loughlinmeghji.com",
+      "website": "https://loughlinmeghji.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Madison Park Group",
+      "domain": "madisonparkgroup.com",
+      "website": "https://madisonparkgroup.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Conway Del Genio Gries & Co.",
+      "domain": "cdgco.com",
+      "website": "https://cdgco.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Marlin & Associates",
+      "domain": "marlinllc.com",
+      "website": "https://marlinllc.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "David N. Deutsch & Co.",
+      "domain": "deutscheco.com",
+      "website": "https://deutscheco.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Résumé Writers of America",
+      "domain": "dbspecialists.com",
+      "website": "https://dbspecialists.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Chiron Partners LLC",
+      "domain": "childandchild.com",
+      "website": "https://childandchild.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Harris Williams",
+      "domain": "harriswilliams.com",
+      "website": "https://harriswilliams.com",
+      "pages": [
+        "https://www.harriswilliams.com/transactions/hcls-arlington-capital-partners-acquires-team-technologies-healthcare-m&a",
+        "https://www.harriswilliams.com/our-people",
+        "https://www.harriswilliams.com/press-and-news",
+        "https://www.harriswilliams.com/press-and-news?page=4",
+        "https://www.harriswilliams.com/zh-CN/press-and-news",
+        "https://www.harriswilliams.com/news"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [],
+      "services": [
+        "M&A advisory",
+        "private capital advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Harris Williams is a global investment bank specializing in M&A and private capital advisory services.",
+          "verified": true,
+          "source_url": "https://www.harriswilliams.com/transactions/hcls-arlington-capital-partners-acquires-team-technologies-healthcare-m&a"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Harris Williams LLC is a registered broker-dealer and member of FINRA and SIPC.",
+          "verified": true,
+          "source_url": "https://www.harriswilliams.com/transactions/hcls-arlington-capital-partners-acquires-team-technologies-healthcare-m&a"
+        }
+      ],
+      "reasoning": "The pages repeatedly describe an investment bank specializing in M&A and private capital advisory, fitting a boutique investment bank; however, no headquarters address or headcount is shown (only registered offices of its UK and German subsidiaries), so location fields are null."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 220.1,
+    "model_calls": 15,
+    "tokens_input": 61335,
+    "tokens_output": 16404,
+    "tokens_total": 77739,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 28084,
+        "output": 2333,
+        "calls": 7
+      },
+      "judge": {
+        "input": 33251,
+        "output": 14071,
+        "calls": 8
+      }
+    },
+    "tool_calls": 19,
+    "searches": 2,
+    "page_reads": 2,
+    "qualify_calls": 15,
+    "tavily_credits_estimated": 26
+  },
+  "shortfall": "7 of 8 firms verified; stopped because model_finished; 8 checked firms did not pass, 0 checks failed with errors"
+}

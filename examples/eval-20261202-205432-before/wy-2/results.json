@@ -1,0 +1,407 @@
+{
+  "run_id": "wy-2",
+  "input_id": "wy-2",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "WY"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 2,
+  "firms": [
+    {
+      "name": "Yellowstone Capital Advisors",
+      "domain": "yellowstonecapitaladvisors.com",
+      "website": "https://yellowstonecapitaladvisors.com",
+      "pages": [
+        "https://yellowstonecapitaladvisors.com/who-we-are/our-team",
+        "https://yellowstonecapitaladvisors.com/ycap-expands-board-of-advisors-gregory-hopkins-chad-carlson-and-john-chapman",
+        "https://yellowstonecapitaladvisors.com/yellowstone-capital-advisors-announces-another-happy-client-with-the-successful-sale-of-a-leading-bpo-company",
+        "https://yellowstonecapitaladvisors.com",
+        "https://yellowstonecapitaladvisors.com/news",
+        "https://yellowstonecapitaladvisors.com/who-we-are"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Jackson Hole",
+      "hq_state": "WY",
+      "hq_country": "US",
+      "headcount": "3-?",
+      "sectors": [
+        "Customer Experience",
+        "Business Process Outsourcing (BPO)",
+        "Fulfillment & Logistics"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We keep clients first through specialized investment banking services to help business owners with successful exits.",
+          "verified": true,
+          "source_url": "https://yellowstonecapitaladvisors.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Yellowstone Capital Advisors principals are licensed investment banking agents and members of the Alliance for Mergers and Acquisitions Advisors.",
+          "verified": true,
+          "source_url": "https://yellowstonecapitaladvisors.com/who-we-are"
+        },
+        {
+          "field": "hq",
+          "quote": "BASED IN JACKSON HOLE, WYOMING",
+          "verified": true,
+          "source_url": "https://yellowstonecapitaladvisors.com"
+        },
+        {
+          "field": "headcount",
+          "quote": "TREVOR ALLEN Managing Director ... SAM SCHWARTZ Director ... Tyler Case Investment Banking Associate",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "specialists in Mergers & Acquisitions who have succeeded as industry executives and operators within the Customer Experience, Business Process Outsourcing, and Fulfillment & Logistics industries.",
+          "verified": true,
+          "source_url": "https://yellowstonecapitaladvisors.com"
+        }
+      ],
+      "reasoning": "Independent, small M&A advisory that self-describes as providing investment banking services with licensed investment banking agents; team page shows a small team based in Jackson Hole, Wyoming, well within the 2-200 boutique profile."
+    },
+    {
+      "name": "OPC Capital Partners (Opulentia Capital LLC)",
+      "domain": "opccapitalpartners.com",
+      "website": "https://opccapitalpartners.com",
+      "pages": [
+        "https://opccapitalpartners.com/about-us",
+        "https://opccapitalpartners.com/goranpregelj-our-people",
+        "https://opccapitalpartners.com/about-us2",
+        "https://opccapitalpartners.com/mergersandacquisitions",
+        "https://opccapitalpartners.com/xander-r-young",
+        "https://opccapitalpartners.com/our-business"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "Sheridan",
+      "hq_state": "WY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Industry agnostic",
+        "Transportation",
+        "Food & Beverage",
+        "Industrials",
+        "Manufacturing",
+        "Construction",
+        "Real Estate",
+        "Wholesale",
+        "Distribution"
+      ],
+      "services": [
+        "buy-side M&A advisory",
+        "off-market acquisition sourcing",
+        "capital raising",
+        "due diligence and transaction legals",
+        "post-acquisition integration",
+        "management buyouts",
+        "private-to-public transactions"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "OPC CAPITAL PARTNERS IS A BUY-SIDE ADVISORY AND ACQUISITION FIRM WITH A TRACK RECORD OF 100+ BUSINESSES, IN 32 DIFFERENT INDUSTRIES AND 12 DIFFERENT COUNTRIES.",
+          "verified": true,
+          "source_url": "https://opccapitalpartners.com/about-us2"
+        },
+        {
+          "field": "firm_type",
+          "quote": "OPC Capital Partners is a purely buy-side focused advisory and investment firm that deploys its resources into buy & build strategies with ambitious entrepreneurs, corporations and Private Equity firms through its proprietary “Buy Build Sell™” approach.",
+          "verified": true,
+          "source_url": "https://opccapitalpartners.com/about-us2"
+        },
+        {
+          "field": "hq",
+          "quote": "USA – 1309 Coffeen Avenue, STE 1200, Sheridan, WY82801. USA.",
+          "verified": true,
+          "source_url": "https://opccapitalpartners.com/goranpregelj-our-people"
+        },
+        {
+          "field": "sectors",
+          "quote": "As an industry agnostic company, over the last 14 years we have invested across 32 different industries",
+          "verified": true,
+          "source_url": "https://opccapitalpartners.com/our-business"
+        }
+      ],
+      "reasoning": "Self-described buy-side M&A/acquisition advisory firm running a proprietary \"Buy, Build, Sell\" model (sourcing, capital raising, due diligence, integration); advisory appears to be its main line even though it also invests. HQ address given on every page is Sheridan, WY, USA; headcount is not stated and only individual bios (not a full team page) are shown, so it stays null."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Jackson Hole Advisors",
+      "domain": "jacksonholeadvisors.com",
+      "website": "https://jacksonholeadvisors.com",
+      "pages": [
+        "https://jacksonholeadvisors.com"
+      ],
+      "status": "review",
+      "reason": "type:other_or_unclear",
+      "firm_type": "other_or_unclear",
+      "hq_city": "Grover",
+      "hq_state": "WY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "publicly traded companies"
+      ],
+      "services": [
+        "standard market-valuation service (information to influence market valuation)",
+        "capital market advisory / stock management program including capital market strategies"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "CAPITAL MARKET ADVISORY SERVICE  The most comprehensive stock management program available including capital market strategies",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our mission is to assist public companies in understanding the market and those market specific conditions that affect value and provide the direction and support necessary to maximize market valuation.",
+          "verified": true,
+          "source_url": "https://jacksonholeadvisors.com"
+        },
+        {
+          "field": "hq",
+          "quote": "700 Private Treaty Lane  P.O. Box 38  Grover, WY  83122",
+          "verified": true,
+          "source_url": "https://jacksonholeadvisors.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our understanding of the needs of pubicly traded companies and our depth and understanding of the markets allows us to excel in what we do.",
+          "verified": true,
+          "source_url": "https://jacksonholeadvisors.com"
+        }
+      ],
+      "reasoning": "The sparse homepage describes a \"stock management program\" aimed at maximizing market valuation for public companies — closer to investor-relations/market-valuation advisory than M&A, capital raising, or restructuring — so it does not fit any target category cleanly. Headquarters is clearly Grover, WY, but only a thin, dated homepage is available and no headcount information is given."
+    },
+    {
+      "name": "Alpina Capital, LLC",
+      "domain": "alpinacapital.com",
+      "website": "https://alpinacapital.com",
+      "pages": [
+        "https://www.alpinacapital.com/services",
+        "https://www.alpinacapital.com/industries",
+        "https://www.alpinacapital.com/privacy-policy",
+        "https://alpinacapital.com/privacy-policy",
+        "https://www.alpinacapital.com",
+        "https://www.alpinacapital.com/transactions-index"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Telecommunications",
+        "Wireless Spectrum",
+        "Tower Infrastructure",
+        "Fiber"
+      ],
+      "services": [
+        "Sell-side M&A",
+        "Mergers & Acquisitions advisory",
+        "Capital formation / private placements of equity and debt",
+        "Financial restructuring",
+        "Strategic advisory (capital structure review, fairness opinions, business valuations)",
+        "Spectrum and tower transaction advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Alpina Capital is an investment banking firm offering customized approaches to achieving value. We specialize in mergers, acquisitions, private placements of equity and debt, restructuring and advisory services for both domestic and international companies in the telecommunications markets.",
+          "verified": true,
+          "source_url": "https://www.alpinacapital.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "### Specialized Investment Banking Services",
+          "verified": true,
+          "source_url": "https://www.alpinacapital.com/services"
+        },
+        {
+          "field": "sectors",
+          "quote": "for both domestic and international companies in the telecommunications markets",
+          "verified": true,
+          "source_url": "https://www.alpinacapital.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "# Telecom ... # Wireless Spectrum ... # Tower Infrastructure ... # Fiber",
+          "verified": false,
+          "source_url": null
+        }
+      ],
+      "reasoning": "The site self-describes Alpina as an independent investment banking firm specializing in M&A, private placements, restructuring and advisory, focused on telecom (telecom, wireless spectrum, tower infrastructure, fiber), which fits boutique_investment_bank. No pages show a headquarters address or any headcount/team information, so those fields are null, hence medium confidence."
+    },
+    {
+      "name": "Rockingstone Advisors LLC",
+      "domain": "rockingstoneadvisors.com",
+      "website": "https://rockingstoneadvisors.com",
+      "pages": [
+        "https://rockingstoneadvisors.com/about-us",
+        "https://rockingstoneadvisors.com/investor-quarterly-archives/92-2018-q1-investor-quarterly/file",
+        "https://rockingstoneadvisors.com/adv-2a-and-2b-2020",
+        "https://www.rockingstoneadvisors.com/investor-quarterly-archives/18-2013-4q-investor-quarterly/file",
+        "https://rockingstoneadvisors.com",
+        "https://www.rockingstoneadvisors.com/our-process/portfolio-monitoring-and-risk-management-strategy"
+      ],
+      "status": "rejected",
+      "reason": "type:hedge_fund_or_asset_manager",
+      "firm_type": "hedge_fund_or_asset_manager",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "IT and Business Services",
+        "Transactional Processors",
+        "Information Services"
+      ],
+      "services": [
+        "multi-asset investment strategies",
+        "separate account management",
+        "portfolio monitoring and risk management"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "As an SEC-registered investment advisor, we provide multi-asset investment strategies to individuals, families and small institutions through separate accounts.",
+          "verified": true,
+          "source_url": "https://rockingstoneadvisors.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "covering IT and Business Services, Transactional Processors, and Information Services",
+          "verified": true,
+          "source_url": "https://rockingstoneadvisors.com/about-us"
+        }
+      ],
+      "reasoning": "The site describes an SEC-registered investment advisor running multi-asset strategies in separate accounts (plus investor-quarterly market commentary and an Form ADV brochure) — an asset manager, not an M&A/capital/restructuring advisory. No office location or headcount is stated on the provided pages."
+    },
+    {
+      "name": "Tidal Partners LLC",
+      "domain": "tidalpartners.com",
+      "website": "https://tidalpartners.com",
+      "pages": [
+        "https://www.tidalpartners.com/contact-us",
+        "https://www.tidalpartners.com/team/matt-stoner",
+        "https://www.tidalpartners.com/team/david-handler",
+        "https://www.tidalpartners.com/category/press-release",
+        "https://www.tidalpartners.com/rajeev-singh-molares-joins-tidal-partners",
+        "https://www.tidalpartners.com"
+      ],
+      "status": "rejected",
+      "reason": "outside_criteria:state:CA",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Palo Alto",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "technology"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising (e.g., convertible notes offering advisory)"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Tidal Partners is a next-generation M&A strategic advisory boutique driving long-term value creation for its clients against the backdrop of accelerating digital transformation.",
+          "verified": true,
+          "source_url": "https://www.tidalpartners.com/rajeev-singh-molares-joins-tidal-partners"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Tidal Partners LLC, member FINRA / SIPC",
+          "verified": true,
+          "source_url": "https://www.tidalpartners.com/team/matt-stoner"
+        },
+        {
+          "field": "hq",
+          "quote": "PALO ALTO, Calif.--(BUSINESS WIRE)--Tidal Partners co-founders David Handler and David Neequaye are pleased to announce",
+          "verified": true,
+          "source_url": "https://www.tidalpartners.com/category/press-release"
+        },
+        {
+          "field": "sectors",
+          "quote": "start a firm focused on advising technology companies on mergers and acquisitions",
+          "verified": true,
+          "source_url": "https://www.tidalpartners.com/category/press-release"
+        }
+      ],
+      "reasoning": "The firm self-describes as a \"next-generation M&A strategic advisory boutique,\" is a FINRA/SIPC-member broker-dealer, and acts as lead financial advisor on large M&A and financing deals, fitting an independent boutique investment bank. Its Palo Alto, California location is consistently shown as the dateline on its own press releases, and the focus is technology-sector M&A."
+    },
+    {
+      "name": "CT Acquisitions",
+      "domain": null,
+      "status": "unresolved",
+      "reason": "could not find the firm's own website"
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 278.6,
+    "model_calls": 17,
+    "tokens_input": 70539,
+    "tokens_output": 11401,
+    "tokens_total": 81940,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 50324,
+        "output": 1804,
+        "calls": 10
+      },
+      "judge": {
+        "input": 20215,
+        "output": 9597,
+        "calls": 7
+      }
+    },
+    "tool_calls": 18,
+    "searches": 7,
+    "page_reads": 2,
+    "qualify_calls": 9,
+    "tavily_credits_estimated": 18
+  }
+}

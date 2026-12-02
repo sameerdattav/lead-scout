@@ -1,0 +1,373 @@
+{
+  "run_id": "mn-2",
+  "input_id": "mn-2",
+  "status": "complete",
+  "stop_reason": "target_reached",
+  "finish_reason": null,
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "MN"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 2
+  },
+  "n": 2,
+  "returned": 2,
+  "firms": [
+    {
+      "name": "Cherry Tree & Associates",
+      "domain": "cherrytree.com",
+      "website": "https://cherrytree.com",
+      "pages": [
+        "https://cherrytree.com/ib-team/michael-amelio",
+        "https://www.cherrytree.com/contact",
+        "https://cherrytree.com/about",
+        "https://cherrytree.com/about-us-3",
+        "https://cherrytree.com/services/consumer",
+        "https://cherrytree.com/wp-content/uploads/2015/04/5_StarWM_handout2017.pdf"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Minneapolis",
+      "hq_state": "MN",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Consumer Products",
+        "Food and Beverage",
+        "E-Commerce & Retail",
+        "Education"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "capital raising / financing",
+        "strategic advisory"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "the firm expanded into investment banking in 1996, which has become its primary business line. The firm specializes in serving business owners, financial sponsors, and large corporations in their M&A transactions, funding efforts and other advisory roles.",
+          "verified": true,
+          "source_url": "https://cherrytree.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "Cherry Tree, headquartered in Minneapolis, Minnesota, was founded in 1980",
+          "verified": true,
+          "source_url": "https://cherrytree.com/about"
+        },
+        {
+          "field": "sectors",
+          "quote": "Consumer Products",
+          "verified": true,
+          "source_url": "https://cherrytree.com/services/consumer"
+        },
+        {
+          "field": "sectors",
+          "quote": "Food and Beverage",
+          "verified": true,
+          "source_url": "https://cherrytree.com/services/consumer"
+        },
+        {
+          "field": "sectors",
+          "quote": "E-Commerce & Retail",
+          "verified": true,
+          "source_url": "https://cherrytree.com/services/consumer"
+        }
+      ],
+      "reasoning": "Independent investment banking firm whose primary business line is M&A and financing advisory (founded as a PE/VC firm in 1980 but investment banking became primary in 1996), with a wealth management affiliate on the side; explicitly headquartered in Minneapolis, Minnesota. No headcount is stated or countable from the provided pages."
+    },
+    {
+      "name": "Quazar, Inc.",
+      "domain": "quazarinc.com",
+      "website": "https://quazarinc.com",
+      "pages": [
+        "http://quazarinc.com/contact",
+        "https://quazarinc.com/nassau-foods",
+        "https://quazarinc.com/felling-trailers",
+        "https://quazarinc.com/aggressive-engineering-inc",
+        "https://quazarinc.com/rapid-packaging",
+        "https://quazarinc.com/set-announcement"
+      ],
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Minneapolis",
+      "hq_state": "MN",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Manufacturing",
+        "Distribution",
+        "Business Services",
+        "Technology",
+        "Software",
+        "Consumer",
+        "Financial Services",
+        "Construction",
+        "Agriculture"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "is a Minneapolis-based Investment Bank founded in 1990",
+          "verified": true,
+          "source_url": "https://quazarinc.com/nassau-foods"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Quazar provides both sell-side and buy-side advisory services to companies in the lower middle and middle-market.",
+          "verified": true,
+          "source_url": "https://quazarinc.com/nassau-foods"
+        },
+        {
+          "field": "hq",
+          "quote": "505 US Hwy 169Suite 595Minneapolis, MN 55441",
+          "verified": true,
+          "source_url": "http://quazarinc.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "manufacturing, distribution, business services, technology, and consumer",
+          "verified": true,
+          "source_url": "https://quazarinc.com/nassau-foods"
+        },
+        {
+          "field": "sectors",
+          "quote": "Manufacturing, Distribution, Software, Technology, Financial Services, Construction, Agriculture, and Business Services",
+          "verified": true,
+          "source_url": "https://quazarinc.com/felling-trailers"
+        }
+      ],
+      "reasoning": "Quazar self-describes as an independent \"Minneapolis-based Investment Bank\" founded in 1990 providing sell-side and buy-side M&A advisory to privately-held lower middle and middle-market companies, which fits the boutique investment bank profile. Location is unambiguous from the contact page; no headcount is stated and no team page content was provided."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Prestwick Partners",
+      "domain": "prestwickpartners.net",
+      "website": "https://prestwickpartners.net",
+      "pages": [
+        "https://prestwickpartners.net/team/ingo-schulz",
+        "https://prestwickpartners.net/team/mike-groppetti",
+        "https://prestwickpartners.net/team/fritz-richards",
+        "https://prestwickpartners.net/about",
+        "https://prestwickpartners.net/team",
+        "https://prestwickpartners.net/transactions"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": "8-8",
+      "sectors": [
+        "consumer products",
+        "business and industrial services",
+        "diversified manufacturing",
+        "specialty distribution",
+        "niche manufacturing",
+        "technology",
+        "capital equipment",
+        "business services",
+        "industrial",
+        "building products",
+        "food",
+        "software",
+        "aerospace and defense",
+        "automotive aftermarket",
+        "healthcare",
+        "industrial distribution",
+        "greenhouse-grown produce"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side representation",
+        "recapitalizations",
+        "private placements",
+        "fairness opinions"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Prestwick has a national practice focused on providing sell-side M&A advisory services to the middle market.",
+          "verified": true,
+          "source_url": "https://prestwickpartners.net/about"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Prestwick initiated this transaction and acted as the exclusive financial advisor to Vintage Air and its private equity owner, Mangrove Equity Partners. Prestwick designed an M&A process, prepared marketing materials, evaluated acquisition proposals, and negotiated the transaction",
+          "verified": true,
+          "source_url": "https://prestwickpartners.net/transactions"
+        },
+        {
+          "field": "sectors",
+          "quote": "consumer products, business and industrial services, diversified manufacturing, and specialty distribution",
+          "verified": true,
+          "source_url": "https://prestwickpartners.net/team/ingo-schulz"
+        },
+        {
+          "field": "sectors",
+          "quote": "niche manufacturing, technology, capital equipment, business services, industrial, building products, consumer products, food and software",
+          "verified": true,
+          "source_url": "https://prestwickpartners.net/team/mike-groppetti"
+        },
+        {
+          "field": "sectors",
+          "quote": "building products, industrial services, aerospace and defense, automotive aftermarket",
+          "verified": true,
+          "source_url": "https://prestwickpartners.net/team/fritz-richards"
+        }
+      ],
+      "reasoning": "Independent middle-market investment bank (co-founded 2003) whose core business is sell-side M&A advisory for private equity groups, entrepreneurs and corporations; headquarters is not stated on the provided pages (Minneapolis references relate to a co-founder's prior law firm). Headcount of 8 is a minimum based on counting professionals visible on the team page, which appears truncated."
+    },
+    {
+      "name": "Franklin Partners",
+      "domain": "franklinpartners.com",
+      "website": "https://franklinpartners.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Allison-Williams Company",
+      "domain": "allison-williams.com",
+      "website": "https://allison-williams.com",
+      "pages": [],
+      "status": "review",
+      "reason": "no_site_content"
+    },
+    {
+      "name": "Hennepin Partners",
+      "domain": "hennepinpartners.com",
+      "website": "https://hennepinpartners.com",
+      "pages": [
+        "https://hennepinpartners.com/team",
+        "https://hennepinpartners.com/transactions/strive",
+        "https://hennepinpartners.com/news/press-releases/hennepin-partners-advises-portu-sunberg-on-its-merger-with-ib",
+        "https://hennepinpartners.com/news/press-releases/hennepin-partners-advises-valley-minerals-on-its-acquisition-by-mississippi-lime-company",
+        "https://hennepinpartners.com/news/press-releases/hennepin-advises-barr-geospatial-solutionson-its-sale-to-pnc-riverarch",
+        "https://hennepinpartners.com/transactions"
+      ],
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "ma_advisory",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Industrials",
+        "Healthcare",
+        "Software/SaaS",
+        "Technology-enabled services",
+        "IT products and services",
+        "e-Commerce & direct marketing"
+      ],
+      "services": [
+        "sell-side M&A",
+        "mergers & acquisitions advisory",
+        "divestitures",
+        "recapitalization advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "We have advised middle market companies worldwide, completing hundreds of transactions involving strategic and financial clients and counterparties.",
+          "verified": true,
+          "source_url": "https://hennepinpartners.com/team"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Hennepin Partners acted as Valley Minerals' exclusive financial advisor",
+          "verified": true,
+          "source_url": "https://hennepinpartners.com/news/press-releases/hennepin-partners-advises-valley-minerals-on-its-acquisition-by-mississippi-lime-company"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Hennepin Partners was the lead financial advisor to Barr GeoSpatial",
+          "verified": true,
+          "source_url": "https://hennepinpartners.com/news/press-releases/hennepin-advises-barr-geospatial-solutionson-its-sale-to-pnc-riverarch"
+        },
+        {
+          "field": "firm_type",
+          "quote": "30+ years of investment banking",
+          "verified": true,
+          "source_url": "https://hennepinpartners.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Industrial products",
+          "verified": true,
+          "source_url": "https://hennepinpartners.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Healthcare",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Software/SaaS",
+          "verified": true,
+          "source_url": "https://hennepinpartners.com/team"
+        },
+        {
+          "field": "sectors",
+          "quote": "Technology-enabled services",
+          "verified": true,
+          "source_url": "https://hennepinpartners.com/team"
+        }
+      ],
+      "reasoning": "An independent firm whose pages show only middle-market M&A, sale and recapitalization advisory engagements (\"exclusive financial advisor\", \"lead financial advisor\"), with no capital raising, trading, or investing activity — an M&A advisory shop. No office address for the firm itself and no countable full team list appear on the provided pages, so HQ and headcount are null and confidence is medium."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 917.9,
+    "model_calls": 10,
+    "tokens_input": 30824,
+    "tokens_output": 10166,
+    "tokens_total": 40990,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 14375,
+        "output": 1950,
+        "calls": 6
+      },
+      "judge": {
+        "input": 16449,
+        "output": 8216,
+        "calls": 4
+      }
+    },
+    "tool_calls": 11,
+    "searches": 4,
+    "page_reads": 1,
+    "qualify_calls": 6,
+    "tavily_credits_estimated": 13
+  }
+}

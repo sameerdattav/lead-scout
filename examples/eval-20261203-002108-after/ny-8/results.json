@@ -1,0 +1,1081 @@
+{
+  "run_id": "ny-8",
+  "input_id": "ny-8",
+  "status": "partial",
+  "stop_reason": "model_finished",
+  "finish_reason": "Seven firms qualified and all 15 qualify_firm calls are exhausted, so the 8-firm target is no longer reachable in this run.",
+  "crash": null,
+  "criteria": {
+    "country": "US",
+    "states": [
+      "NY"
+    ],
+    "firm_types": [
+      "boutique_investment_bank",
+      "ma_advisory",
+      "capital_advisory",
+      "restructuring_advisory"
+    ],
+    "max_headcount": 200,
+    "sectors": [],
+    "n": 8
+  },
+  "n": 8,
+  "returned": 7,
+  "firms": [
+    {
+      "name": "Windsor Drake",
+      "domain": "windsordrake.com",
+      "website": "https://windsordrake.com",
+      "pages": [
+        "https://windsordrake.com/services",
+        "https://windsordrake.com/strategic-advisory",
+        "https://windsordrake.com",
+        "https://windsordrake.com/best-ma-advisors-new-york",
+        "https://windsordrake.com/sell-side-mergers-and-acquisitions",
+        "https://windsordrake.com/technology-m-and-a"
+      ],
+      "given_domain": "windsordrake.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "fintech",
+        "payments",
+        "software",
+        "cybersecurity",
+        "AI",
+        "technology",
+        "medtech",
+        "consumer",
+        "specialty finance"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "recapitalizations",
+        "management buyouts / ownership transitions",
+        "strategic alternatives advisory",
+        "exit planning & pre-market positioning",
+        "unsolicited offer response",
+        "corporate development & partnerships"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "an independent sell-side M&A advisory firm built for a single purpose, advising exclusively on sell-side mergers and acquisitions",
+          "verified": true,
+          "source_url": "https://windsordrake.com/sell-side-mergers-and-acquisitions"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Windsor Drake acts for sellers only. No lending relationships, no buy-side mandates and",
+          "verified": true,
+          "source_url": "https://windsordrake.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Windsor Drake advises founders and owners on the sale of their companies. Sell-side only, led by senior bankers on every mandate, with offices in New York and Toronto.",
+          "verified": true,
+          "source_url": "https://windsordrake.com"
+        },
+        {
+          "field": "hq",
+          "quote": "New York (375 Park Avenue) and Toronto",
+          "verified": true,
+          "source_url": "https://windsordrake.com/best-ma-advisors-new-york"
+        },
+        {
+          "field": "sectors",
+          "quote": "Windsor Drake works on the sell side only, for founder-led software, fintech and technology companies with enterprise values between $5 million and $300 million.",
+          "verified": true,
+          "source_url": "https://windsordrake.com/sell-side-mergers-and-acquisitions"
+        },
+        {
+          "field": "sectors",
+          "quote": "Fintech, payments, software (plus medtech, consumer and specialty finance)",
+          "verified": true,
+          "source_url": "https://windsordrake.com/best-ma-advisors-new-york"
+        }
+      ],
+      "reasoning": "Independent, sell-side-only M&A advisory firm self-branded as a New York fintech investment bank; New York is the first-listed office (Toronto secondary), and the site shows no headcount or team page."
+    },
+    {
+      "name": "Drake Star",
+      "domain": "drakestar.com",
+      "website": "https://drakestar.com",
+      "pages": [
+        "https://www.drakestar.com/leadership-team",
+        "https://www.drakestar.com/leadership",
+        "https://www.drakestar.com/where-we-are",
+        "https://www.drakestar.com/our-work/verified-person",
+        "https://www.drakestar.com/news/drake-star-wins-boutique-investment-banking-firm-of-the-year",
+        "https://www.drakestar.com/news/drake-star-welcomes-james-hill-as-partner-based-in-london"
+      ],
+      "given_domain": "drakestar.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Artificial Intelligence",
+        "Software/SaaS",
+        "FinTech",
+        "Digital Media",
+        "Digital Services",
+        "HR Tech",
+        "Industrial Tech",
+        "Retail Tech",
+        "Consumer & Retail Tech"
+      ],
+      "services": [
+        "M&A advisory",
+        "corporate finance"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Drake Star is a leading global investment banking firm serving the technology sector.",
+          "verified": true,
+          "source_url": "https://www.drakestar.com/leadership"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Drake Star was honored in the category **Boutique Investment Banking Firm of the Year.**",
+          "verified": true,
+          "source_url": "https://www.drakestar.com/news/drake-star-wins-boutique-investment-banking-firm-of-the-year"
+        },
+        {
+          "field": "sectors",
+          "quote": "Drake Star is a leading tech-focused investment bank with deep sector expertise across Artificial Intelligence, Software/SaaS, FinTech, Digital Media, HR Tech, Industrial Tech, Retail Tech, and more.",
+          "verified": true,
+          "source_url": "https://www.drakestar.com/news/drake-star-wins-boutique-investment-banking-firm-of-the-year"
+        },
+        {
+          "field": "hq",
+          "quote": "With offices in the United States, United Kingdom, France, and Germany, Drake Star extends its global presence to serve our clients’ strategic and financial objectives.",
+          "verified": false,
+          "source_url": "https://www.drakestar.com/leadership",
+          "guard": "does not name the claimed city, state or an address"
+        },
+        {
+          "field": "hq",
+          "quote": "**New York, Munich | June 26th, 2026 –**",
+          "verified": true,
+          "source_url": "https://www.drakestar.com/news/drake-star-wins-boutique-investment-banking-firm-of-the-year"
+        }
+      ],
+      "reasoning": "Pages consistently describe Drake Star as a global, tech-focused investment banking firm (self-described boutique investment banking firm), which matches boutique_investment_bank. No office is explicitly marked as headquarters, but the US is the first-listed office, the CEO is based in New York, and the firm news dateline leads with New York, so New York, NY is used as the principal office; headcount is not stated on the pages."
+    },
+    {
+      "name": "FE International",
+      "domain": "feinternational.com",
+      "website": "https://feinternational.com",
+      "pages": [
+        "https://www.feinternational.com/about-us",
+        "https://www.feinternational.com/industries/agency-marketing-solutions",
+        "https://www.feinternational.com/blog/allan-mooney-partner-fe-international",
+        "https://www.feinternational.com",
+        "https://www.feinternational.com/services/private-sales-and-acquisitions",
+        "https://www.feinternational.com/services/investment-banking"
+      ],
+      "given_domain": "feinternational.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Technology",
+        "SaaS",
+        "FinTech",
+        "EdTech",
+        "Ecommerce & Consumer Products",
+        "Agency & Marketing Solutions",
+        "Marketplace Apps",
+        "Digital Assets"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "private capital placement",
+        "valuation services",
+        "due diligence services",
+        "early stage fundraising (Funden)",
+        "self-serve M&A platform"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Boutique strategic advisor offering a multitude of services.",
+          "verified": true,
+          "source_url": "https://www.feinternational.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "FE International, a leading technology M&A advisory firm",
+          "verified": true,
+          "source_url": "https://www.feinternational.com/blog/allan-mooney-partner-fe-international"
+        },
+        {
+          "field": "firm_type",
+          "quote": "FE Capital Markets LLC, an SEC-registered broker-dealer and FINRA member, provides full service investment banking to middle market technology transactions and investments. We are an independent firm",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "hq",
+          "quote": "With its headquarters in New York and locations in London, Miami, San Francisco, Warsaw, and Mumbai",
+          "verified": true,
+          "source_url": "https://www.feinternational.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "Founded in 2010, FE International is an award-winning strategic advisor for technology businesses.",
+          "verified": true,
+          "source_url": "https://www.feinternational.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "We have a deep level of expertise representing owners of agency and marketing solutions.",
+          "verified": true,
+          "source_url": "https://www.feinternational.com/industries/agency-marketing-solutions"
+        },
+        {
+          "field": "sectors",
+          "quote": "Covering the full spectrum of global financial technology and cybersecurity services.",
+          "verified": true,
+          "source_url": "https://www.feinternational.com"
+        }
+      ],
+      "reasoning": "Independent, self-described boutique strategic advisor and technology M&A advisory firm with an SEC-registered broker-dealer arm (FE Capital Markets) providing middle-market investment banking, M&A, and private capital placement; headquartered in New York. Headcount is not stated or countable on these pages."
+    },
+    {
+      "name": "Berkery Noyes (Berkery, Noyes & Co., LLC)",
+      "domain": "berkerynoyes.com",
+      "website": "https://berkerynoyes.com",
+      "pages": [
+        "https://berkerynoyes.com/team",
+        "https://berkerynoyes.com/about-berkery-noyes",
+        "https://berkerynoyes.com",
+        "https://berkerynoyes.com/services",
+        "https://berkerynoyes.com/pr_officemove",
+        "https://berkerynoyes.com/pr_89"
+      ],
+      "given_domain": "berkerynoyes.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "30-?",
+      "sectors": [
+        "software",
+        "online & mobile",
+        "media & marketing",
+        "education",
+        "financial technology",
+        "healthcare",
+        "human capital",
+        "consumer & retail"
+      ],
+      "services": [
+        "sell-side M&A advisory",
+        "buy-side M&A representation",
+        "debt and equity financing",
+        "valuation & fairness opinions",
+        "financial consulting"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "As an independent, privately held investment bank, Berkery Noyes is free to focus on delivering superior service to clients seeking M&A, debt and equity financing, and financial consulting services",
+          "verified": true,
+          "source_url": "https://berkerynoyes.com/about-berkery-noyes"
+        },
+        {
+          "field": "hq",
+          "quote": "Berkery, Noyes & Co., LLC, the New York-based investment bank, is relocating its headquarters to 245 Park Avenue",
+          "verified": true,
+          "source_url": "https://berkerynoyes.com/pr_officemove"
+        },
+        {
+          "field": "headcount",
+          "quote": "The firm’s managing directors are experts in their particular vertical markets, supported by a staff of more than 30 transaction management professionals.",
+          "verified": true,
+          "source_url": "https://berkerynoyes.com/pr_officemove"
+        },
+        {
+          "field": "sectors",
+          "quote": "eight core industries: software, online & mobile, media & marketing, education, financial technology, healthcare, human capital, and consumer & retail",
+          "verified": true,
+          "source_url": "https://berkerynoyes.com/about-berkery-noyes"
+        }
+      ],
+      "reasoning": "Pages explicitly describe an independent, privately held investment bank specializing in M&A, debt/equity financing and valuation, headquartered in New York; fits boutique_investment_bank. Headcount: only the statement of 'more than 30 transaction management professionals' (plus MDs) is available, so a minimum of 30 with no reliable upper bound."
+    },
+    {
+      "name": "The NYBB Group",
+      "domain": "thenybbgroup.com",
+      "website": "https://thenybbgroup.com",
+      "pages": [
+        "https://thenybbgroup.com/cpe-contact-us",
+        "https://thenybbgroup.com/about-us/our-professionals/luis-de-la-prida-mba-managing-partner",
+        "https://thenybbgroup.com/about-us/our-professionals",
+        "https://thenybbgroup.com/join-us",
+        "https://thenybbgroup.com",
+        "https://thenybbgroup.com/blog"
+      ],
+      "given_domain": "nybbgroup.com",
+      "domain_source": "name_lookup",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "Melville",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "11-17",
+      "sectors": [
+        "healthcare",
+        "business services",
+        "construction"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "business valuation",
+        "exit planning / exit strategies",
+        "commercial real estate transactions"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The NYBB Group is a full-service, boutique merger and acquisition and business advisory firm dedicated to serving the lower middle market",
+          "verified": true,
+          "source_url": "https://thenybbgroup.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "NYBB was established in 2003 and specializes in the confidential sale, acquisition, and valuation of small to mid-sized privately held businesses.",
+          "verified": true,
+          "source_url": "https://thenybbgroup.com/join-us"
+        },
+        {
+          "field": "hq",
+          "quote": "Mailing Address: 25 Melville Park Road Suite. 82, Melville, New York 11747",
+          "verified": true,
+          "source_url": "https://thenybbgroup.com/cpe-contact-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "Our Professionals Managing Partners Anthony J. Citrolo, CEPA, CPA, CM&AA, CEMC Managing Partner ... Luis de la Prida, MBA Managing Partner ... Kyle Griffith, MCBI, CBI, CM&AP Managing Partner ... Business Intermediaries Beth A. Reichgott, MBA ... Executive Administrators Karen Libby Engagement Manager",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Specializing in the healthcare and business services sectors, Luis represents clients with annual revenues ranging from $5 million to $50 million",
+          "verified": true,
+          "source_url": "https://thenybbgroup.com/about-us/our-professionals/luis-de-la-prida-mba-managing-partner"
+        },
+        {
+          "field": "sectors",
+          "quote": "Geri Gregor, CPA Construction Practice Leader",
+          "verified": true,
+          "source_url": "https://thenybbgroup.com/about-us/our-professionals"
+        }
+      ],
+      "reasoning": "Self-described boutique M&A and business advisory firm serving the lower middle market, with sell-side/buy-side engagements and valuations; Melville, NY is the only address shown. Team page lists 11 core professionals (3 managing partners, 4 intermediaries, 4 administrators) plus 6 affiliated consultants, supporting an 11-17 range."
+    },
+    {
+      "name": "CSG Partners",
+      "domain": "csgpartners.com",
+      "website": "https://csgpartners.com",
+      "pages": [
+        "https://www.csgpartners.com/esop-advisory-team",
+        "https://www.csgpartners.com/esop-advisory-team/steven-golden",
+        "https://www.csgpartners.com/esop-advisory-team/michael-bannon",
+        "https://www.csgpartners.com/contact",
+        "https://www.csgpartners.com/esop-advisory-team/steve-berman",
+        "https://www.csgpartners.com"
+      ],
+      "given_domain": "csgpartners.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Healthcare",
+        "Consumer Goods",
+        "Manufacturing",
+        "Construction",
+        "Energy",
+        "Real Estate",
+        "Staffing and Recruiting",
+        "Transport and Logistics",
+        "Professional Services",
+        "Agriculture",
+        "Retail",
+        "Financial Services"
+      ],
+      "services": [
+        "ESOP advisory (leveraged ESOP formations)",
+        "sell-side / buy-side ESOP M&A transactions",
+        "succession planning",
+        "recapitalizations",
+        "financing / capital raising for ESOP transactions"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "It's one of the many ways we've earned our reputation as the nation's leading ESOP investment bank.",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "From plan formations to M&A, we cover the full range of ESOP transactions.",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com/esop-advisory-team/steve-berman"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquarters\n\n40 Fulton Street\nNew York, NY 10038",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Michael has structured transactions, secured financing, and led extensive due diligence and valuation exercises for closely-held healthcare, consumer goods, and industrial firms, among others.",
+          "verified": true,
+          "source_url": "https://www.csgpartners.com/esop-advisory-team/michael-bannon"
+        }
+      ],
+      "reasoning": "Independent middle-market investment bank specializing in ESOP transactions, explicitly self-described as an \"ESOP investment bank\" with an investment banking team; headquartered at 40 Fulton Street in New York. No explicit or countable headcount on the provided pages."
+    },
+    {
+      "name": "Northeastern Advisors",
+      "domain": "northeasternadvisors.com",
+      "website": "https://northeasternadvisors.com",
+      "pages": [
+        "https://northeasternadvisors.com/contact",
+        "https://northeasternadvisors.com/about-us",
+        "https://northeasternadvisors.com/sellers",
+        "https://northeasternadvisors.com",
+        "https://northeasternadvisors.com/blog",
+        "https://northeasternadvisors.com/reducing-owner-dependency-increases-business-valuation"
+      ],
+      "given_domain": "northeasternadvisors.com",
+      "domain_source": "given",
+      "status": "qualified",
+      "reason": "ok",
+      "firm_type": "ma_advisory",
+      "hq_city": "New York City",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "Healthcare (home health and home care)",
+        "Professional services",
+        "Technology / software / SaaS / IT services",
+        "Legal services",
+        "Medical aesthetics",
+        "Engineering and construction",
+        "Manufacturing",
+        "Retail",
+        "Accounting / CPA firms"
+      ],
+      "services": [
+        "Sell-side M&A advisory",
+        "Buy-side acquisition search",
+        "Strategic acquisition advisory",
+        "Business valuation and exit planning",
+        "Capital raising and corporate finance (debt, equity, recapitalization)",
+        "Distressed sales (Article 9, Section 363)",
+        "Business brokerage",
+        "Consulting"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Northeastern Advisors is a New York-based M&A advisory firm providing merger and acquisition advisory, business brokerage, consulting, and valuation services to clients across the United States and internationally.",
+          "verified": true,
+          "source_url": "https://northeasternadvisors.com/contact"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Northeastern Advisors is the first AI-native M&A advisor and business broker that has combined over 30 years of lower middle market M&A experience with next-generation technology",
+          "verified": true,
+          "source_url": "https://northeasternadvisors.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Headquartered in New York City, Northeastern Advisors provides M&A advisory and business brokerage services",
+          "verified": true,
+          "source_url": "https://northeasternadvisors.com"
+        },
+        {
+          "field": "hq",
+          "quote": "Address: 10 Bond Street, Suite 313, Great Neck, NY 11021",
+          "verified": true,
+          "source_url": "https://northeasternadvisors.com/contact"
+        },
+        {
+          "field": "sectors",
+          "quote": "Our core sector focus is home health and home care M&A, along with other healthcare and professional services businesses.",
+          "verified": false,
+          "source_url": null
+        },
+        {
+          "field": "sectors",
+          "quote": "Since 2002, we've represented clients across healthcare, professional services, manufacturing, retail, and other middle-market sectors",
+          "verified": true,
+          "source_url": "https://northeasternadvisors.com/sellers"
+        }
+      ],
+      "reasoning": "Self-described lower middle market M&A advisory and business brokerage firm (not a broker of Main Street businesses only) offering sell-side, buy-side, valuation, capital raising and distressed-sale advisory — an M&A advisory firm matching the target profile. Location is unambiguously New York; the homepage claims NYC headquarters while the contact page lists a Great Neck, NY office address. No headcount stated and no team page provided, so headcount is null."
+    }
+  ],
+  "not_returned": [
+    {
+      "name": "Ondra",
+      "domain": "ondra.com",
+      "website": "https://ondra.com",
+      "pages": [
+        "https://www.ondra.com/team",
+        "https://www.ondra.com/about-us",
+        "https://www.ondra.com",
+        "https://www.ondra.com/expertise",
+        "https://www.ondra.com/modern-slavery-statement",
+        "https://www.ondra.com/privacy-policy"
+      ],
+      "given_domain": "ondrapartners.com",
+      "domain_source": "name_lookup",
+      "status": "rejected",
+      "reason": "hq_outside_us:United Kingdom",
+      "firm_type": "boutique_investment_bank",
+      "hq_city": "London",
+      "hq_state": "null",
+      "hq_country": "United Kingdom",
+      "headcount": "11-11",
+      "sectors": [
+        "Industry agnostic"
+      ],
+      "services": [
+        "sell-side M&A",
+        "buy-side M&A",
+        "distressed M&A",
+        "strategic and capital allocation advice",
+        "capital structure and balance sheet advice",
+        "debt management and structuring",
+        "restructuring and recapitalisation"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "As a fully independent, advisory-only firm our advice is objective, discreet, conflict-free and has no bias towards any particular solution or transaction",
+          "verified": true,
+          "source_url": "https://www.ondra.com/expertise"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Balanced and diverse skill sets evenly spread across capital markets, M&A and restructuring",
+          "verified": true,
+          "source_url": "https://www.ondra.com/about-us"
+        },
+        {
+          "field": "hq",
+          "quote": "Ondra UK Limited is a limited liability company registered in England and Wales (No. 15554069) registered at 125 Old Broad Street, London, City Of London, EC2N 1AR",
+          "verified": true,
+          "source_url": "https://www.ondra.com/modern-slavery-statement"
+        },
+        {
+          "field": "sectors",
+          "quote": "Ondra emphasises industry agnostic financial and problem-solving expertise",
+          "verified": true,
+          "source_url": "https://www.ondra.com/about-us"
+        }
+      ],
+      "reasoning": "Ondra is a fully independent, advisory-only firm with balanced expertise across capital markets, M&A and restructuring — a boutique independent investment bank/advisory firm. Its registered and principal office is in London, UK (with additional offices in Paris and Zurich), so it is not US-headquartered; headcount of ~11 is counted from the eleven team bios on the team page."
+    },
+    {
+      "name": "Stifel Healthcare Investment Banking Group (torreya.com)",
+      "domain": "torreya.com",
+      "website": "https://torreya.com",
+      "pages": [
+        "https://torreya.com/team/bio.php?person=opler",
+        "https://torreya.com/team/bio.php?person=Liu",
+        "https://torreya.com/publications/pharma-1000-report-update-torreya-2021-11-18.pdf",
+        "https://torreya.com/publications/pharma1000-intro-presentation-sep2020.pdf",
+        "https://torreya.com/publications/torreya-creating-value-through-china-partnering-oct2018.pdf",
+        "https://torreya.com"
+      ],
+      "given_domain": "torreya.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "large_bank_denylist:stifel",
+      "firm_type": "bulge_bracket_or_large_bank",
+      "hq_city": "New York",
+      "hq_state": "NY",
+      "hq_country": "US",
+      "headcount": "47-47",
+      "sectors": [
+        "Healthcare",
+        "Biopharma",
+        "Healthcare services",
+        "Healthcare technology / digital health",
+        "Medtech"
+      ],
+      "services": [
+        "Sell-side and buy-side M&A advisory",
+        "Equity capital markets (IPOs, follow-ons, convertibles)",
+        "Debt capital markets",
+        "Private capital raising (SPACs, 144A)",
+        "Restructuring",
+        "Activism defense"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Stifel’s Global Healthcare Investment Banking Group is comprised of 47 professionals covering all segments of the healthcare industry.",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We offer equity and debt capital markets services, including book running leading IPOs, follow-ons, and convertible note issuances. The Global Healthcare Group is supported by M&A advisory with extensive cross-border expertise, access to private capital markets through SPACs and 144A solutions, as well as activism defense and restructuring.",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        },
+        {
+          "field": "hq",
+          "quote": "The team, located in New York, San Francisco, London, Toronto, and Montreal, has substantial experience in assisting companies with all types of financing and M&A assignments.",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        },
+        {
+          "field": "headcount",
+          "quote": "Stifel’s Global Healthcare Investment Banking Group is comprised of 47 professionals",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        },
+        {
+          "field": "sectors",
+          "quote": "A full-service healthcare investment banking practice offering a best-in-class combination of deep sector knowledge, strong industry relationships, and broad product expertise.",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        },
+        {
+          "field": "sectors",
+          "quote": "Stifel’s Biopharma team is uniquely positioned to serve the needs of our clients in all types of financing and M&A assignments",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        },
+        {
+          "field": "sectors",
+          "quote": "Stifel’s Healthcare Technology team brings a wealth of M&A and financing experience",
+          "verified": true,
+          "source_url": "https://torreya.com/team/bio.php?person=opler"
+        }
+      ],
+      "reasoning": "Every page of torreya.com now presents Stifel's Healthcare Investment Banking Group — a full-service capital markets and M&A practice inside the large national bank Stifel (stifel.com/stifelinstitutional.com branding and disclosures), so it is a large-bank division rather than an independent boutique. New York is taken as HQ only by the first-listed-office rule, and the 47 headcount refers to the healthcare group, not the parent firm."
+    },
+    {
+      "name": "Simplicity Payments (M3P)",
+      "domain": "m3p.com",
+      "website": "https://m3p.com",
+      "pages": [
+        "http://www.m3p.com",
+        "https://m3p.com"
+      ],
+      "given_domain": "m3p.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "type:software_or_data_vendor",
+      "firm_type": "software_or_data_vendor",
+      "hq_city": null,
+      "hq_state": null,
+      "hq_country": null,
+      "headcount": null,
+      "sectors": [
+        "healthcare payments",
+        "Medicare / health insurance"
+      ],
+      "services": [],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "SimplicityRx expands the existing Simplicity platform to meet the new mandate for The Centers for Medicaid and Medicare Services (CMS) Medicare Prescription Payment Plan (M3P).",
+          "verified": false,
+          "source_url": "https://m3p.com",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Our end-to-end solution allows full service and support – enabling enrollment, billing, accounting, and reporting in one place.",
+          "verified": false,
+          "source_url": "http://www.m3p.com",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "sectors",
+          "quote": "SimplicityRx supports Medicare Part D sponsors with fully compliant capabilities including a ledger accounting system",
+          "verified": true,
+          "source_url": "https://m3p.com"
+        }
+      ],
+      "reasoning": "The site describes a payments/compliance software platform (SimplicityRx) for CMS's Medicare Prescription Payment Plan, powered by ECHO Health — not an advisory or banking firm, so it does not qualify for the target list. No headquarters or headcount information appears on the pages."
+    },
+    {
+      "name": "Synergy Business Brokers",
+      "domain": "synergybusinessbrokers.com",
+      "website": "https://synergybusinessbrokers.com",
+      "pages": [
+        "http://www.synergybusinessbrokers.com",
+        "https://synergybusinessbrokers.com"
+      ],
+      "given_domain": "synergybusinessbrokers.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "type:business_broker",
+      "firm_type": "business_broker",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "Construction",
+        "Distribution",
+        "Healthcare",
+        "Manufacturing",
+        "Services",
+        "Technology",
+        "Transportation"
+      ],
+      "services": [
+        "sell-side business sales / M&A",
+        "buyer representation (no fee to buyers)",
+        "business valuation / recommended asking price"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Experienced M&A Business Brokers",
+          "verified": true,
+          "source_url": "https://synergybusinessbrokers.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Synergy Business Brokers is the #1 rated Business Broker that specializes in selling companies in the following industries:",
+          "verified": false,
+          "source_url": "https://synergybusinessbrokers.com",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "firm_type",
+          "quote": "We are members of the International Business Brokers Association, which has a network of over 1,000 Brokers worldwide.",
+          "verified": false,
+          "source_url": "https://synergybusinessbrokers.com",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "sectors",
+          "quote": "Synergy Business Brokers sells construction companies that have an annual owner’s net income (including salary and benefits) of $250,000 to $7 Million.",
+          "verified": true,
+          "source_url": "https://synergybusinessbrokers.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "We sell distribution companies that have an annual owner’s net income (including salary and benefits) of $250,000 to $7 Million.",
+          "verified": true,
+          "source_url": "https://synergybusinessbrokers.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "We handle the sale of different types of transportation companies, including trucking companies for sale",
+          "verified": true,
+          "source_url": "https://synergybusinessbrokers.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "We sell many different types of Health Care companies, including Medical Practices, Pharmaceutical companies, Mental Health Facilities, Home Health Care Companies, Health Care Products Manufacturers and Distributors",
+          "verified": true,
+          "source_url": "https://synergybusinessbrokers.com"
+        }
+      ],
+      "reasoning": "The pages consistently self-describe the firm as a business brokerage selling Main Street/lower-middle-market companies ($700K–$250M revenue, owner net income $250K–$30M), which fits business_broker rather than a boutique investment bank. Headquarters and headcount are not stated on the provided pages, so location is unverifiable (hence medium confidence)."
+    },
+    {
+      "name": "Waveup",
+      "domain": "waveup.com",
+      "website": "https://waveup.com",
+      "pages": [
+        "https://waveup.com/blog/m-and-a-deal-team",
+        "https://waveup.com/what-we-do",
+        "https://waveup.com/blog/best-investor-relations-firms",
+        "https://waveup.com",
+        "https://waveup.com/blog/how-to-sell-your-startup",
+        "https://hub.waveup.com/funds/geo/usa?page=3"
+      ],
+      "given_domain": "waveup.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "hq_unverified",
+      "firm_type": "capital_advisory",
+      "hq_city": "null",
+      "hq_state": "null",
+      "hq_country": "null",
+      "headcount": null,
+      "sectors": [
+        "startups / venture-backed companies (90+ industries)",
+        "Series A–B startups",
+        "venture funds"
+      ],
+      "services": [
+        "fundraising support / capital raising",
+        "sell-side M&A support",
+        "buy-side M&A support",
+        "growth & strategy consulting",
+        "design",
+        "AI automation / sales ops"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "The advisory firm behind $3B+ in funding and 20+ exits",
+          "verified": true,
+          "source_url": "https://waveup.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Fundraising advisories like Waveup tie investor relations to the next round.",
+          "verified": true,
+          "source_url": "https://waveup.com/blog/best-investor-relations-firms"
+        },
+        {
+          "field": "firm_type",
+          "quote": "One subscription that ships outputs across fundraising, finance, GTM, sales, ops, and product.",
+          "verified": false,
+          "source_url": "https://waveup.com/what-we-do",
+          "guard": "has no banking or advisory term"
+        },
+        {
+          "field": "sectors",
+          "quote": "Early-stage to Series D+ across 90+ industries",
+          "verified": true,
+          "source_url": "https://waveup.com"
+        },
+        {
+          "field": "sectors",
+          "quote": "VC-backed startups between rounds; core focus Series A and B, and funds",
+          "verified": true,
+          "source_url": "https://waveup.com/blog/best-investor-relations-firms"
+        }
+      ],
+      "reasoning": "Waveup self-describes as a fundraising and growth advisory for startups (\"advisory firm behind $3B+ in funding\"), operating a subscription model across fundraising, M&A support, strategy and design — closest to a capital-raising advisory rather than a classic boutique investment bank, with M&A (sell-side/buy-side support, 50+ transactions since 2014) as one line of business. HQ and headcount are not shown on the provided pages (the VC funds database at hub.waveup.com is their own data product, not their location)."
+    },
+    {
+      "name": "SierraConstellation Partners",
+      "domain": "sierraconstellation.com",
+      "website": "https://sierraconstellation.com",
+      "pages": [
+        "https://sierraconstellation.com/team/tom-lynch",
+        "https://sierraconstellation.com/team/lawrence-perkins",
+        "https://sierraconstellation.com/sierraconstellation-partners-wins-turnaround-award-from-the-ma-advisor-for-second-consecutive-year",
+        "https://sierraconstellation.com/firm-overview",
+        "https://sierraconstellation.com/sierraconstellation-partners-announced-as-winner-of-the-16th-annual-ma-advisor-turnaround-awards",
+        "https://sierraconstellation.com"
+      ],
+      "given_domain": "sierraconstellation.com",
+      "domain_source": "given",
+      "status": "rejected",
+      "reason": "outside_criteria:state:CA",
+      "firm_type": "restructuring_advisory",
+      "hq_city": "Los Angeles",
+      "hq_state": "CA",
+      "hq_country": "US",
+      "headcount": null,
+      "sectors": [
+        "retail",
+        "consumer & wellness",
+        "technology",
+        "cannabis",
+        "agriculture & food"
+      ],
+      "services": [
+        "interim management (CEO/CFO/CRO)",
+        "financial restructuring",
+        "business restructuring & turnaround",
+        "M&A analysis and support",
+        "financing alternatives / capital solutions",
+        "post-merger integration"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "SierraConstellation Partners, LLC (SCP), a national interim management and advisory firm to middle-market companies in transition, has been honored with a Turnaround Award by The M&A Advisor",
+          "verified": true,
+          "source_url": "https://sierraconstellation.com/sierraconstellation-partners-wins-turnaround-award-from-the-ma-advisor-for-second-consecutive-year"
+        },
+        {
+          "field": "firm_type",
+          "quote": "SCP received their coveted Boutique Turnaround Consulting Firm of the Year Award as well",
+          "verified": true,
+          "source_url": "https://sierraconstellation.com/team/lawrence-perkins"
+        },
+        {
+          "field": "hq",
+          "quote": "SierraConstellation Partners (SCP) is a national interim management and advisory firm headquartered in Los Angeles with offices in Houston and Boston.",
+          "verified": true,
+          "source_url": "https://sierraconstellation.com/sierraconstellation-partners-wins-turnaround-award-from-the-ma-advisor-for-second-consecutive-year"
+        },
+        {
+          "field": "sectors",
+          "quote": "especially in the retail sector which continues to face unprecedented challenges",
+          "verified": true,
+          "source_url": "https://sierraconstellation.com/sierraconstellation-partners-announced-as-winner-of-the-16th-annual-ma-advisor-turnaround-awards"
+        },
+        {
+          "field": "sectors",
+          "quote": "Information Technology Deal of the Year' for Wave Computing",
+          "verified": true,
+          "source_url": "https://sierraconstellation.com/team/lawrence-perkins"
+        },
+        {
+          "field": "sectors",
+          "quote": "Served as CEO and CRO of a publicly traded, United States-based cannabis company",
+          "verified": true,
+          "source_url": "https://sierraconstellation.com/team/tom-lynch"
+        }
+      ],
+      "reasoning": "SCP is a national interim management and restructuring/turnaround advisory firm for middle-market companies in transition, headquartered in Los Angeles with additional offices across the US. It fits the restructuring/distressed advisory category; headcount is not stated numerically on the provided pages."
+    },
+    {
+      "name": "Province",
+      "domain": "provincefirm.com",
+      "website": "https://provincefirm.com",
+      "pages": [
+        "http://provincefirm.com/about-us",
+        "https://provincefirm.com/about",
+        "https://www.provincefirm.com/about-us",
+        "https://provincefirm.com/about-us",
+        "https://provincefirm.com/services/office-of-the-cfo",
+        "https://provincefirm.com"
+      ],
+      "given_domain": "provincefirm.com",
+      "domain_source": "given",
+      "status": "review",
+      "reason": "headcount_300_over_200",
+      "firm_type": "restructuring_advisory",
+      "hq_city": "Las Vegas (Henderson)",
+      "hq_state": "NV",
+      "hq_country": "US",
+      "headcount": "300-?",
+      "sectors": [
+        "retail",
+        "middle-market and large corporations",
+        "financial institutions"
+      ],
+      "services": [
+        "restructuring advisory",
+        "litigation & fiduciary services",
+        "institutional investor advisory (capital markets and valuation)",
+        "office of the CFO / interim financial leadership",
+        "independent director roles",
+        "corporate advisory"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "field": "firm_type",
+          "quote": "Province's Restructuring Advisory practice provides comprehensive advisory services to companies, creditors and stakeholders navigating financial distress and complex reorganizations.",
+          "verified": true,
+          "source_url": "https://provincefirm.com"
+        },
+        {
+          "field": "firm_type",
+          "quote": "Province is ranked as the #1 financial advisor to unsecured creditors' committees by Debtwire. Province has remained the #1 financial advisor to unsecured creditors' committees ever since.",
+          "verified": true,
+          "source_url": "http://provincefirm.com/about-us"
+        },
+        {
+          "field": "headcount",
+          "quote": "With over 300 professionals, 19 offices and globally diversified experience spanning across 100+ countries, Province delivers unparalleled results to its clients.",
+          "verified": true,
+          "source_url": "https://provincefirm.com/about"
+        },
+        {
+          "field": "hq",
+          "quote": "Province was founded in Las Vegas (Henderson) by Paul Huygens and Paul Hamilton.",
+          "verified": true,
+          "source_url": "http://provincefirm.com/about-us"
+        },
+        {
+          "field": "sectors",
+          "quote": "Province is ranked as the #1 financial advisor in the retail sector by Debtwire.",
+          "verified": true,
+          "source_url": "http://provincefirm.com/about-us"
+        }
+      ],
+      "reasoning": "Province is a large financial advisory firm whose flagship practice is restructuring/distressed advisory (ranked #1 UCC advisor by Debtwire), fitting restructuring_advisory rather than boutique investment bank. It is headquartered in the US (founded in Las Vegas/Henderson, NV), but headcount exceeds 300 professionals, well above the 2-200 target; HQ is inferred from the founding/first-listed office rather than an explicit headquarters statement."
+    }
+  ],
+  "surplus": [],
+  "errors": [],
+  "stats": {
+    "seconds": 738.0,
+    "model_calls": 22,
+    "tokens_input": 103874,
+    "tokens_output": 29656,
+    "tokens_total": 133530,
+    "model_calls_without_token_counts": 0,
+    "tokens_by_role": {
+      "scout": {
+        "input": 37056,
+        "output": 4660,
+        "calls": 8
+      },
+      "judge": {
+        "input": 66818,
+        "output": 24996,
+        "calls": 14
+      }
+    },
+    "tool_calls": 21,
+    "searches": 3,
+    "page_reads": 3,
+    "qualify_calls": 15,
+    "tavily_credits_estimated": 28
+  },
+  "shortfall": "7 of 8 firms verified; stopped because model_finished; 7 checked firms did not pass, 0 checks failed with errors"
+}
