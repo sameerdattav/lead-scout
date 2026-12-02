@@ -36,7 +36,10 @@ def test_reaches_target_and_writes_a_complete_log(tmp_path):
     acts = [e for e in events if e["type"] == "model_call" and e["purpose"] == "act"]
     assert acts[0]["reason"] == "Look for lists first." and acts[0]["tool_calls"][0]["name"] == "web_search"
     assert events[-1]["totals"]["tokens_total"] > 0 and events[-1]["totals"]["tavily_credits_estimated"] > 0
-    assert (run_dir / "report.md").read_text(encoding="utf-8").count("verdict: **qualified**") == 2
+    report = (run_dir / "report.md").read_text(encoding="utf-8")
+    assert "> **Complete**: 2 of 2 firms found." in report and "### Turn 3" in report
+    assert report.count("→ **qualified**") == 2 and "**Firms returned**" in report
+    assert all(e.get("call") for e in events if e["type"] in ("verdict", "page_stored"))
     assert json.loads((run_dir / "results.json").read_text(encoding="utf-8"))["returned"] == 2
 
 

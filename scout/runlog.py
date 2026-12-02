@@ -5,11 +5,16 @@ import hashlib
 import json
 import threading
 import time
+from contextvars import ContextVar
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from scout.redact import redact, redact_obj
+
+# The tool call currently running in this asyncio task. Events written while it runs carry its id as `call`,
+# so a reader can tie a classifier call or a verdict to the tool call that caused it.
+CURRENT_CALL: ContextVar[str | None] = ContextVar("current_call", default=None)
 
 
 class RunLog:
@@ -27,7 +32,10 @@ class RunLog:
         with self._lock:
             self._seq += 1
             rec = {"seq": self._seq, "ts": datetime.now(timezone.utc).isoformat(timespec="milliseconds"),
-                   "t": round(time.monotonic() - self._t0, 3), "type": type, **redact_obj(fields)}
+                   "t": round(time.monotonic() - self._t0, 3), "type": type}
+            if (call := CURRENT_CALL.get()) and "call" not in fields:
+                rec["call"] = call
+            rec.update(redact_obj(fields))
             self._f.write(json.dumps(rec, ensure_ascii=False, default=str) + "\n")
             self._f.flush()
         return rec

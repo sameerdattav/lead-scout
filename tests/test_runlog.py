@@ -63,3 +63,13 @@ def test_budget_tokens_unknown_is_not_zero():
     assert b.add_model_call("scout", {"input_tokens": 600, "output_tokens": 500}) == (600, 500)
     assert b.summary()["model_calls_without_token_counts"] == 1
     assert b.exceeded() == "max_tokens"
+
+
+def test_short_error_for_validation_failures():
+    from scout.report import short_error
+    err = ("parse failed: 2 validation errors for FirmProfile\nheadcount_min\n  Input should be a valid integer, unable to parse "
+           "string as an integer [type=int_parsing, input_value='None', input_type=str]\n    For further information visit x\n"
+           "sectors\n  Input should be a valid list [type=list_type, input_value=None, input_type=NoneType]")
+    assert short_error(err) == ("output did not match the schema: headcount_min should be a valid integer (got 'None'); "
+                                "sectors should be a valid list (got None)")
+    assert short_error("ConnectionError: down\nmore") == "ConnectionError: down"

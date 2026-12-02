@@ -80,7 +80,8 @@ def build_graph(ctx: RunContext):
         if cap := ctx.budget.exceeded():
             return {"stop_reason": cap}
         try:
-            ai = await ctx.model_call("scout", "act", state["messages"], tools=TOOL_SCHEMAS)
+            ai = await ctx.model_call("scout", "act", state["messages"], tools=TOOL_SCHEMAS,
+                                      turn=(state.get("turn") or 0) + 1)
         except Exception as e:  # noqa: BLE001
             return {"stop_reason": _model_failure(e)}
         update: dict[str, Any] = {"messages": [ai], "turn": 1}
@@ -90,7 +91,7 @@ def build_graph(ctx: RunContext):
 
     async def tools(state: State) -> dict[str, Any]:
         calls = state["messages"][-1].tool_calls
-        results = await asyncio.gather(*(run_tool(ctx, c["name"], c["args"]) for c in calls))
+        results = await asyncio.gather(*(run_tool(ctx, c["name"], c["args"], c["id"]) for c in calls))
         msgs = []
         for c, (text, is_error) in zip(calls, results):
             ctx.budget.consecutive_errors = ctx.budget.consecutive_errors + 1 if is_error else 0

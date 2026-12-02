@@ -1,7 +1,6 @@
 # Lead scout: design
 
-Status: approved 2026-12-02 and built (Phase 1). Changed after approval: the model provider is OpenRouter, not Gemini.
-Date: 2026-12-02
+Status: approved and built (Phase 1). Changed after approval: the model provider is OpenRouter, not Gemini.
 
 ## 1. Intent
 
@@ -206,5 +205,4 @@ Exact prompt wording; the model names; the structure of the criteria file; the r
 ## 18. Needs you, not the builder
 
 - Permission to reuse the `lead-gen` code if anyone else has rights to it. The reuse is disclosed in the doc.
-- Your deadline, if it is under about three days.
 - Hand-labelling the audit sheet and the known-good firm names. The assistant cannot be the judge of its own precision.

@@ -14,6 +14,7 @@ from scout import schemas
 from scout.qualify import qualify_firm
 from scout.redact import redact
 from scout.run import BudgetExhausted, RunContext
+from scout.runlog import CURRENT_CALL
 from scout.textutil import domain_matches, normalize_domain
 
 SCHEMAS = {s.__name__: s for s in schemas.TOOL_SCHEMAS}
@@ -81,8 +82,17 @@ def progress(ctx: RunContext) -> str:
             f"{max(0, b.caps['max_tool_calls'] - b.tool_calls)}")
 
 
-async def run_tool(ctx: RunContext, name: str, args: dict[str, Any]) -> tuple[str, bool]:
-    """Run one tool call. Returns (text for the model, is_error). Never raises."""
+async def run_tool(ctx: RunContext, name: str, args: dict[str, Any], call_id: str | None = None) -> tuple[str, bool]:
+    """Run one tool call. Returns (text for the model, is_error). Never raises.
+    Events logged while it runs carry `call_id`, the id the model gave this call."""
+    token = CURRENT_CALL.set(call_id)
+    try:
+        return await _run_tool(ctx, name, args)
+    finally:
+        CURRENT_CALL.reset(token)
+
+
+async def _run_tool(ctx: RunContext, name: str, args: dict[str, Any]) -> tuple[str, bool]:
     t0 = time.monotonic()
     error: str | None = None
     out = ""

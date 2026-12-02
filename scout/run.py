@@ -66,7 +66,7 @@ class RunContext:
         if cap := self.budget.model_call_allowed():
             raise BudgetExhausted(cap)
 
-    async def model_call(self, role: str, purpose: str, messages: list, tools: list | None = None):
+    async def model_call(self, role: str, purpose: str, messages: list, tools: list | None = None, **extra: Any):
         """Free-form call (the agent's turns). Returns the AIMessage."""
         self._check_model_budget()
         chat = self.chat(role)
@@ -78,14 +78,15 @@ class RunContext:
                 msg = await chat.ainvoke(messages)
         except Exception as e:
             self.budget.add_model_call(role, None)
-            self.log.event("model_call", role=role, model=self.model_label(role), purpose=purpose,
+            self.log.event("model_call", role=role, model=self.model_label(role), purpose=purpose, **extra,
                            seconds=round(time.monotonic() - t0, 2), error=f"{type(e).__name__}: {e}"[:500])
             raise
         i, o = self.budget.add_model_call(role, getattr(msg, "usage_metadata", None))
         self.log.event("model_call", role=role, model=self.model_label(role), purpose=purpose,
                        seconds=round(time.monotonic() - t0, 2), input_tokens=i, output_tokens=o,
-                       reason=_text(msg)[:1000],
-                       tool_calls=[{"name": c["name"], "args": c["args"]} for c in (getattr(msg, "tool_calls", None) or [])])
+                       reason=_text(msg)[:1000], **extra,
+                       tool_calls=[{"name": c["name"], "args": c["args"], "id": c.get("id")}
+                                   for c in (getattr(msg, "tool_calls", None) or [])])
         return msg
 
     async def structured(self, role: str, purpose: str, schema: type, messages: list, input_summary: Any = None):
