@@ -72,6 +72,8 @@ def decide(profile: FirmProfile, verified: set[str], source_text: str, cfg: dict
         return "review", "hq_unverified"
     if hc_max is not None and hc_max > icp["max_headcount"]:
         return "review", f"headcount_{hc_max}_over_{icp['max_headcount']}"
+    if icp.get("size_limit_set") and (hc_max is None or "headcount" not in verified):
+        return "review", "headcount_unknown_for_size_limit"
     if "firm_type" not in verified:
         return "review", "type_evidence_unverified"
     if _CONF[profile.confidence] < _CONF[icp["min_confidence"]]:
@@ -80,8 +82,10 @@ def decide(profile: FirmProfile, verified: set[str], source_text: str, cfg: dict
 
 
 def criteria_cfg(cfg: dict[str, Any], criteria: Criteria) -> dict[str, Any]:
-    """The config with the run's headcount limit applied. Criteria only ever narrow the rules."""
-    icp = {**cfg["icp"], "max_headcount": min(cfg["icp"]["max_headcount"], criteria.max_headcount)}
+    """The config with the run's headcount limit applied. Criteria only ever narrow the rules.
+    A limit tighter than the default means size must be proven: an unknown headcount no longer passes."""
+    icp = {**cfg["icp"], "max_headcount": min(cfg["icp"]["max_headcount"], criteria.max_headcount),
+           "size_limit_set": criteria.max_headcount < cfg["icp"]["max_headcount"]}
     return {**cfg, "icp": icp}
 
 
