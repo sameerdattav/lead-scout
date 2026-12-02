@@ -29,8 +29,9 @@ Cost: 128.7s, 17 model calls, 94750 tokens (0 calls without counts), 16 tool cal
 
 ```text
 scout run --states NY,NJ --types ma_advisory,restructuring_advisory --max-headcount 50 --sectors healthcare --n 5
-scout eval                      # every input in eval/inputs.yaml, two runs at a time
+scout eval                      # every input in eval/inputs.yaml, one run at a time
 scout eval --only ny-any-3,wy-2
+scout eval --resume runs/eval-<ts>  # rerun inputs that stopped on a provider error (rate limit, outage)
 scout report runs/<run>         # rebuild report.md from run.jsonl
 uv run pytest                   # offline tests; no network, no keys needed
 ```

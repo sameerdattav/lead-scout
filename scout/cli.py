@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import csv
+import json
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -57,18 +58,45 @@ async def _eval(inputs: list[dict], out_dir: Path, concurrency: int) -> list[dic
     async def one(item: dict) -> dict:
         async with slots:
             run_dir = out_dir / item["id"]
+            _set_aside(run_dir)
             print(f"start {item['id']}")
             res = await run_scout(Criteria(**item["criteria"]), run_dir, input_id=item["id"])
             print(f"done  {item['id']}: {res['status']} {res['returned']}/{res['n']} ({res['stop_reason']})")
-            s = res["stats"]
-            return {"id": item["id"], "status": res["status"], "returned": res["returned"], "n": res["n"],
-                    "stop_reason": res["stop_reason"], "not_returned": len(res["not_returned"]),
-                    "errors": len(res["errors"]), "seconds": s["seconds"], "model_calls": s["model_calls"],
-                    "tokens_total": s["tokens_total"], "no_token_counts": s["model_calls_without_token_counts"],
-                    "tool_calls": s["tool_calls"], "tavily_credits": s["tavily_credits_estimated"],
-                    "run_dir": str(run_dir)}
+            return _summary_row(res, run_dir)
 
     return await asyncio.gather(*(one(i) for i in inputs))
+
+
+def _summary_row(res: dict, run_dir: Path) -> dict:
+    s = res["stats"]
+    return {"id": res["input_id"], "status": res["status"], "returned": res["returned"], "n": res["n"],
+            "stop_reason": res["stop_reason"], "not_returned": len(res["not_returned"]),
+            "errors": len(res["errors"]), "seconds": s["seconds"], "model_calls": s["model_calls"],
+            "tokens_total": s["tokens_total"], "no_token_counts": s["model_calls_without_token_counts"],
+            "tool_calls": s["tool_calls"], "tavily_credits": s["tavily_credits_estimated"],
+            "run_dir": str(run_dir)}
+
+
+def _finished(run_dir: Path) -> dict | None:
+    """results.json of a run that ended for a reason of its own; None if it never finished or the
+    model provider failed (rate limit, outage, crash), which a resumed eval runs again."""
+    f = run_dir / "results.json"
+    if not f.exists():
+        return None
+    res = json.loads(f.read_text(encoding="utf-8"))
+    if res["stop_reason"] == "crash" or str(res["stop_reason"]).startswith("model_error"):
+        return None
+    return res
+
+
+def _set_aside(run_dir: Path) -> None:
+    """Keep an earlier failed attempt as <id>.attempt<k> instead of overwriting it."""
+    if not run_dir.exists():
+        return
+    k = 1
+    while (old := run_dir.with_name(f"{run_dir.name}.attempt{k}")).exists():
+        k += 1
+    run_dir.rename(old)
 
 
 def cmd_eval(a: argparse.Namespace) -> int:
@@ -79,10 +107,26 @@ def cmd_eval(a: argparse.Namespace) -> int:
         inputs = [i for i in inputs if i["id"] in wanted]
     for i in inputs:
         Criteria(**i["criteria"])  # fail fast on a bad input before spending anything
-    out_dir = Path(a.runs_dir) / f"eval-{datetime.now().strftime('%Y%m%d-%H%M%S')}"
+    if a.resume:
+        out_dir = Path(a.resume)
+        todo = [i for i in inputs if _finished(out_dir / i["id"]) is None]
+        print(f"Resuming {out_dir}: {len(inputs) - len(todo)} finished, {len(todo)} to run")
+    else:
+        out_dir = Path(a.runs_dir) / f"eval-{datetime.now().strftime('%Y%m%d-%H%M%S')}"
+        todo = inputs
     out_dir.mkdir(parents=True, exist_ok=True)
     conc = a.concurrency or settings.cfg()["concurrency"]["runs"]
-    rows = asyncio.run(_eval(inputs, out_dir, conc))
+    asyncio.run(_eval(todo, out_dir, conc))
+    rows = []
+    for i in inputs:  # every input in this eval folder, including runs from earlier attempts
+        f = out_dir / i["id"] / "results.json"
+        if f.exists():
+            rows.append(_summary_row(json.loads(f.read_text(encoding="utf-8")), out_dir / i["id"]))
+    unfinished = [r["id"] for r in rows if _finished(Path(r["run_dir"])) is None]
+    if unfinished:
+        print(f"Provider failures in: {', '.join(unfinished)}. Rerun them with: scout eval --resume {out_dir}")
+    if not rows:
+        return 1
     with open(out_dir / "summary.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
@@ -115,6 +159,8 @@ def main(argv: list[str] | None = None) -> int:
     e.add_argument("inputs", nargs="?", default=str(settings.ROOT / "eval" / "inputs.yaml"))
     e.add_argument("--only", help="comma-separated input ids")
     e.add_argument("--concurrency", type=int)
+    e.add_argument("--resume", metavar="EVAL_DIR", help="finish an earlier eval folder: rerun inputs that never "
+                   "finished or stopped on a model provider error")
     e.add_argument("--runs-dir", default=str(settings.ROOT / "runs"))
     e.set_defaults(func=cmd_eval)
 

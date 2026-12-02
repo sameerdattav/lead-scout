@@ -42,7 +42,7 @@ def chat_model(role: str):
     if not key:
         raise RuntimeError("LLM_API_KEY is not set. Copy .env.example to .env and fill it in.")
     return ChatOpenAI(model=model_name(role), api_key=key, base_url=llm_base_url(),
-                      temperature=0, max_retries=3, timeout=120)
+                      temperature=0, max_retries=6, timeout=120)
 
 
 def tavily_client():

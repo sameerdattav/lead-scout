@@ -201,4 +201,4 @@ budget:                        # per run; hitting any cap ends the run as partia
 concurrency:
   llm: 2                       # model calls in flight within one run
   tavily: 4                    # Tavily calls in flight within one run
-  runs: 2                      # runs in parallel during `scout eval`
+  runs: 1                      # runs in parallel during `scout eval`

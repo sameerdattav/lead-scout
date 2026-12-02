@@ -128,8 +128,22 @@ class RunContext:
         self.log.event("model_call", role=role, model=self.model_label(role), purpose=purpose, input=input_summary,
                        seconds=round(time.monotonic() - t0, 2), input_tokens=i, output_tokens=o,
                        output=parsed.model_dump() if parsed is not None else None,
-                       error=(f"parse failed: {err}"[:500] if parsed is None else None))
+                       error=(f"parse failed: {err}"[:500] if parsed is None else None),
+                       **({"raw_output": _raw_output(raw)} if parsed is None else {}))
         return parsed
+
+
+def _raw_output(msg: Any) -> dict[str, Any]:
+    """What the model actually sent, kept when its answer did not parse."""
+    if msg is None:
+        return {"missing": True}
+    extra = getattr(msg, "additional_kwargs", None) or {}
+    return {"content": _text(msg)[:4000],
+            "tool_calls": [{"name": c.get("name"), "args": c.get("args")} for c in (getattr(msg, "tool_calls", None) or [])],
+            "invalid_tool_calls": [{"name": c.get("name"), "args": str(c.get("args"))[:8000], "error": c.get("error")}
+                                   for c in (getattr(msg, "invalid_tool_calls", None) or [])],
+            "provider_tool_calls": [str(((c or {}).get("function") or {}).get("arguments"))[:8000]
+                                    for c in (extra.get("tool_calls") or [])]}
 
 
 def _text(msg: Any) -> str:
