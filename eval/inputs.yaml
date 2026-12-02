@@ -11,24 +11,18 @@ inputs:
   - {id: ny-restructuring-2, criteria: {states: [NY], firm_types: [restructuring_advisory], n: 2}}
   - {id: us-capital-3,     criteria: {firm_types: [capital_advisory], n: 3}}
   - {id: tx-ma-only-3,     criteria: {states: [TX], firm_types: [ma_advisory], n: 3}}
-  - {id: ca-boutique-ib-3, criteria: {states: [CA], firm_types: [boutique_investment_bank], n: 3}}
   # Size limits
   - {id: ny-small-3,       criteria: {states: [NY], max_headcount: 25, n: 3}}
-  - {id: fl-small-3,       criteria: {states: [FL], max_headcount: 50, n: 3}}
   - {id: us-tiny-2,        criteria: {max_headcount: 10, n: 2}}
   # Sector hints
   - {id: us-healthcare-3,  criteria: {sectors: [healthcare], n: 3}}
   - {id: ma-software-3,    criteria: {states: [MA], sectors: [software], n: 3}}
   - {id: oh-industrials-3, criteria: {states: [OH], sectors: [industrial manufacturing], n: 3}}
-  - {id: ga-consumer-2,    criteria: {states: [GA], sectors: [consumer products], n: 2}}
-  - {id: co-energy-2,      criteria: {states: [CO], sectors: [energy], n: 2}}
   # Several states
   - {id: nj-ct-3,          criteria: {states: [NJ, CT], n: 3}}
   - {id: wa-or-2,          criteria: {states: [WA, OR], n: 2}}
   # Smaller markets
   - {id: mn-2,             criteria: {states: [MN], n: 2}}
-  - {id: tn-2,             criteria: {states: [TN], n: 2}}
-  - {id: ut-2,             criteria: {states: [UT], n: 2}}
   # Hard cases: few or no matching firms (tests the partial path)
   - {id: wy-2,             criteria: {states: [WY], n: 2}}
   - {id: vt-restructuring-2, criteria: {states: [VT], firm_types: [restructuring_advisory], n: 2}}

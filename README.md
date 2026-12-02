@@ -78,7 +78,7 @@ Optional: set `LANGSMITH_TRACING=true` and `LANGSMITH_API_KEY` in `.env` to also
 
 ## Limits to know
 
-- **Free-tier quota.** OpenRouter's free tier allows 50 free-model requests a day; one run with N=2 used 17. The full evaluation (26 inputs) needs more than that, or a paid model. Tavily's free plan gives 1,000 credits a month; the same run used about 19.
+- **Free-tier quota.** OpenRouter's free tier allows 50 free-model requests a day; one run with N=2 used 17. The full evaluation (20 inputs) needs more than that, or a paid model. Tavily's free plan gives 1,000 credits a month; the same run used about 19.
 - **Free models vary.** Change `SCOUT_MODEL` and `JUDGE_MODEL` in `.env` to any OpenRouter model that supports tool calling.
 
 ## Repository
@@ -87,7 +87,7 @@ Optional: set `LANGSMITH_TRACING=true` and `LANGSMITH_API_KEY` in `.env` to also
 scout/      agent.py (graph), tools.py, qualify.py, decide.py, run.py (context, logged model calls),
             runlog.py, redact.py, budget.py, report.py, cli.py, schemas.py, settings.py, textutil.py
 config/     icp.yaml: rules, domain lists, denylist, limits, budget, concurrency
-eval/       inputs.yaml (26 criteria sets), audit.csv (hand check of returned firms)
+eval/       inputs.yaml (20 criteria sets), audit.csv (hand check of returned firms)
 tests/      offline tests with a fake model and fake Tavily
 docs/       design.md, plan.md
 ```
