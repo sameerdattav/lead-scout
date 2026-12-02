@@ -1,0 +1,204 @@
+# Qualification rules, limits and budgets for lead scout.
+# The icp, domain lists and denylist are adapted from lead-gen config/discovery.yaml.
+# Per-run criteria (states, firm types, max headcount, N) narrow these rules; they never widen them.
+
+icp:
+  # What the classifier may label a firm. Decision rules below map labels to a status.
+  accept_types:                       # qualify if geography/size also pass
+    - boutique_investment_bank
+    - ma_advisory
+    - capital_advisory
+    - restructuring_advisory
+  review_types:                       # a human looks at these
+    - business_broker                 # Main Street brokers are usually below ICP deal size
+    - other_or_unclear
+  reject_types:
+    - bulge_bracket_or_large_bank
+    - trading_or_brokerage
+    - equity_research
+    - hedge_fund_or_asset_manager
+    - private_equity_or_vc
+    - consulting_or_accounting_or_law
+    - software_or_data_vendor
+    - media_or_directory
+  country: US
+  max_headcount: 200                  # above this (up to hard_reject_headcount) goes to review
+  hard_reject_headcount: 1000
+  min_confidence: medium              # low confidence never auto-qualifies
+
+# Never candidates and never sources. Skipped entirely.
+never_domains:
+  - wikipedia.org
+  - crunchbase.com
+  - zoominfo.com
+  - glassdoor.com
+  - indeed.com
+  - reddit.com
+  - youtube.com
+  - facebook.com
+  - instagram.com
+  - x.com
+  - twitter.com
+  - amazon.com
+  - dnb.com
+  - rocketreach.co
+  - lusha.com
+  - cbinsights.com
+  - owler.com
+  - signalhire.com
+  - clutch.co
+  - yelp.com
+  - mapquest.com
+  - bbb.org
+  - wallstreetoasis.com
+  - quora.com
+  - medium.com
+  - substack.com
+
+# Pages on these domains are read for firm names but the domain is never a firm itself.
+source_only_domains:
+  # Read for firm names, never a firm's own website (so never a candidate and never picked as a resolved domain).
+  - pitchbook.com
+  - apollo.io
+  - sec.gov
+  - finra.org
+  - prnewswire.com
+  - businesswire.com
+  - globenewswire.com
+  - einpresswire.com
+  - accessnewswire.com
+  - prweb.com
+  - wallstreetprep.com
+  - axial.net
+  - peony.ink
+  - ctacquisitions.com
+  - mergersandacquisitions.com
+  - auxocapital.com
+  - acg.org
+  - middlemarketgrowth.com
+  - investmentbankingcouncil.org
+  - corporatefinanceinstitute.com
+  - breakingintowallstreet.com
+  - mergersandinquisitions.com
+  - forbes.com
+  - bloomberg.com
+  - reuters.com
+  - wsj.com
+  - businessinsider.com
+  - bizjournals.com
+  - pehub.com
+  - globest.com
+  - law360.com
+  - lexology.com
+  - nasdaq.com
+  - yahoo.com
+  - msn.com
+  - benzinga.com
+  - morningstar.com
+  - investing.com
+  - seekingalpha.com
+  - linkedin.com
+
+# Large banks and brokerages: rejected on name or domain before any API spend.
+large_bank_denylist:
+  names:
+    - goldman sachs
+    - morgan stanley
+    - jpmorgan
+    - j.p. morgan
+    - bank of america
+    - merrill lynch
+    - citigroup
+    - citi
+    - barclays
+    - credit suisse
+    - ubs
+    - deutsche bank
+    - wells fargo
+    - lazard
+    - evercore
+    - moelis
+    - centerview
+    - perella weinberg
+    - pjt partners
+    - houlihan lokey
+    - jefferies
+    - rothschild
+    - william blair
+    - baird
+    - raymond james
+    - piper sandler
+    - stifel
+    - cowen
+    - oppenheimer
+    - guggenheim
+    - rbc capital
+    - bmo capital
+    - td securities
+    - nomura
+    - mizuho
+    - macquarie
+    - ey-parthenon
+    - kpmg
+    - deloitte
+    - pwc
+    - pricewaterhousecoopers
+    - alvarez & marsal
+  domains:
+    - goldmansachs.com
+    - morganstanley.com
+    - jpmorgan.com
+    - bankofamerica.com
+    - citigroup.com
+    - citi.com
+    - barclays.com
+    - ubs.com
+    - db.com
+    - wellsfargo.com
+    - lazard.com
+    - evercore.com
+    - moelis.com
+    - centerview.com
+    - pwpartners.com
+    - pjtpartners.com
+    - hl.com
+    - jefferies.com
+    - rothschildandco.com
+    - williamblair.com
+    - rwbaird.com
+    - raymondjames.com
+    - pipersandler.com
+    - stifel.com
+    - oppenheimer.com
+    - guggenheimpartners.com
+    - rbccm.com
+    - bmo.com
+    - nomuraholdings.com
+    - mizuhogroup.com
+    - macquarie.com
+    - kpmg.com
+    - deloitte.com
+    - pwc.com
+    - ey.com
+    - alvarezandmarsal.com
+
+limits:
+  profile_chars: 20000        # total text of a firm's own pages given to the classifier
+  page_chars_to_model: 6000   # text of one read_page result given to the agent
+  search_results: 8           # results per web_search
+  snippet_chars: 300
+
+budget:                        # per run; hitting any cap ends the run as partial
+  max_model_calls: 30
+  max_tool_calls: 40
+  max_searches: 15
+  max_page_reads: 12
+  max_qualify: 15
+  max_tokens: 400000
+  max_seconds: 600
+  max_consecutive_errors: 3
+
+concurrency:
+  llm: 2                       # model calls in flight within one run
+  tavily: 4                    # Tavily calls in flight within one run
+  runs: 2                      # runs in parallel during `scout eval`

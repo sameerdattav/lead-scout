@@ -1,0 +1,30 @@
+[project]
+name = "lead-scout"
+version = "0.1.0"
+description = "An agent that finds US boutique investment banks and M&A advisors matching search criteria, with quoted evidence"
+requires-python = ">=3.11"
+dependencies = [
+  "langgraph>=1.0",
+  "langchain-core>=1.0",
+  "langchain-openai>=1.0",
+  "tavily-python>=0.7",
+  "pydantic>=2.6",
+  "PyYAML>=6",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+scout = "scout.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["scout"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
