@@ -5,10 +5,12 @@
 """
 from __future__ import annotations
 
+import re
 from typing import Any
 
 from scout.schemas import Criteria, FirmProfile
-from scout.textutil import domain_matches, find_us_states, is_us_country, norm_text, quote_in_text, state_code
+from scout.textutil import (STATE_NAME_TO_CODE, domain_matches, find_us_states, is_us_country, norm_text,
+                            quote_in_text, state_code)
 
 _CONF = {"low": 0, "medium": 1, "high": 2}
 
@@ -25,14 +27,45 @@ def denylisted(name: str | None, domain: str, cfg: dict[str, Any]) -> str | None
     return None
 
 
+_PERSONAL = re.compile(r"\b(he|she|his|her|resides|lives|lived|born|grew up)\b", re.I)
+_NUMBER = re.compile(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|thirty|"
+                     r"forty|fifty|dozen|dozens|hundred|hundreds)\b", re.I)
+_ADVISORY = re.compile(r"invest|bank|m&a|merger|acqui|advis|capital|restructur|transaction|sell[- ]side|buy[- ]side|"
+                       r"divest|recapitali|placement|turnaround|distress|exit", re.I)
+
+
+def guard_quote(field: str, quote: str, profile: FirmProfile) -> str | None:
+    """Why a quote found on the page still does not support its claim, or None if it does."""
+    q = quote or ""
+    if field == "hq":
+        if _PERSONAL.search(q):
+            return "describes a person, not the firm's office"
+        code = state_code(profile.hq_state)
+        places = [p for p in (profile.hq_city, profile.hq_state) if p]
+        places += [n for n, c in STATE_NAME_TO_CODE.items() if c == code]
+        low = q.lower()
+        names_place = any(p.lower() in low for p in places if len(p) > 2)
+        names_place = names_place or bool(code and re.search(rf"\b{code}\b", q)) or bool(find_us_states(q))
+        return None if names_place else "does not name the claimed city, state or an address"
+    if field == "headcount":
+        return None if _NUMBER.search(q) else "gives no number"
+    if field == "firm_type":
+        return None if _ADVISORY.search(q) else "has no banking or advisory term"
+    return None
+
+
 def verify_evidence(profile: FirmProfile, pages: dict[str, str]) -> tuple[list[dict[str, Any]], set[str]]:
-    """Mark each quote verified only if it literally appears on one of the fetched pages, and name that page."""
+    """A quote is verified only if it literally appears on one of the fetched pages (named in source_url)
+    and it supports its claim (guard_quote). A quote that fails the guard keeps its page and the reason."""
     normed = {url: norm_text(text) for url, text in pages.items()}
     items, ok = [], set()
     for e in profile.evidence:
         source = next((url for url, t in normed.items() if quote_in_text(e.quote, t)), None)
-        items.append({"field": e.field, "quote": e.quote, "verified": source is not None, "source_url": source})
-        if source:
+        item = {"field": e.field, "quote": e.quote, "verified": source is not None, "source_url": source}
+        if source and (why := guard_quote(e.field, e.quote, profile)):
+            item.update(verified=False, guard=why)
+        items.append(item)
+        if item["verified"]:
             ok.add(e.field)
     return items, ok
 
