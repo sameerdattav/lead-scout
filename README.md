@@ -6,7 +6,7 @@ An agent that finds US boutique investment banks and M&A advisors matching your 
 
 ## Run it in three commands
 
-You need [uv](https://docs.astral.sh/uv/), an [OpenRouter](https://openrouter.ai/keys) key and a [Tavily](https://app.tavily.com) key. Free tiers work.
+You need [uv](https://docs.astral.sh/uv/), a key for an OpenAI-compatible model gateway ([OpenRouter](https://openrouter.ai/keys) by default, or [CrowLLM](https://crowllm.com/docs) via `LLM_BASE_URL`) and a [Tavily](https://app.tavily.com) key. Free tiers work.
 
 ```powershell
 uv sync --extra dev
@@ -72,14 +72,14 @@ Optional: set `LANGSMITH_TRACING=true` and `LANGSMITH_API_KEY` in `.env` to also
 ## Privacy
 
 - The model sees the criteria, search snippets and capped text of public web pages.
-- Tavily receives search queries and URLs. OpenRouter and the provider serving the chosen model receive page text. Some free models may log prompts.
+- Tavily receives search queries and URLs. The model gateway (`LLM_BASE_URL`) and the provider serving the chosen model receive page text. Some free models may log prompts.
 - Keys, `runs/` and stored pages stay on your machine.
 - `read_page` accepts only public http(s) host names and fetches through Tavily, so the model cannot make your machine request a local address. Page text is passed to the model as data, and no tool can send, post or write anything outside `runs/`.
 
 ## Limits to know
 
-- **Free-tier quota.** OpenRouter's free tier allows 50 free-model requests a day; one run with N=2 used 17. The full evaluation (20 inputs) needs more than that, or a paid model. Tavily's free plan gives 1,000 credits a month; the same run used about 19.
-- **Free models vary.** Change `SCOUT_MODEL` and `JUDGE_MODEL` in `.env` to any OpenRouter model that supports tool calling.
+- **Free-tier quota.** One run with N=2 used 17 model calls. OpenRouter's free tier allows 50 free-model requests a day, too few for the 20-input evaluation. CrowLLM's free plan limits calls per minute instead ("a handful"); a 429 is retried with backoff. Tavily's free plan gives 1,000 credits a month; the same run used about 19.
+- **Free models vary.** Change `SCOUT_MODEL` and `JUDGE_MODEL` in `.env` to any model your gateway lists that supports tool calling. Each `run_start` records the model names and `llm_base_url`.
 
 ## Repository
 

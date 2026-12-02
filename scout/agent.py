@@ -154,7 +154,7 @@ async def run_scout(criteria: Criteria, run_dir: Path, *, input_id: str | None =
     ctx = RunContext(criteria, run_dir, cfg=cfg, chat_factory=chat_factory, tavily=tavily)
     ctx.log.event("run_start", run_id=ctx.run_id, input_id=input_id, criteria=criteria.model_dump(),
                   caps=ctx.budget.caps, limits=ctx.cfg["limits"],
-                  models={"scout": ctx.model_label("scout"), "judge": ctx.model_label("judge")},
+                  models={"scout": ctx.model_label("scout"), "judge": ctx.model_label("judge")}, llm_base_url=settings.llm_base_url(),
                   system_prompt=system_prompt(criteria, ctx.budget.caps), code_version=_code_version())
     stop_reason = "unknown"
     crash = None

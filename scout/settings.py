@@ -15,6 +15,11 @@ load_dotenv(ROOT / ".env")
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
 
+def llm_base_url() -> str:
+    """Any OpenAI-compatible gateway. Defaults to OpenRouter."""
+    return os.getenv("LLM_BASE_URL", "").strip() or OPENROUTER_BASE_URL
+
+
 @lru_cache
 def cfg() -> dict[str, Any]:
     with open(ROOT / "config" / "icp.yaml", encoding="utf-8") as f:
@@ -33,10 +38,10 @@ def model_name(role: str) -> str:
 def chat_model(role: str):
     from langchain_openai import ChatOpenAI
 
-    key = os.getenv("OPENROUTER_API_KEY", "").strip()
+    key = (os.getenv("LLM_API_KEY", "") or os.getenv("OPENROUTER_API_KEY", "")).strip()
     if not key:
-        raise RuntimeError("OPENROUTER_API_KEY is not set. Copy .env.example to .env and fill it in.")
-    return ChatOpenAI(model=model_name(role), api_key=key, base_url=OPENROUTER_BASE_URL,
+        raise RuntimeError("LLM_API_KEY is not set. Copy .env.example to .env and fill it in.")
+    return ChatOpenAI(model=model_name(role), api_key=key, base_url=llm_base_url(),
                       temperature=0, max_retries=3, timeout=120)
 
 

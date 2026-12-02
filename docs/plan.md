@@ -12,7 +12,7 @@
 
 ## Global constraints
 
-- Model provider: OpenRouter (`OPENROUTER_API_KEY`). Model names come from `SCOUT_MODEL` and `JUDGE_MODEL`, never hard-coded in logic.
+- Model provider: any OpenAI-compatible gateway (`LLM_BASE_URL`, `LLM_API_KEY`); OpenRouter by default, CrowLLM in use. Model names come from `SCOUT_MODEL` and `JUDGE_MODEL`, never hard-coded in logic.
 - Retrieval: Tavily only (`TAVILY_API_KEY`).
 - Only `qualify_firm` can add a firm to the result. Only `qualified` firms count toward N.
 - Every log event is redacted (emails, phone numbers) before it is written. Page text is redacted before the model sees it and before it is stored, so quote checks run on the same text the model saw.
