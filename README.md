@@ -4,6 +4,8 @@ An agent that finds US boutique investment banks and M&A advisors matching your 
 
 **Outcome:** given search criteria (US states, firm types, maximum headcount) and a target of N firms, return up to N different firms. Each comes with its website, headquarters and firm type, backed by quotes found on that firm's own pages, and passes every criterion. If fewer than N can be proven within the budget, it returns fewer and says why.
 
+![What Lead scout does: Tavily finds firms, the model qualifies them, code decides](docs/images/what-it-does.png)
+
 ## Run it in three commands
 
 You need [uv](https://docs.astral.sh/uv/), a model gateway key and a [Tavily](https://app.tavily.com) key (the free plan is enough). The evaluation below used [CrowLLM](https://crowllm.com/docs) with the paid `glm-5.3-flash`, at 22k to 353k tokens per run (2.8M in total for the 28 runs here).
@@ -29,6 +31,8 @@ Cost: 112.5s, 8 model calls, 35830 tokens (0 calls without counts), 7 tool calls
 Other gateways: any OpenAI-compatible one works. Leave `LLM_BASE_URL` empty for OpenRouter and set `SCOUT_MODEL` and `JUDGE_MODEL` to a model that supports tool calling. Free models work but are less reliable; see "What the logs showed" below.
 
 ## How it works
+
+![The agent loop and what it runs on](docs/images/how-it-runs.png)
 
 ```text
 criteria + N
@@ -127,7 +131,7 @@ config/     icp.yaml: rules, domain lists, denylist, limits, budget, concurrency
 eval/       inputs.yaml (20 criteria sets), scripts/ (recount results from run folders)
 examples/   logs of the before evaluation, the after rerun and the debug runs
 tests/      offline tests with a fake model and fake Tavily
-docs/       design.md, plan.md
+docs/       design.md, plan.md, images/ (the two sketches above)
 ```
 
 Tags: `phase1` is the code that produced the before evaluation; `phase2` adds the two fixes and the guard.
