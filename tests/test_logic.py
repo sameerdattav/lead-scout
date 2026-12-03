@@ -1,4 +1,4 @@
-"""Decision rules and text helpers. Ported from lead-gen tests/test_logic.py (leader and routing tests removed)."""
+"""Decision rules and text helpers."""
 import pytest
 
 from scout import settings

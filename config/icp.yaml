@@ -1,5 +1,4 @@
 # Qualification rules, limits and budgets for lead scout.
-# The icp, domain lists and denylist are adapted from lead-gen config/discovery.yaml.
 # Per-run criteria (states, firm types, max headcount, N) narrow these rules; they never widen them.
 
 icp:

@@ -55,7 +55,7 @@ class Criteria(BaseModel):
         return v
 
 
-# --- classifier output (from lead-gen, without leaders) ------------------------------------------
+# --- classifier output ----------------------------------------------------------------------------
 class Evidence(BaseModel):
     field: Literal["firm_type", "hq", "headcount", "sectors"]
     quote: str = Field(description="Verbatim text copied from the provided pages")

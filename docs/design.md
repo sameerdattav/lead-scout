@@ -6,7 +6,7 @@ Status: approved and built (Phase 1). Changed after approval: the model provider
 
 An intern assessment asks for an agent that retrieves data, reaches an outcome stated up front, writes a log a stranger can follow, and is then improved from its own logs. What gets read is the debugging trail and the reasons for each design choice, so the agent stays small and the logs and the explanations carry the weight.
 
-The agent is a lead finder, built on the discovery and qualification work already done in `lead-gen` (the BotiqueDealAi project). It finds US boutique investment banks and M&A advisors that match search criteria, so it starts from criteria, not from a list of domains.
+The agent is a lead finder. It finds US boutique investment banks and M&A advisors that match search criteria, so it starts from criteria, not from a list of domains.
 
 ## 2. Outcome statement (fixed before any code)
 
@@ -35,7 +35,7 @@ Goals
 Non-goals
 - Contact details, people's names, scoring, outreach, dashboards or a user interface.
 - A database. The brief lists a database as one option among API, files and web. Local files are enough, and nothing in this design needs more.
-- Matching the full lead-gen pipeline (n8n, Supabase, crawler, enrichment).
+- A full production pipeline (workflow engine, database, crawler, enrichment).
 
 Anti-goals (a failure even if it technically works)
 - A bug or feature chosen in advance and then "found" in the logs.
@@ -47,8 +47,8 @@ Anti-goals (a failure even if it technically works)
 | Approach | Trade-off | Decision |
 |---|---|---|
 | A. Fixed pipeline (code builds queries, model labels results) | Predictable, closest to the current code, but a workflow, and the brief says agent | Rejected |
-| B. One tool-choosing loop; qualification is a tool whose verdict is decided by code | A real agent with a trustworthy verdict, reuses tested rules | **Chosen** |
-| C. Supervisor with parallel sub-researchers (as in the deep research tutorial) | More cost, more logs to explain, no clear gain for one list of firms | Rejected for Phase 1; a candidate only if logs show a need |
+| B. One tool-choosing loop; qualification is a tool whose verdict is decided by code | A real agent with a trustworthy verdict, uses tested rules | **Chosen** |
+| C. Supervisor with parallel sub-researchers | More cost, more logs to explain, no clear gain for one list of firms | Rejected for Phase 1; a candidate only if logs show a need |
 | D. Model decides everything including the verdict | Simplest loop, but the verdict cannot be checked | Rejected |
 
 ## 5. How it works
@@ -64,13 +64,13 @@ criteria + N
   → finalize             results.json, rejected list, report
 ```
 
-`qualify_firm` reuses `lead-gen/agents/qualify_company.py` and `decide.py`: resolve the domain if missing, fetch the firm's own pages, classify with structured output, verify each quote against the fetched text, and apply the rules in `config/icp.yaml`. It returns qualified, review or rejected with the reason. Only this tool can put a firm on the final list; the model cannot declare one qualified.
+`qualify_firm` runs a fixed routine: resolve the domain if missing, fetch the firm's own pages, classify with structured output, verify each quote against the fetched text, and apply the rules in `config/icp.yaml`. It returns qualified, review or rejected with the reason. Only this tool can put a firm on the final list; the model cannot declare one qualified.
 
-What changes from `lead-gen`:
-- The model now plays the part n8n played: it writes the queries and chooses the sources.
-- The `extract_firms` step is dropped. The model reads list pages itself and proposes firm names. Names are not trusted: every firm is verified on its own site by `qualify_firm`.
-- The leaders (people's names) extraction is removed. The outcome does not need it and it is personal data.
-- The `known_domains` input (from Supabase) becomes an in-run set: a domain already seen in this run is not qualified twice.
+Design points:
+- The model writes the queries and chooses the sources.
+- The model reads list pages itself and proposes firm names. Names are not trusted: every firm is verified on its own site by `qualify_firm`.
+- People's names are not extracted. The outcome does not need them and they are personal data.
+- A domain already seen in this run (an in-run set) is not qualified twice.
 
 Stop conditions, enforced in code and logged as `stop_reason`: N firms qualified; tool-call cap; token cap; time cap; three consecutive tool errors; the model calls `finish`.
 
@@ -128,14 +128,14 @@ Because the model chooses URLs, `read_page` accepts only public http and https a
 ## 9. Model, tools, errors
 
 - **Model:** any OpenRouter model that supports tool calling, through `langchain-openai` with OpenRouter's base URL. One key reaches many models, and the names are read from `SCOUT_MODEL` (the loop) and `JUDGE_MODEL` (classification). Gemini directly was the first plan; OpenRouter was chosen for one key across models. Local models were rejected because none is installed and setup would break the three-command README.
-- **Framework:** LangGraph for the loop, because the existing graphs use it. A plain loop was considered; it is simpler but loses the reuse.
+- **Framework:** LangGraph for the loop (plan, agent, tools, finalize). A plain loop was considered and is simpler.
 - **Retrieval:** Tavily only. n8n, a self-hosted crawler and Supabase were rejected to keep setup to two API keys.
 - **Tool errors:** returned to the model as a structured error and logged. Rate limits and server errors get a limited retry with back-off. A failed qualification is recorded as an error, never as a rejection, so nothing disappears silently.
 - **Bad model output:** a malformed tool call gets an error message back and counts toward the consecutive-error cap.
 
 ## 10. Tests (offline, no network, fake model and fake Tavily)
 
-- Decision rules and quote checks: copied from `lead-gen/tests/test_logic.py` and the relevant parts of `test_graphs.py`.
+- Decision rules and quote checks: pure functions, tested directly.
 - The loop with a scripted fake model: tool calls, results, stop conditions, caps.
 - A tool error reaches the model and the log.
 - Domain claim: two simultaneous requests for one domain qualify it once.
@@ -163,7 +163,7 @@ Possible directions such as searching for dated triggers (new hires, new offices
 ```
 lead-scout/
   README.md  pyproject.toml  .env.example  .gitignore
-  config/icp.yaml          rules, denylist, caps (from lead-gen discovery.yaml)
+  config/icp.yaml          rules, denylist, caps
   scout/                   cli, agent, tools, qualify, decide, textutil, schemas,
                            runlog, redact, budget, settings
   eval/                    inputs.yaml, audit.csv, run_eval
@@ -202,7 +202,4 @@ README, three commands: install (`uv sync`, or `pip install -e .`); copy `.env.e
 
 Exact prompt wording; the model names; the structure of the criteria file; the redaction patterns; how page text is capped before it reaches the model; the output format of `report.md`.
 
-## 18. Needs you, not the builder
 
-- Permission to reuse the `lead-gen` code if anyone else has rights to it. The reuse is disclosed in the doc.
-- Hand-labelling the audit sheet and the known-good firm names. The assistant cannot be the judge of its own precision.

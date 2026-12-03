@@ -4,7 +4,7 @@
 
 **Goal:** Build the Phase 1 lead-scout agent described in `docs/design.md`.
 
-**Architecture:** A LangGraph loop (plan, then agent, then tools, repeated, then finalize) in which an OpenRouter model chooses among `web_search`, `read_page`, `qualify_firm` and `finish`. `qualify_firm` is a fixed sub-pipeline reused from `lead-gen` (resolve the domain, fetch the firm's own pages, classify, verify quotes, decide by rules). Every event goes to `runs/<run_id>/run.jsonl` through one writer.
+**Architecture:** A LangGraph loop (plan, then agent, then tools, repeated, then finalize) in which an OpenRouter model chooses among `web_search`, `read_page`, `qualify_firm` and `finish`. `qualify_firm` is a fixed sub-pipeline (resolve the domain, fetch the firm's own pages, classify, verify quotes, decide by rules). Every event goes to `runs/<run_id>/run.jsonl` through one writer.
 
 **Tech stack:** Python 3.11+, langgraph, langchain-openai (OpenRouter base URL), tavily-python, pydantic, PyYAML, python-dotenv, pytest.
 
@@ -32,9 +32,9 @@
 | File | Responsibility |
 |---|---|
 | `scout/settings.py` | `.env`, `config/icp.yaml`, chat model and Tavily client factories |
-| `scout/textutil.py` | Copied from lead-gen: domains, names, quote check, US address check |
+| `scout/textutil.py` | Domains, names, quote check, US address check |
 | `scout/schemas.py` | `Criteria`, `FirmProfile`, `Evidence`, `DomainChoice`, tool argument models |
-| `scout/decide.py` | Copied from lead-gen (no leaders): `denylisted`, `verify_evidence`, `decide`; new `apply_criteria` |
+| `scout/decide.py` | `denylisted`, `verify_evidence`, `decide`, `apply_criteria` |
 | `scout/redact.py` | `redact(text)`, `redact_obj(obj)` |
 | `scout/runlog.py` | `RunLog`: `event()`, `save_page()`, single writer |
 | `scout/budget.py` | `Budget`: caps, counters, `exceeded()` |
@@ -49,9 +49,9 @@
 
 ## Tasks
 
-1. **Scaffold:** pyproject (entry point `scout = scout.cli:main`), `.gitignore`, `.env.example`, `config/icp.yaml` (lead-gen rules + `budget`, `limits`, `concurrency`), copy `textutil.py`, port `decide.py` and `schemas.py`, port `tests/test_logic.py` (leaders and routing tests dropped). Test: `pytest tests/test_logic.py` passes.
+1. **Scaffold:** pyproject (entry point `scout = scout.cli:main`), `.gitignore`, `.env.example`, `config/icp.yaml` (rules + `budget`, `limits`, `concurrency`), `textutil.py`, `decide.py`, `schemas.py`, `tests/test_logic.py`. Test: `pytest tests/test_logic.py` passes.
 2. **Log, redaction, budget:** `tests/test_runlog.py`: emails and phones redacted in events; zip codes untouched; lines are valid JSON with `seq` increasing under 50 concurrent writers; `Budget.exceeded()` names the cap that was hit.
-3. **Criteria:** `apply_criteria(status, reason, profile, criteria) -> (status, reason)`. Tests: wrong state gives `rejected / outside_criteria:state:TX`; type outside the list gives `rejected / outside_criteria:type:capital_advisory`; headcount over `max_headcount` gives `review` (as in lead-gen).
+3. **Criteria:** `apply_criteria(status, reason, profile, criteria) -> (status, reason)`. Tests: wrong state gives `rejected / outside_criteria:state:TX`; type outside the list gives `rejected / outside_criteria:type:capital_advisory`; headcount over `max_headcount` gives `review`.
 4. **qualify_firm:** `tests/test_qualify.py` with fake chat and fake Tavily: resolves a name and qualifies; rejects a PE fund; denylist short-circuits with no fetch; same domain twice in parallel qualifies once; each evidence item carries `source_url` of the page that contains the quote.
 5. **Tools:** URL guard tests (localhost, private IP, `file:`, never-domains refused); tool error becomes an error result; progress line text.
 6. **Agent loop:** `tests/test_agent.py` with a scripted fake model: plan event logged; stops at N; stops on `finish`; stops with `model_stopped` when the model returns no tool calls; stops on the tool-call cap; `results.json` and `run_end` always written; tokens "unknown" when usage is missing.

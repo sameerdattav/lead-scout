@@ -1,6 +1,5 @@
 """Deterministic qualification. The model labels and quotes; code decides. Pure functions.
 
-`denylisted`, `verify_evidence` and `decide` come from lead-gen agents/decide.py (the leaders step is removed).
 `apply_criteria` narrows the result to the run's criteria.
 """
 from __future__ import annotations

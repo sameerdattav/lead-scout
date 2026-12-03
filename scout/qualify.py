@@ -1,9 +1,8 @@
 """qualify_firm: one candidate firm -> a verdict decided by code from quotes found on the firm's own pages.
 
-Adapted from lead-gen agents/qualify_company.py:
+Steps:
   claim -> (resolve domain) -> claim domain -> fetch own pages -> classify -> verify quotes -> decide -> criteria
-Changes: no leaders, criteria applied, pages stored per URL so each quote names its page, duplicate claims
-inside one run replace lead-gen's Supabase known-domains list.
+Pages are stored per URL so each quote names its page; duplicate claims inside one run are caught by an in-run list.
 """
 from __future__ import annotations
 

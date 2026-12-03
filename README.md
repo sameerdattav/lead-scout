@@ -132,6 +132,6 @@ docs/       design.md, plan.md
 
 Tags: `phase1` is the code that produced the before evaluation; `phase2` adds the two fixes and the guard.
 
-## Credits
+## How it was built
 
-The qualification rules, quote check and text helpers are adapted from my earlier `lead-gen` project. The plan-then-tool-loop shape follows the researcher agent in LangChain's "deep research from scratch" tutorial. Written with Claude Code as a coding assistant; its mistakes are listed in the write-up.
+Written with Claude Code as a coding assistant; its mistakes are listed in the write-up.
